@@ -3,7 +3,7 @@ title: "Gantry Huruf LED Melengkung"
 titleSeo: "Gantry Huruf LED Melengkung, Beban Angin atau Rangka Salah"
 excerpt: "Gantry huruf LED yang melendut di tengah biasanya bukan karena angin. Lebih sering karena profil terlalu kecil untuk bentang, atau arah profil dipasang terbalik."
 date: "2026-11-30"
-draft: true
+draft: false
 topik: "teknis"
 imgurl: "/img/blog/gantry-huruf-led-melengkung-beban-angin-rangka.webp"
 imgPrompt: "Photorealistic photo of ##srifika## standing beside a wide steel gantry truss being trial assembled on the floor of ##workshop##, pulling a taut string line along the underside of the horizontal beam to check deflection, a tape measure in the other hand, the truss primed grey with LED channel letters resting on a pallet nearby, industrial workshop lighting, realistic documentary photography"
