@@ -2,14 +2,14 @@
 title: "Menentukan Warna Huruf LED"
 titleSeo: "Simulasi Warna Huruf LED RGB Sebelum Produksi Signage"
 excerpt: "Warna di layar dan warna di huruf LED jarang sama. Ini penyebabnya, cara membaca temperatur warna, dan urutan uji warna sebelum produksi."
-date: "2026-12-10"
+date: "2026-12-02"
 topik: "panduan"
 imgurl: "/img/blog/simulasi-warna-huruf-led-rgb.webp"
 imgPrompt: "Photorealistic photo of ##srifika## comparing printed color swatches against a lit acrylic letter sample on a workbench in ##workshop##, Palembang, with a small LED module test rig glowing warm white nearby, notebook and color fan deck on the table, soft industrial daylight, realistic documentary photography, 4:3"
 imgalt: "Uji perbandingan warna huruf LED dengan contoh akrilik di workshop Palembang"
 pengantar: "Desain dikirim lewat WhatsApp, di layar ponsel warnanya biru tenang. Setelah huruf LED terpasang, warnanya berubah jadi biru menyala yang sama sekali berbeda dari mockup. Bukan karena produksinya salah, tetapi karena layar dan lampu LED memancarkan warna dengan cara yang tidak sama. Memahami bedanya menyelamatkan satu kali produksi ulang."
 kesimpulan: "Warna signage yang tepat tidak ditentukan di layar, melainkan pada uji nyala dengan sampel akrilik dan modul yang akan dipakai. Minta uji warna sebelum produksi, bukan sesudah pemasangan. Kalau Anda sedang menyiapkan huruf LED dengan warna khusus, kirim referensi warna dan foto fasad ke WhatsApp Sriwijaya Grafika di 0852-1511-1125 untuk dibuatkan uji sampel lebih dulu."
-draft: true
+draft: false
 published: true
 faq:
   - question: "Kenapa warna huruf LED tidak sama dengan desain di layar?"
