@@ -2,14 +2,14 @@
 title: "Pengadaan Signage Instansi Pemerintah"
 titleSeo: "Pengadaan Signage Huruf Timbul Gedung Pemerintah Palembang"
 excerpt: "Mengerjakan huruf timbul untuk gedung instansi bukan sekadar produksi. Ada spesifikasi tertulis, persetujuan berjenjang, jadwal, dan serah terima."
-date: "2026-12-11"
+date: "2026-12-04"
 topik: "panduan"
 imgurl: "/img/blog/pengadaan-signage-instansi-pemerintah-palembang.webp"
 imgPrompt: "Photorealistic photo of ##srifika## holding a printed specification sheet and a measuring tape standing in front of a large printed mockup of a government office facade with stainless steel lettering, scaffolding plan sketched on the sheet, a partly fabricated stainless letter sample on the bench of ##workshop##, Palembang, overcast morning light, realistic documentary photography, 4:3"
 imgalt: "Pemeriksaan spesifikasi huruf timbul pada fasad gedung instansi pemerintah di Palembang"
 pengantar: "Pesan huruf timbul untuk toko dan untuk gedung instansi terlihat sama di mata pemilik bangunan. Di meja kerja, keduanya berbeda jauh. Yang satu cukup sepakat lewat chat, yang satu lagi butuh spesifikasi tertulis, persetujuan berjenjang, jadwal kerja yang tidak boleh mengganggu layanan, dan dokumentasi serah terima."
 kesimpulan: "Signage instansi menuntut disiplin dokumen sejak awal, bukan hanya kualitas hasil akhir. Spesifikasi tertulis, mockup yang disetujui, jadwal kerja, dan dokumentasi serah terima adalah bagian dari pekerjaan itu sendiri. Kalau instansi Anda sedang menyiapkan pengadaan huruf timbul atau papan nama, tim Sriwijaya Grafika bisa membantu menyusun spesifikasi teknis dan mockup lewat WhatsApp 0852-1511-1125."
-draft: true
+draft: false
 published: true
 faq:
   - question: "Apa bedanya mengerjakan huruf timbul untuk instansi dan untuk toko?"
