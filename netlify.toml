@@ -6,3 +6,6 @@
   publish = "dist"
   command = "npm run build"
   ignore = "[ -z \"$INCOMING_HOOK_TITLE\" ] && exit 0 || exit 1"
+
+[build.environment]
+  NODE_VERSION = "26"

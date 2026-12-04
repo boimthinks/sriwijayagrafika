@@ -2,14 +2,14 @@
 title: "Papan Nama Klinik Pratama"
 titleSeo: "Papan Nama Klinik Pratama yang Tahan Disinfektan Palembang"
 excerpt: "Papan nama klinik tidak boleh sekadar menarik. Ada nama sarana yang mengikuti izin, bahan yang tahan disinfektan, dan pencahayaan yang ramah pasien."
-date: "2026-12-12"
+date: "2026-12-05"
 topik: "tips"
 imgurl: "/img/blog/papan-nama-klinik-primer-palembang.webp"
 imgPrompt: "Photorealistic photo of ##srifika## wiping a white aluminium composite clinic name sign with a cloth while holding a disinfectant spray bottle, the sign panel propped on trestles inside ##workshop##, Palembang, with brushed aluminium sheets and a vinyl roll nearby, soft morning light, realistic documentary photography, 4:3"
 imgalt: "Perawatan papan nama klinik berbahan aluminium komposit tahan disinfektan di Palembang"
 pengantar: "Pemilik klinik sering datang dengan desain papan nama yang sudah rapi, lalu kaget ketika bagian perizinan meminta teksnya diubah. Papan nama fasilitas kesehatan bukan media promosi biasa. Ada nama sarana yang harus sesuai dokumen, ada bahan yang harus tahan disinfektan, dan ada pencahayaan yang tidak boleh menyilaukan pasien."
 kesimpulan: "Papan nama klinik yang baik menyelesaikan tiga hal sekaligus, yaitu sesuai dokumen perizinan, tahan terhadap pembersihan harian, dan nyaman dilihat pasien maupun pengantar. Ketiganya perlu diputuskan sebelum produksi, bukan setelah papan terpasang. Untuk klinik, apotek, atau praktik mandiri di Palembang, tim Sriwijaya Grafika siap membantu menyusun spesifikasi lewat WhatsApp 0852-1511-1125."
-draft: true
+draft: false
 published: true
 faq:
   - question: "Apakah teks papan nama klinik harus sama persis dengan izin?"
