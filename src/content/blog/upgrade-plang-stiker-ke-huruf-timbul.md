@@ -2,14 +2,14 @@
 title: "Dari Stiker ke Huruf Timbul"
 titleSeo: "Upgrade Plang Toko dari Stiker ke Huruf Timbul Palembang"
 excerpt: "Banyak ruko mengganti stiker tiap tahun tanpa menghitung totalnya. Menarik garis tiga sampai lima tahun, perubahan huruf timbul bisa lebih hemat."
-date: "2026-12-13"
+date: "2026-12-06"
 topik: "panduan"
 imgurl: "/img/blog/upgrade-plang-stiker-ke-huruf-timbul.webp"
 imgPrompt: "Photorealistic photo of ##srifika## standing in ##workshop## comparing two shop sign panels side by side, an older panel with faded peeling vinyl sticker and a newer panel with raised stainless steel letters, Palembang, neutral workshop lighting, realistic documentary photography, 4:3"
 imgalt: "Perbandingan plang toko stiker vinyl lama dengan huruf timbul stainless di workshop Palembang"
 pengantar: "Setiap dua tahun pemilik ruko mengganti stiker papan nama, lalu dua tahun kemudian mengganti lagi. Masing-masing terlihat masuk akal saat itu. Yang tidak pernah dihitung adalah total biaya lima kali penggantian, ditambah hari toko tidak tampil rapi saat stiker sudah mengelupas."
 kesimpulan: "Perpindahan dari stiker ke huruf timbul bukan soal selera, melainkan hitungan periode pakai. Kalau papan Anda diganti setiap dua tahun, total tiga kali penggantian bisa mendekati atau melewati biaya huruf timbul yang bertahan jauh lebih lama. Untuk menghitung kasus toko Anda, kirim ukuran papan dan foto fasad ke WhatsApp Sriwijaya Grafika di 0852-1511-1125, konsultasi dan mockup gratis."
-draft: true
+draft: false
 published: true
 faq:
   - question: "Berapa lama stiker vinyl pada papan nama toko bisa bertahan?"
