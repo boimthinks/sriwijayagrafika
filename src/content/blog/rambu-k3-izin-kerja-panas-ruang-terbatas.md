@@ -2,14 +2,14 @@
 title: "Rambu Kerja Panas Ruang Terbatas"
 titleSeo: "Rambu K3 Izin Kerja Panas dan Ruang Terbatas Pabrik"
 excerpt: "Izin kerja panas dan masuk ruang terbatas tidak cukup lewat formulir. Rambu di titik kerja menentukan apakah prosedur benar-benar dijalankan."
-date: "2026-12-14"
+date: "2026-12-07"
 topik: "panduan"
 imgurl: "/img/blog/rambu-k3-izin-kerja-panas-ruang-terbatas.webp"
 imgPrompt: "Photorealistic photo of ##srifika## checking freshly cut warning safety signs laid out on a workbench in ##workshop##, measuring one sign with a steel rule, a safety helmet resting beside a stack of reflective aluminium plates, Palembang, industrial afternoon light, realistic documentary photography, 4:3"
 imgalt: "Pemasangan rambu K3 izin kerja panas dan ruang terbatas di area pabrik Palembang"
 pengantar: "Di banyak pabrik, prosedur izin kerja panas sudah rapi di atas kertas. Masalahnya muncul di lapangan, ketika tukang las mulai bekerja di pipa yang masih berisi sisa bahan bakar tanpa ada satu pun penanda di titik itu. Rambu bukan pelengkap dokumen, rambu adalah bagian dari prosedur."
 kesimpulan: "Rambu kerja panas dan ruang terbatas bekerja sebagai pengingat di titik paling rawan, bukan sebagai hiasan dinding. Penempatan yang tepat, material yang sesuai lingkungan, dan pembaruan saat kondisi berubah menentukan apakah rambu itu benar-benar dipakai. Untuk pengadaan rambu K3 di pabrik atau gudang Sumatera Selatan, hubungi Sriwijaya Grafika di WhatsApp 0852-1511-1125."
-draft: true
+draft: false
 published: true
 faq:
   - question: "Rambu apa saja yang wajib ada di area kerja panas?"
