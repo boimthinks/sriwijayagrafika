@@ -2,14 +2,14 @@
 title: "Logo dan Ejaan pada Signage"
 titleSeo: "Kesalahan Logo dan Ejaan yang Sering Muncul pada Signage"
 excerpt: "Huruf sudah rapi, tapi logo melar dan nama badan usaha salah titik. Ini kesalahan berkas dan ejaan yang paling sering lolos ke produksi."
-date: "2026-12-15"
+date: "2026-12-08"
 topik: "tips"
 imgurl: "/img/blog/logo-dan-ejaan-pada-signage.webp"
 imgPrompt: "Photorealistic photo of ##srifika## examining a printed signage layout proof on a table with a magnifying loupe, pointing at a company logo and lettering detail, a computer screen showing a vector logo file in the background of ##workshop##, Palembang, warm desk lamp light, realistic documentary photography, 4:3"
 imgalt: "Pemeriksaan detail logo dan ejaan pada cetak proof signage di workshop Palembang"
 pengantar: "Huruf timbul sudah terpasang rapi, warna sesuai, dan lampu menyala merata. Lalu seorang pelanggan mengirim pesan, nama perusahaannya salah eja di papan. Kesalahan seperti ini tidak terjadi di mesin, tetapi di berkas dan di tahap persetujuan yang dilewati karena semua orang menganggap detailnya sudah jelas."
 kesimpulan: "Logo dan ejaan adalah bagian dari pekerjaan teknis, bukan urusan yang bisa diserahkan sepenuhnya ke desainer. Berkas vektor, proporsi logo, ejaan resmi, dan satu orang yang berwenang menyetujui teks final menghindarkan produksi ulang yang mahal. Sebelum signage Anda masuk produksi, minta proof cetak dan periksa huruf per huruf. Tim Sriwijaya Grafika siap membantu lewat WhatsApp 0852-1511-1125."
-draft: true
+draft: false
 published: true
 faq:
   - question: "Kenapa logo sering terlihat melar di papan nama?"
