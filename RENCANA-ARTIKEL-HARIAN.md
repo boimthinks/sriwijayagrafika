@@ -379,3 +379,53 @@ Saat pengguna bertanya: **"buat artikel apa kita hari ini?"** (atau variasi kali
 - **Strategi Internal Link:**
   - Tautan ke `[huruf LED gantry Palembang](/layanan/gantry-huruf-led/)`.
   - Tautan silang ke `/layanan/huruf-timbul/`, `/blog/standar-trafo-led-huruf-timbul-outdoor/`, dan `/blog/tips-rangka-besi-plang-toko-tahan-angin/`.
+
+---
+
+### Hari 22 — Penguat Huruf Timbul (Material Kuningan untuk Fasad Klasik)
+- **Status:** [x] Selesai (9 Desember 2026)
+- **Target Halaman Pilar:** `/layanan/huruf-timbul/`
+- **Topik:** `teknis`
+- **Slug:** `huruf-timbul-kuningan-fasad-klasik`
+- **Judul Kartu (`title`, maks 5 kata):** Huruf Timbul Kuningan Fasad Klasik
+- **Title SEO (`titleSeo`, maks 12 kata):** Huruf Timbul Kuningan untuk Fasad Klasik, Patina dan Biaya Perawatan
+- **Target Keyword:**
+  - *Primary:* huruf timbul kuningan palembang, huruf timbul kuningan tahan karat
+  - *Secondary:* harga huruf timbul kuningan, huruf timbul brass hotel palembang
+  - *Semantic / LSI:* patina kuningan, verdigris, plat kuningan 1 mm, warm white 3000K, brass polish
+- **Sudut Non-Komoditas:** membedah apa yang sebenarnya terjadi pada kuningan setelah 2 tahun di fasad Palembang. Bukan karat merah, tetapi patina yang dianggap pelanggan sebagai kerusakan.
+- **Strategi Internal Link:**
+  - Tautan ke `[jasa huruf timbul Palembang](/layanan/huruf-timbul/)`.
+  - Tautan silang ke `/blog/panduan/bahan-huruf-timbul-outdoor/`, `/blog/panduan/rincian-harga-huruf-timbul-per-meter/`, dan `/blog/teknis/otopsi-karat-stainless-201/`.
+
+### Hari 23 — Penguat Huruf Timbul (Ketinggian Aman di Area Rawan Banjir)
+- **Status:** [x] Selesai (9 Desember 2026)
+- **Target Halaman Pilar:** `/layanan/huruf-timbul/`
+- **Topik:** `tips`
+- **Slug:** `huruf-timbul-area-rawan-banjir-palembang`
+- **Judul Kartu (`title`, maks 5 kata):** Signage Tahan Banjir Palembang
+- **Title SEO (`titleSeo`, maks 12 kata):** Memasang Huruf Timbul di Area Rawan Banjir Palembang
+- **Target Keyword:**
+  - *Primary:* huruf timbul area banjir palembang, signage tahan banjir
+  - *Secondary:* ketinggian pemasangan huruf timbul, trafo led tahan banjir
+  - *Semantic / LSI:* IP65, kotak kontrol, drainase rangka hollow, genangan 60 cm, Kertapati, Jakabaring
+- **Sudut Non-Komoditas:** banjir Palembang bukan kejadian langka. Keputusan ketinggian dan posisi trafo dibuat sebelum huruf dipotong, bukan setelah air masuk.
+- **Strategi Internal Link:**
+  - Tautan ke `[pembuatan huruf timbul Palembang](/layanan/huruf-timbul/)`.
+  - Tautan silang ke `/blog/teknis/standar-trafo-led-huruf-timbul-outdoor/`, `/blog/teknis/pasang-huruf-timbul-fasad-ruko/`, dan `/blog/panduan/garansi-signage-apa-saja-tercover/`.
+
+### Hari 24 — Penguat Plang Toko (Bongkar Pasang Saat Pindah Lokasi)
+- **Status:** [x] Selesai (9 Desember 2026)
+- **Target Halaman Pilar:** `/layanan/plang-toko-kantor/`
+- **Topik:** `panduan`
+- **Slug:** `bongkar-pasang-plang-toko-pindah-lokasi`
+- **Judul Kartu (`title`, maks 5 kata):** Bongkar Pasang Plang Toko
+- **Title SEO (`titleSeo`, maks 12 kata):** Bongkar Pasang Plang Toko Saat Pindah Lokasi Usaha
+- **Target Keyword:**
+  - *Primary:* bongkar pasang plang toko palembang, pindah plang huruf timbul
+  - *Secondary:* biaya pindah plang toko, pasang ulang neon box
+  - *Semantic / LSI:* akrilik retak saat dibongkar, modul LED putus, trafo IP65, IPR lokasi baru, dynabolt
+- **Sudut Non-Komoditas:** plang lama sering dibongkar oleh tukang bangunan tanpa catatan kabel. Kerusakan terjadi di 30 menit pertama, bukan saat pemasangan baru.
+- **Strategi Internal Link:**
+  - Tautan ke `[jasa plang toko dan papan nama kantor](/layanan/plang-toko-kantor/)`.
+  - Tautan silang ke `/blog/panduan/ganti-stiker-papan-nama-toko/`, `/blog/panduan/panduan-izin-reklame-palembang/`, dan `/blog/teknis/penyebab-neon-box-redup-driver-led-rusak/`.
