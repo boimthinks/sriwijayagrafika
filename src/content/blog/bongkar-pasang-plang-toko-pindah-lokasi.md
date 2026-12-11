@@ -2,14 +2,14 @@
 title: "Bongkar Pasang Plang Toko"
 titleSeo: "Bongkar Pasang Plang Toko Saat Pindah Lokasi Usaha"
 excerpt: "Pindah lokasi tidak selalu berarti beli plang baru. Tapi 30 menit pertama saat bongkar menentukan apakah huruf lama masih layak dipasang."
-date: "2026-12-12"
+date: "2026-12-11"
 topik: "panduan"
 imgurl: "/img/blog/bongkar-pasang-plang-toko-pindah-lokasi.webp"
 imgPrompt: "Photorealistic photo of ##srifika## carefully removing a dismantled neon box sign panel wrapped in protective cloth in ##workshop##, tagged cables and labeled letters stacked on a pallet beside a steel frame, Palembang, morning light through the workshop door, realistic documentary photography, 4:3"
 imgalt: "Bongkar pasang plang toko dan huruf timbul saat pindah lokasi usaha di Palembang"
 pengantar: "Pindah lokasi usaha selalu mendesak. Sewa habis, tempat baru sudah di depan mata, dan plang lama masih menempel di fasad. Di titik inilah banyak pemilik toko memanggil tukang bangunan untuk membongkar cepat, lalu kehilangan huruf atau kabel yang tidak sempat ditandai. Plang yang seharusnya bisa dipakai ulang berakhir sebagai produksi baru."
 kesimpulan: "Bongkar pasang plang yang berhasil adalah pekerjaan dokumentasi, bukan pekerjaan otot. Foto sebelum dibongkar, tandai setiap kabel, dan hitung ulang ukuran fasad baru sebelum berangkat. Kalau plang Anda berumur di bawah 5 tahun dan kondisinya masih baik, memindahkan hampir selalu lebih murah daripada membuat baru. Untuk jasa bongkar pasang plang toko dan papan nama kantor di Palembang, hubungi Sriwijaya Grafika di WhatsApp 0852-1511-1125."
-published: false
+published: true
 faq:
   - question: "Berapa biaya bongkar pasang plang toko?"
     answer: "Kisaran kami 30 sampai 50 persen dari harga pembuatan baru, tergantung ukuran, ketinggian, dan kondisi rangka. Contoh, plang 4 meter persegi dengan harga Rp 350.000 per m² bernilai sekitar Rp 1.400.000. Bongkar pasangnya berada di kisaran Rp 500.000 sampai Rp 700.000, belum termasuk perbaikan komponen yang rusak."
