@@ -429,3 +429,45 @@ Saat pengguna bertanya: **"buat artikel apa kita hari ini?"** (atau variasi kali
 - **Strategi Internal Link:**
   - Tautan ke `[jasa plang toko dan papan nama kantor](/layanan/plang-toko-kantor/)`.
   - Tautan silang ke `/blog/panduan/ganti-stiker-papan-nama-toko/`, `/blog/panduan/panduan-izin-reklame-palembang/`, dan `/blog/teknis/penyebab-neon-box-redup-driver-led-rusak/`.
+
+### Hari 41 — Rambu Lantai dan Marka Parkir (Draft)
+- **Status:** [x] Selesai ditulis (draft, 20 Desember 2026)
+- **Target Halaman Pilar:** `/layanan/rambu-rambu/`
+- **Topik:** `tips`
+- **Slug:** `rambu-lantai-marka-parkir-palembang`
+- **Judul Kartu:** Rambu Lantai dan Marka Parkir
+- **Title SEO:** Rambu Lantai dan Marka Parkir Kawasan Industri Palembang
+- **Sudut Non-Komoditas:** marka gagal bukan karena bahannya murah, tetapi karena permukaan berminyak dan beton baru yang belum kering. Uji tetes air menentukan.
+- **Strategi Internal Link:** `/layanan/rambu-rambu/`, `/blog/tips/standar-rambu-k3-lalu-lintas-kawasan-pabrik/`, `/blog/panduan/rambu-apar-dan-hydrant-penempatan/`.
+
+### Hari 42 — Papan Nama Masjid Tahan Hujan (Draft)
+- **Status:** [x] Selesai ditulis (draft, 21 Desember 2026)
+- **Target Halaman Pilar:** `/layanan/huruf-timbul/`
+- **Topik:** `panduan`
+- **Slug:** `papan-nama-masjid-mushola-tahan-hujan-palembang`
+- **Judul Kartu:** Papan Nama Masjid Tahan Hujan
+- **Title SEO:** Papan Nama Masjid dan Mushola yang Tahan Hujan Palembang
+- **Sudut Non-Komoditas:** papan masjid selalu di posisi paling terbuka. Air yang terperangkap di belakang huruf lebih merusak daripada hujan itu sendiri.
+- **Strategi Internal Link:** `/layanan/huruf-timbul/`, `/layanan/plang-toko-kantor/`, `/blog/teknis/otopsi-karat-stainless-201/`.
+
+### Hari 43 — X Banner, Roll Up, atau Standing Banner (Draft)
+- **Status:** [x] Selesai ditulis (draft, 18 Desember 2026)
+- **Target Halaman Pilar:** `/layanan/plang-toko-kantor/`
+- **Topik:** `tips`
+- **Slug:** `x-banner-roll-up-standing-banner-palembang`
+- **Judul Kartu:** X Banner atau Roll Up
+- **Title SEO:** X Banner, Roll Up, dan Standing Banner untuk Toko Palembang
+- **Sudut Non-Komoditas:** beda ketiganya bukan harga, melainkan tabung pelindung bahan cetak. Hitungan biaya per bulan pakai membalik kesimpulan.
+- **Strategi Internal Link:** `/layanan/plang-toko-kantor/`, `/layanan/rambu-rambu/`, `/blog/panduan/neon-box-vs-huruf-timbul-vs-neon-flex/`.
+
+### Hari 44 — Rangka Booth Pameran Bongkar Pasang (Draft)
+- **Status:** [x] Selesai ditulis (draft, 19 Desember 2026)
+- **Target Halaman Pilar:** `/layanan/booth-event-desk/`
+- **Topik:** `panduan`
+- **Slug:** `rangka-booth-pameran-bongkar-pasang-palembang`
+- **Judul Kartu:** Booth Pameran Bongkar Pasang
+- **Title SEO:** Rangka Booth Pameran Bongkar Pasang Hemat Biaya Angkut
+- **Sudut Non-Komoditas:** penomoran komponen menentukan kecepatan pasang lebih daripada sistem sambungannya. Tanpa nomor, dua orang memasang booth dengan cara coba-coba.
+- **Strategi Internal Link:** `/layanan/booth-event-desk/`, `/blog/teknis/tips-rangka-besi-plang-toko-tahan-angin/`.
+
+**Catatan:** empat artikel di atas ditulis sebagai `draft: true` (belum terbit) dan belum punya berkas gambar di `public/img/blog/`. Prompt gambar tercatat di `_workflow/inbox-gambar/ANTREAN.md` dengan placeholder `##srifika##` dan `##workshop##`.
