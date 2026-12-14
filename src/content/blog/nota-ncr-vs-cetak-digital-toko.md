@@ -2,14 +2,14 @@
 title: "Nota NCR vs Cetak Digital"
 titleSeo: "Nota NCR vs Cetak Digital, Pilihan untuk Toko Palembang"
 excerpt: "Nota rangkap tiga dan nota cetak digital punya medan pakai berbeda. Ini cara memilih berdasarkan jumlah salinan, arsip, dan jam sibuk kasir."
-date: "2026-12-13"
+date: "2026-12-14"
 topik: "panduan"
 imgurl: "/img/blog/nota-ncr-vs-cetak-digital-toko.webp"
 imgPrompt: "Photorealistic photo of ##srifika## at a workbench in ##workshop## comparing two stacks of receipt books, one with carbonless NCR sheets fanned out to show the colored layers and one with digitally printed single sheets, a pen and a small order form on the table, Palembang, soft daylight from the side, realistic documentary photography, 4:3"
 imgalt: "Perbandingan buku nota NCR rangkap tiga dengan nota cetak digital di workshop Palembang"
 pengantar: "Di meja kasir toko bangunan, satu transaksi bisa menghasilkan tiga lembar nota yang berpindah ke tiga orang berbeda. Lembar untuk pembeli, lembar untuk kasir, lembar untuk arsip gudang. Begitu salah satu salinan pudar, sengketa kecil soal jumlah barang bisa menyita waktu setengah jam. Di titik itulah pemilihan jenis nota mulai terasa."
 kesimpulan: "Nota yang tepat bukan yang paling murah per lembar, tetapi yang salinannya tetap terbaca saat dibutuhkan dua tahun kemudian. Kalau Anda sedang menyiapkan nota untuk toko, kantor, atau klinik, kirim contoh nota lama dan jumlah rangkap yang dipakai ke WhatsApp Sriwijaya Grafika di 0852-1511-1125. Kami bantu tentukan susunan lembar dan jumlah buku yang masuk akal."
-draft: true
+draft: false
 published: true
 faq:
   - question: "Apa bedanya nota NCR dengan nota cetak digital biasa?"
