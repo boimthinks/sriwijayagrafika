@@ -2,14 +2,14 @@
 title: "Rambu APAR dan Hydrant"
 titleSeo: "Penempatan Rambu APAR dan Hydrant yang Sering Salah"
 excerpt: "Rambu APAR dan hydrant sering dipasang hanya supaya ada. Ini informasi wajib yang harus terbaca, ketinggian pasang, dan kesalahan yang muncul saat audit."
-date: "2026-12-14"
+date: "2026-12-16"
 topik: "panduan"
 imgurl: "/img/blog/rambu-apar-dan-hydrant-penempatan.webp"
 imgPrompt: "Photorealistic photo of ##srifika## measuring the mounting height of a red fire extinguisher sign on a factory corridor wall in ##workshop##, Palembang, with a tape measure in one hand and a stack of printed safety signs on a nearby table, extinguisher cabinet visible in the background, realistic documentary photography, 4:3"
 imgalt: "Pengukuran ketinggian pemasangan rambu APAR di koridor area kerja Palembang"
 pengantar: "Ada pemadam api di sudut ruangan, tapi tidak ada yang tahu posisinya sampai asap mulai mengepul. Rambu yang dipasang asal-asalan sering justru menambah kebingungan, karena menunjukkan arah yang salah atau menutupi tabung yang seharusnya terlihat. Pekerjaan kecil seperti ini jarang masuk pembicaraan, padahal dampaknya muncul di momen paling tidak tepat."
 kesimpulan: "Rambu APAR dan hydrant yang benar harus bisa dibaca dari jarak berjalan, tidak terhalang barang, dan sesuai dengan posisi unit yang nyata. Kalau Anda sedang menyiapkan atau merapikan rambu keselamatan untuk gedung, gudang, atau pabrik, kirim foto denah dan daftar titik APAR ke WhatsApp Sriwijaya Grafika di 0852-1511-1125 untuk diperiksa bersama."
-draft: true
+draft: false
 published: true
 faq:
   - question: "Apakah rambu APAR wajib ada di setiap ruangan?"
