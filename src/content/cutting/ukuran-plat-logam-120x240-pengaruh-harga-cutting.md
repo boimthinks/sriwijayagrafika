@@ -3,14 +3,14 @@ title: "Ukuran Plat dan Harga Cutting"
 titleSeo: "Pengaruh Ukuran Plat Logam 120 x 240 cm pada Harga Cutting"
 tipe: "artikel"
 excerpt: "Harga jasa potong plat dihitung per meter persegi, tetapi yang menentukan boros atau tidak adalah susunan pola di lembar 120 x 240 cm."
-date: "2026-12-16"
+date: "2026-12-17"
 kategori: "fiber-laser"
 imgurl: "/img/cutting-plat/ukuran-plat-logam-120x240-pengaruh-harga-cutting.webp"
 imgPrompt: "Photorealistic photo of ##srifika## standing beside a full 120 x 240 cm steel plate sheet laid on a laser cutting bed in ##workshop##, Palembang, holding a nesting layout printout with several panel modules outlined, cut metal panels stacked nearby, industrial overhead lighting, realistic documentary photography, 4:3"
 imgalt: "Lembar plat logam 120 x 240 cm dengan pola potong modul panel di workshop Palembang"
 pengantar: "Dua pesanan dengan luas bidang kerja sama bisa punya biaya potong yang berbeda jauh. Penyebabnya bukan tarif, bukan mesin, tetapi cara pola disusun di lembar plat. Selama pola tidak mengikuti grid lembar, sisa bahan menumpuk dan biaya per meter persegi yang terlihat murah berubah jadi mahal saat dijumlahkan."
 kesimpulan: "Harga cutting plat berbanding lurus dengan luas bidang kerja, dan luas bidang kerja ditentukan oleh susunan pola. Menyusun desain mengikuti grid 120 x 240 cm bisa menekan sisa bahan sampai di bawah sepuluh persen. Kirim file DXF atau gambar kerja Anda ke Sriwijaya Grafika di WhatsApp 0852-1511-1125, kami bantu hitung jumlah lembar dan estimasi biaya potongnya."
-published: false
+published: true
 faq:
   - question: "Kenapa ukuran plat logam standar 120 x 240 cm?"
     answer: "Ukuran itu adalah bidang kerja maksimal per lembar yang kami layani untuk material logam seperti stainless, aluminium, plat besi, dan galvanis. Luasnya 2,88 meter persegi. Kebutuhan yang lebih besar diselesaikan dengan menyambung beberapa panel, bukan dengan satu lembar raksasa."
