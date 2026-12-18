@@ -54,7 +54,7 @@ Demikian artikel singkat terkait bahan baku dan ciri-ciri huruf timbul yang berk
   
 Kontak :  
 Cv. Sriwijaya grafika   
-Hp / WhatsApp : 0851-00 888 748 (Telkomsel)  
+Hp / WhatsApp : 0852-1511-1125 (Telkomsel)  
 Tlp : (0711) - 561 4793  (Telkom)  
 Fax : (0711) - 571 5213  
 email : sriwijayagrafika@gmail.com  

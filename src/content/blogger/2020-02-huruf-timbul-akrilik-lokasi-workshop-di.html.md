@@ -26,7 +26,7 @@ Jika anda membutuhkan huruf timbul silahkan hubungi kami, konsultasikan kebutuha
 **CV. Sriwijaya Grafika - Palembang.**  
 Jl. AMD / Jl. Pertanian No.105 Rt. 29 Rw.05 kel. Talang Jambe, Kec. Sukarami Palembang.  
 Tlp : (0711) 561-4793 (Telkom)  
-Hp/WA : 0851 00888748 (As/Telkomsel)  
+Hp/WA : 0852-1511-1125 (As/Telkomsel)  
   
   
   

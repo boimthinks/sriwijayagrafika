@@ -61,8 +61,7 @@ _Jangan ragu untuk menghubungi kami...!!_
 **Sriwijaya grafika palembang**.  
 Jl. Pertanian (Masuk dari jalan AMD skitar 200 meter belok kekanan) No.105 Rt. 29 Rw.05 kel. Talang Jambe, Kec. Sukarami Palembang.  
   
-Tlp : (0711) 5614793 (Telkom)  
-Hp/WA : 0851 00888748 (As/Telkomsel)  
+Hp/WA : 0852-1511-1125 (As/Telkomsel)  
   
 Artikel ini dapat dicari menggunakan kata kunci : _Rambu K3 / keselamatan, pabrik rambu rambu, tempat pembuatan / produksi dan jual rambu di palembang._  
   

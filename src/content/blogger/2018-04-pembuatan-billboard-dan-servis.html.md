@@ -11,7 +11,7 @@ Apakah Anda sedang membutuhkan _jasa pembuatan billboard dipalembang_..? atau ju
 Tak perlu ragu,. hubungi kami sekarang juga..  
   
 **Kontak :** Cv. Sriwijaya grafika  
-Hp / WhatsApp : 0851-00 888 748 (Telkomsel)  
+Hp / WhatsApp : 0852-1511-1125 (Telkomsel)  
 Tlp : (0711) - 561 4793  (Telkom), Fax : (0711) - 571 5213  
   
 **Alamat workshop :** Jl. AMD / Jl. Pertanian No.105 Rt. 29 Rw.05 kel. Talang Jambe, Kec. Sukarami Palembang - Indonesia   
@@ -53,7 +53,7 @@ Selain melayani pembuatan billboard, saat ini kami juga menerima pesanan untuk p
 Kami siap melayani Anda...  
   
 **Cv. Sriwijaya grafika**  
-Hp / WhatsApp : 0851-00 888 748 (Telkomsel)  
+Hp / WhatsApp : 0852-1511-1125 (Telkomsel)  
 Tlp : (0711) - 561 4793  (Telkom)  
 Fax : (0711) - 571 5213  
 email : sriwijayagrafika@gmail.com  

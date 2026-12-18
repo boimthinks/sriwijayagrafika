@@ -25,7 +25,7 @@ Amplop yang dicetak bisa memakai amplop kosong yang banyak dijual ditoko kertas 
 **Percetakan sriwijaya grafika palembang**.  
 Jl. Pertanian No.105 Rt. 29 Rw.05 kel. Talang Jambe, Kec. Sukarami Palembang.  
 Tlp : (0711) 561-2091 (Telkom)  
-Hp/WA : 0851 00888748 (As/Telkomsel)  
+Hp/WA : 0852-1511-1125 (As/Telkomsel)  
 BBM : 5E77C511    
     
   

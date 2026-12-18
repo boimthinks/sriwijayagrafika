@@ -50,6 +50,6 @@ Artikel ini dapat ditemukan dengan kata kunci :
 
 Untuk pemesanan silahkan hubungi percetakan sriwijaya grafika palembang.  
 Tlp. 0711-561-4793  
-Hp/Wa. 0851-00888-748  
+Hp/Wa. 0852-1511-1125  
   
 

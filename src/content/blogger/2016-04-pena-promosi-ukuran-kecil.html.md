@@ -24,5 +24,5 @@ Pena ini dilengkapi dengan tali dan tombol tekan untuk mengeluarkan ataupun mema
 Untuk informasi lebih lanjut hubungi percetakan _Sriwijaya grafika palembang._  
   
 _Tlp : 0711-561 4793  
-Hp / Wa : 0851-00 888 748 _  
+Hp / Wa : 0852-1511-1125 _  
  

@@ -23,7 +23,7 @@ Untuk pemesanan neon box dan jenis reklame lainnya silahkan hubungi kami. Tak pe
 
 **CV. Sriwijaya grafika**  
 Kontak :  
-Hp / WhatsApp : 0851-00 888 748 (Telkomsel)  
+Hp / WhatsApp : 0852-1511-1125 (Telkomsel)  
 Tlp : (0711) - 561 4793  (Telkom)  
 Fax : (0711) - 571 5213  
 email : sriwijayagrafika@gmail.com  

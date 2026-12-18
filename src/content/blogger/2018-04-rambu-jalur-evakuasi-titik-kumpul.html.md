@@ -53,7 +53,7 @@ Artikel ini dapat dicari menggunakan kata kunci :
 _Kami siap melayani Anda.._  
   
 **Cv. Sriwijaya grafika**  
-Hp / WhatsApp : 0851-00 888 748 (Telkomsel)  
+Hp / WhatsApp : 0852-1511-1125 (Telkomsel)  
 Hp / WhatsApp : 0816-288-183 (Indosat)   
 Tlp : (0711) - 561 4793  (Telkom)  
 Fax : (0711) - 571 5213  

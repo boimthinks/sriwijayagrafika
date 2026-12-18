@@ -21,8 +21,7 @@ Foto diatas adalah salah satu contoh rambu yang telah kami produksi. Untuk artik
 CV. Sriwijaya grafika - palembang.  
 Jl. AMD / Jalan Pertanian No.105 Rt. 29 Rw.05 kel. Talang Jambe, Kec. Sukarami Palembang.  
   
-Tlp : (0711) 5614793 (Telkom)  
-Hp/WA : 0851 00888748 (Telkomsel)   
+Hp/WA : 0852-1511-1125 (Telkomsel)   
   
   
   

@@ -40,4 +40,4 @@ Spesifikasi :
 
  Info dan pemesanan silahkan menghubungi percetakan sriwijaya grafika palembang.  
 _Alamat :  _  
-_Jl. Pertanian No.105 Rt. 29 Rw.05 kel. Talang Jambe, Kec. Sukarami Palembang. Hp / Wa : 0851-00-888-748 Tlp.0711-5614793_
+_Jl. Pertanian No.105 Rt. 29 Rw.05 kel. Talang Jambe, Kec. Sukarami Palembang. Hp / Wa : 0852-1511-1125_

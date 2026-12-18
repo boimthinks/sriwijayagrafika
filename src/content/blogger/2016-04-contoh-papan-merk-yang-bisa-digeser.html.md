@@ -22,7 +22,7 @@ _kel. Talang Jambe, Kec. Sukarami  _
 _Palembang._   
   
 Tlp : 0711-561 4793  
-Hp / sms : 0851-00 888 748  
+Hp / sms : 0852-1511-1125  
   
   
   

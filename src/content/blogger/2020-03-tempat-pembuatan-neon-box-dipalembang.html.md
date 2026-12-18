@@ -6,7 +6,7 @@ slug: "2020-03-tempat-pembuatan-neon-box-dipalembang.html"
 metaDescription: "Tempat pembuatan neon box dipalembang yang terpercaya dan berkualitas. percayakan pembuatan reklame neon box anda kepada kami. Sriwijaya grafika telah dipercaya oleh banyak perusahaan untuk pembuatan berbagai jenis reklame dipalembang."
 ---
 
-Tempat pembuatan neon box dipalembang yang terpercaya dan berkualitas, Tlp/wa: 0711-5614793 / 0851-00-888-748. [Sriwijaya grafika](https://www.sriwijayagrafika.com/) melayani pesanan berbagai jenis reklame seperti tulisan timbul atau huruf timbul, rambu-rambu, papan nama toko, plang kantor, **pembuatan neon box** , pylon sign atau totem sign, dan sebagainya.  
+Tempat pembuatan neon box dipalembang yang terpercaya dan berkualitas, Tlp/wa: 0852-1511-1125. [Sriwijaya grafika](https://www.sriwijayagrafika.com/) melayani pesanan berbagai jenis reklame seperti tulisan timbul atau huruf timbul, rambu-rambu, papan nama toko, plang kantor, **pembuatan neon box** , pylon sign atau totem sign, dan sebagainya.  
   
 
 
@@ -19,7 +19,7 @@ Anda butuh neon box..? tak perlu ragu !.. percayakan pembuatan neon box anda kep
 
 Hubungi kami : Sriwijaya Grafika Palembang
 
-Tlp/wa: 0711-5614793 / 0851-00-888-748
+Tlp/wa: 0852-1511-1125
 
     
 
@@ -42,7 +42,7 @@ Untuk informasi lebih lanjut terkait neon box ataupun jenis reklame lainnya sila
 **CV. Sriwijaya grafika - Advertising**  
   
 Kontak :  
-Hp / WhatsApp : 0851-00 888 748 (Telkomsel)  
+Hp / WhatsApp : 0852-1511-1125 (Telkomsel)  
 Tlp : (0711) - 561 4793  (Telkom)  
 email : sriwijayagrafika@gmail.com  
 Facebook : sriwijayagrafika  

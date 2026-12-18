@@ -35,7 +35,7 @@ Harga murah, produk berkualitas dan dapat di andalkan, membuat percetakan sriwij
 _Jl. AMD / jl. Pertanian No.105 Rt. 29 Rw.05 kel. Talang Jambe, Kec. Sukarami Palembang.  _  
 
 
-_Hp/WA. 0851-00-888-748  _
+_Hp/WA. 0852-1511-1125  _
 
 _Tlp. (0711) 561-_ 4793  
   

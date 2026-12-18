@@ -27,7 +27,7 @@ Kami adalah salah satu percetakan dipalembang yang menerima pesanan buku nota, f
 **Percetakan sriwijaya grafika palembang.**  
 Jl. Pertanian No.105 Rt. 29 Rw.05 kel. Talang Jambe, Kec. Sukarami Palembang.  
 Tlp : (0711) 561-4793  
-Hp / Wa : 0851-00 888 748   
+Hp / Wa : 0852-1511-1125   
   
   
 

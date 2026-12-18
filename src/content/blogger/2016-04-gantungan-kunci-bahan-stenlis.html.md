@@ -18,4 +18,4 @@ Lebih terlihat mewah dan elegan, oleh sebab itulah gantungan kunci stenlis masih
 Alamat:  
 Jl. Pertanian No.105 Rt. 29 Rw.05 kel. Talang Jambe, Kec. Sukarami Palembang.  
 Tlp : 0711-561 4793  
-Hp / sms : 0851-00 888 748
+Hp / sms : 0852-1511-1125

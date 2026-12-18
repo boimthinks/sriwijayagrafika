@@ -6,7 +6,7 @@ slug: "2020-01-pemesanan-huruf-timbul-fungsi-keunggulan.html"
 metaDescription: "Tempat pembuatan huruf timbul terbaik di palembang. Sriwijaya grafika merupakan advertising palembang yang telah berpengalaman dibidang pembuatan reklame, khususnya huruf timbul."
 ---
 
-Apakah anda sedang mencari tempat pembuatan huruf timbul atau jenis reklame lainnya?  Jangan ragu, silahkan HUBUNGI KAMI di nomor **telepon/WA: 0851-00-888-748 / (0711)-5614793**  
+Apakah anda sedang mencari tempat pembuatan huruf timbul atau jenis reklame lainnya?  Jangan ragu, silahkan HUBUNGI KAMI di nomor **telepon/WA: 0852-1511-1125**  
   
 **Sriwijaya grafika** merupakan salah satu [advertising di palembang](https://sriwijayagrafika.com/) yang melayani pesanan untuk pembuatan huruf timbul dan produk reklame lainnya. Dengan bekal pengalaman bertahun-tahun dalam melayani pelanggan dan ditunjang oleh tenaga kerja yang profesional membuat sriwijaya grafika kini telah dipercaya oleh berbagai perusahaan untuk bekerjasama dalam pembuatan berbagai jenis reklame. Dengan tetap memperhatikan kualitas dan ketepatan waktu dalam menyelesaikan pekerjaan, kami selalu berusaha untuk memberikan harga dan pelayanan terbaik bagi pelanggan.  
   
@@ -56,7 +56,7 @@ Untuk pemesanan dan untuk mendapat informasi lebih lanjut terkait huruf timbul a
   
 Kontak :  
 Cv. Sriwijaya grafika   
-Hp / WhatsApp : 0851-00 888 748 (Telkomsel)  
+Hp / WhatsApp : 0852-1511-1125 (Telkomsel)  
 Tlp : (0711) - 561 4793  (Telkom)  
 Fax : (0711) - 571 5213  
 email : sriwijayagrafika@gmail.com  

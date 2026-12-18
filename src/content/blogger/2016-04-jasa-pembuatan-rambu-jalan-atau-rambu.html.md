@@ -10,7 +10,7 @@ Sriwijaya grafika menerima pesanan untuk pembuatan rambu jalan atau rambu lalu l
   
 
 
-[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBokBfFNJvH6Ld0EdVpuVCtVRwJd06o9gqLzSvKtV587LS5UfesOeOdK_N0w95gQLQ2l9ocivrPJ5xPzD86Zb-pjMpgdSIwtTaHEsZ2MwWN7DhWttMlS1vcaNrP_qUMpFnF1hQGE6gykPC/s1600/Rambu+jalan+lalu+lintas+-+Sriwijaya+grafika-085100888748.jpeg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBokBfFNJvH6Ld0EdVpuVCtVRwJd06o9gqLzSvKtV587LS5UfesOeOdK_N0w95gQLQ2l9ocivrPJ5xPzD86Zb-pjMpgdSIwtTaHEsZ2MwWN7DhWttMlS1vcaNrP_qUMpFnF1hQGE6gykPC/s1600/Rambu+jalan+lalu+lintas+-+Sriwijaya+grafika-085100888748.jpeg)
+[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBokBfFNJvH6Ld0EdVpuVCtVRwJd06o9gqLzSvKtV587LS5UfesOeOdK_N0w95gQLQ2l9ocivrPJ5xPzD86Zb-pjMpgdSIwtTaHEsZ2MwWN7DhWttMlS1vcaNrP_qUMpFnF1hQGE6gykPC/s1600/Rambu+jalan+lalu+lintas+-+Sriwijaya+grafika-0852-1511-1125.jpeg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBokBfFNJvH6Ld0EdVpuVCtVRwJd06o9gqLzSvKtV587LS5UfesOeOdK_N0w95gQLQ2l9ocivrPJ5xPzD86Zb-pjMpgdSIwtTaHEsZ2MwWN7DhWttMlS1vcaNrP_qUMpFnF1hQGE6gykPC/s1600/Rambu+jalan+lalu+lintas+-+Sriwijaya+grafika-0852-1511-1125.jpeg)
 
   
 Rambu lalu lintas yang umumnya dipesan ditempat kami berukuran diameter 75 cm,  60 cm dan 40 cm dengan  bentuk bulat, persegi panjang, persegi empat diagonal atau belah ketupat, dan bentuk khusus (misalnya segi 8 seperti rambu bertuliskan STOP pada foto diatas). Biasanya gambar rambu terbuat dari bahan stiker yang dapat memantulkan cahaya (stiker reflektif ataupun stiker scotlite) dengan tujuan supaya rambu dapat terlihat jelas pada siang dan malam hari.  
@@ -43,8 +43,7 @@ Selain rambu jalan atau rambu lalu lintas seperti yang tampak pada foto diatas, 
   
 _**Percetakan sriwijaya grafika palembang.**_  
 _** ** Jl. AMD / Jalan Pertanian No.105 Rt. 29 Rw.05 kel. Talang Jambe, Kec. Sukarami Palembang.  
-Tlp : (0711) 5614793 (Telkom)  
-Hp/WA : 0851 00888748 (Telkomsel)_  
+Hp/WA : 0852-1511-1125 (Telkomsel)_  
   
 
 

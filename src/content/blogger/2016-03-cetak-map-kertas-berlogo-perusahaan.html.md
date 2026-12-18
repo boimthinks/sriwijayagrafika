@@ -18,7 +18,7 @@ Dengan memakai map berlogo perusahaan untuk keperluan kerja tentu saja akan memb
 Untuk informasi lebih lanjut silahkan menghubungi percetakan _Sriwijaya grafika palembang._  
   
 _Tlp : 0711-561 4793  
-Hp / Wa : 0851-00 888 748 _  
+Hp / Wa : 0852-1511-1125 _  
   
   
 Artikel ini dapat dicari dengan kata kunci:  

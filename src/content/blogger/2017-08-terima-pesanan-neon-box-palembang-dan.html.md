@@ -22,7 +22,7 @@ Selain melayani pembuatan reklame kami juga menerima pesanan produk percetakan s
 ##  Kontak dan Alamat :
 
 **Percetakan sriwijaya grafika palembang**  
-Hp / WhatsApp : 0851-00 888 748 (Telkomsel)  
+Hp / WhatsApp : 0852-1511-1125 (Telkomsel)  
 Tlp : (0711) - 561 4793  (Telkom)   
 Facebook : sriwijayagrafika   
   

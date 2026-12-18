@@ -19,7 +19,7 @@ Foto diatas adalah salah satu contoh _pylon sign_ atau _totem sign_ yang pernah 
 
 Sriwijaya Grafika
 
-Tlp. 0711-5614793 / Hp/Wa.0851-00888-748
+Hp/Wa.0852-1511-1125
 
   
 
@@ -40,7 +40,7 @@ Bentuk Totem atau pylon sangat bervariasi, dan yang pasti dapat dibuat sesuai de
 **CV. Sriwijaya grafika - Advertising**  
   
 Kontak :  
-Hp / WhatsApp : 0851-00 888 748 (Telkomsel)  
+Hp / WhatsApp : 0852-1511-1125 (Telkomsel)  
 Tlp : (0711) - 561 4793  (Telkom)  
 email : sriwijayagrafika@gmail.com  
 Facebook : sriwijayagrafika  

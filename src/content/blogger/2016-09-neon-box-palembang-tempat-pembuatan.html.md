@@ -17,7 +17,7 @@ Sedang mencari **tempat pembuatan neon box di Palembang**? Jangan ragu untuk men
 **Alamat workshop sriwijaya grafika palembang**.  
 Jl. AMD / Jl. Pertanian No.105 Rt. 29 Rw.05 kel. Talang Jambe, Kec. Sukarami Palembang.  
 Tlp : (0711) 561-4793 (Telkom)  
-Hp/WA : 0851 00888748 (As/Telkomsel)  
+Hp/WA : 0852-1511-1125 (As/Telkomsel)  
 BBM : D635F5EC / 5E77C511  
   
 
@@ -82,7 +82,7 @@ _Jangan ragu untuk menghubungi kami...!!_
 **Sriwijaya grafika palembang**.  
 Jl. AMD / Jl. Pertanian No.105 Rt. 29 Rw.05 kel. Talang Jambe, Kec. Sukarami Palembang.  
 Tlp :  (0711) 561-4793 (Telkom)  
-Hp/WA : 0851 00888748 (As/Telkomsel)  
+Hp/WA : 0852-1511-1125 (As/Telkomsel)  
 BBM : D635F5EC / 5E77C511  
   
   

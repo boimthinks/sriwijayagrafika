@@ -4,7 +4,6 @@ import Navbar from '@components/Navbar.astro';
 import Footer from '@components/Footer.astro';
 import { BUSINESS_INFO } from '@lib/data';
 import {
-  Phone,
   MapPin,
   Clock,
   MessageCircle,
@@ -67,7 +66,6 @@ const legalitas = [
   { label: 'Tanda Daftar Perusahaan (TDP)', value: '060634623189' },
   { label: 'Nomor Pokok Wajib Pajak (NPWP)', value: '82.200.035.2-307.000' },
   { label: 'Alamat', value: 'Jl. Pertanian No. 105, Talang Jambe, Kec. Sukarami, Kota Palembang' },
-  { label: 'Telepon', value: '0711-5614793' },
   { label: 'Email', value: 'sriwijayagrafika@gmail.com' },
 ];
 
@@ -123,7 +121,7 @@ const aboutPageSchema = {
       description:
         'Perusahaan advertising, reklame, dan percetakan di Palembang sejak 2006. Produksi huruf timbul LED, neon box, papan nama toko, rambu K3, dan cutting CNC.',
       foundingDate: '2006',
-      telephone: ['+6285215111125', '+627115614793'],
+      telephone: '+6285215111125',
       email: 'sriwijayagrafika@gmail.com',
       priceRange: '$$',
       address: {
@@ -521,13 +519,6 @@ const aboutPageSchema = {
           >
             <MessageCircle className="w-4 h-4 text-[#25d366]" />
             <span>WhatsApp 0852-1511-1125</span>
-          </a>
-          <a
-            href="tel:+627115614793"
-            class="flex items-center gap-2 text-sm font-semibold text-neutral-700 hover:text-[#224da8] transition-colors mb-2"
-          >
-            <Phone className="w-4 h-4 text-[#224da8]" />
-            <span>Kantor (0711) 5614793</span>
           </a>
           <a
             href="mailto:sriwijayagrafika@gmail.com"
