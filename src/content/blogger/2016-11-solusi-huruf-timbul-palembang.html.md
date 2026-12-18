@@ -10,7 +10,7 @@ metaDescription: ""
 
 Jika memang benar anda sedang mencari dan membutuhkan **jasa pembuatan huruf timbul** yg baik di daerah palembang saat ini, sebaiknya anda mengetahui 2 hal ini dulu sehingga anda yakin mengapa [Sriwijaya Grafika](https://sriwijayagrafika.com/) adalah patner advertising yg tepat bagi anda untuk project ini.
 
-[ ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4wcYhNj96BZmj83qR8nDTZ2WMlclHJIYAdExB7UB4u5fEV0rC3MitoILYOxYjzLZkcU57QT7VBVBiCGJeRxulG0aUI78r1xJMvElRai0qglA3HeGaTETkswTpNh6ln9L8qHAENhwjj698/s1600/telpon-sriwijaya-grafika.png) ](tel:085100888748)
+[ ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4wcYhNj96BZmj83qR8nDTZ2WMlclHJIYAdExB7UB4u5fEV0rC3MitoILYOxYjzLZkcU57QT7VBVBiCGJeRxulG0aUI78r1xJMvElRai0qglA3HeGaTETkswTpNh6ln9L8qHAENhwjj698/s1600/telpon-sriwijaya-grafika.png) ](tel:+6285215111125)
 
 Sebenarnya apa kaitannya huruf timbul dengan citra usaha, instansi atau perusahaan anda? Dan kenapa Sriwijaya Grafika merupakan patner yang tepat untuk project ini ? 
 
@@ -101,7 +101,7 @@ Berapa harga atau biaya pembuatan huruf timbul di Palembang saat ini ?
 
 Untuk perhitungan harga berdasarkan berapa panjang atau lebarnya huruf dan satuan cm dan total jumlah huruf yang akan dibuat. Untuk info harga per cm nya silahkan langsung hubungi Sriwijaya Grafika sekarang.
 
-[ ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiaiBImiEufI8bn8_0Tvo5xvom4WvwFMeUk-f8_GV4XzIn4IAhyphenhyphen2wxanVYAH_Wm4ce4KqqhGHLxSQM8N06ut8n-KAiKgYex-zqUlthVCCtXDM6MWVbbD2fvsa8SQ4-8BnX11jHRWuMyF315/s1600/kontak-sriwijaya-grafika-1.png) ](tel:085100888748)
+[ ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiaiBImiEufI8bn8_0Tvo5xvom4WvwFMeUk-f8_GV4XzIn4IAhyphenhyphen2wxanVYAH_Wm4ce4KqqhGHLxSQM8N06ut8n-KAiKgYex-zqUlthVCCtXDM6MWVbbD2fvsa8SQ4-8BnX11jHRWuMyF315/s1600/kontak-sriwijaya-grafika-1.png) ](tel:+6285215111125)
 
   
 
@@ -117,6 +117,6 @@ Sepertinya belum butuh jasa pembuatan huruf timbul deh, nanti aja lah tunggu tok
 
 Hal ini mungkin kecil, akan tetapi, “jika anda sendiri tidak bangga ketika melihat tulisan nama anda, lalu kenapa orang lain harus repot memperhatikan.” Menciptakan loyal customer itu membutuhkan proses, dan akan terlambat jika tidak dimulai dari sekarang. Sampai di sini, setelah mengetahui jenis-jenis huruf timbulnya maka sekarang saatnya Anda memilih mana yang tepat untuk usaha dan konsep Anda dan tentunya Sriwijaya Grafika sudah siap mendengarkan konsep anda mewujudnya. Let’s make your name and logo stand out.
 
-[ ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhXaw1v_C20i8IGFfhKws1V8CxheVZfXwpeO2lx8UqCQX7eZBpZOANKJjyb-TNPgYKRdyD7sYTeTmlbBohelKNiFHL2zl8ibzCDtBEGEUMYK9ZZEmq30tjluzztg9KSSigH4Tmw4loLP8lN/s1600/nomor-telpon-dan-wa-sriwijaya-grafika-1.png)](tel:085100888748)   
+[ ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhXaw1v_C20i8IGFfhKws1V8CxheVZfXwpeO2lx8UqCQX7eZBpZOANKJjyb-TNPgYKRdyD7sYTeTmlbBohelKNiFHL2zl8ibzCDtBEGEUMYK9ZZEmq30tjluzztg9KSSigH4Tmw4loLP8lN/s1600/nomor-telpon-dan-wa-sriwijaya-grafika-1.png)](tel:+6285215111125)   
   
 

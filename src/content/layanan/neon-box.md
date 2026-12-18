@@ -92,7 +92,7 @@ Ingin berkonsultasi langsung atau melihat contoh sampel material? Anda bisa lang
 
 **Sriwijaya Grafika Palembang**  
 Jl. AMD / Pertanian No.105, RT.29/RW.05, Talang Jambe, Kec. Sukarami, Kota Palembang, Sumatera Selatan 30155.  
-Telepon / WA: **0852-1511-1125** / **0851-0088-8748**
+Telepon / WA: **0852-1511-1125**
 
 Kami melayani pemesanan, pengiriman, dan jasa pemasangan neon box untuk seluruh wilayah Kota Palembang serta kabupaten/kota di Sumatera Selatan seperti Indralaya (Ogan Ilir), Kayuagung (OKI), Sekayu (Muba), Pangkalan Balai (Banyuasin), Muara Enim, Lahat, Prabumulih, Pagaralam, hingga Lubuklinggau.
 

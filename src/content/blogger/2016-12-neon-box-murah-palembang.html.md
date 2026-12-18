@@ -11,7 +11,7 @@ Neon box bukan sekedar media promosi tapi sarana agar orang jatuh cinta pada bra
   
 
 
-[ ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4wcYhNj96BZmj83qR8nDTZ2WMlclHJIYAdExB7UB4u5fEV0rC3MitoILYOxYjzLZkcU57QT7VBVBiCGJeRxulG0aUI78r1xJMvElRai0qglA3HeGaTETkswTpNh6ln9L8qHAENhwjj698/s1600/telpon-sriwijaya-grafika.png) ](tel:085100888748)
+[ ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4wcYhNj96BZmj83qR8nDTZ2WMlclHJIYAdExB7UB4u5fEV0rC3MitoILYOxYjzLZkcU57QT7VBVBiCGJeRxulG0aUI78r1xJMvElRai0qglA3HeGaTETkswTpNh6ln9L8qHAENhwjj698/s1600/telpon-sriwijaya-grafika.png) ](tel:+6285215111125)
 
   
 Sebelum bicara harga dan jenis, ada baiknya Anda tahu ini, apa fungsi neon box sebenarnya ? 
@@ -42,7 +42,7 @@ Kurang nyaman rasanya jika kita bicara harga duluan sebelum bicara tentang desig
 
 _That’s why don’t hesitate to call us for further discussion_
 
-[ ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCJ8QwAwM_c9kmYg4Hf0dVq37NY7_OslYwaTkC0a_B2sXj7QkR0e886WEJc01e4Eo2ctcZO1cvdSIz3vsA210BWFpBuOjgR00G73Bv-a0qb2kVOX8GS6fvhy-oEPGNcZ_atgMoNQUDq9Dy/s1600/kontak-sriwijaya-grafika-1.png) ](tel:085100888748)
+[ ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCJ8QwAwM_c9kmYg4Hf0dVq37NY7_OslYwaTkC0a_B2sXj7QkR0e886WEJc01e4Eo2ctcZO1cvdSIz3vsA210BWFpBuOjgR00G73Bv-a0qb2kVOX8GS6fvhy-oEPGNcZ_atgMoNQUDq9Dy/s1600/kontak-sriwijaya-grafika-1.png) ](tel:+6285215111125)
 
   
 Bahan atau jenis neon box yang bagus itu seperti apa ya...? 
@@ -128,5 +128,5 @@ Apakah sriwijaya grafika layak untuk dipercaya?
 
 Sriwijaya Grafika sudah terbentuk sejak lama dan kami selalu berusaha untuk memberikan yang terbaik bagi pelanggan. Jika pelayanan kami buruk dan pesanan dikerjakan asal-asalan maka tidak akan mungkin ada artikel ini, mungkin kami sudah bangkrut atau gulung tikar karena tidak ada pelanggan. _But thanks to God, Alhamdulillah_ , sejauh ini workshop kami terus berkembang dan telah menjalin banyak relasi baik ke perusahaan, kontraktor, agensi, dan perseorangan.  
   Sriwijaya Grafika didirikan untuk membantu Anda dan bukan untuk membunuh bisnis Anda.  
-[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdlkseOckYWNqyMKggqv_18w7GqDcVv1Mgll4FkeswZUIwRAbfpAgmsIXreoCwu5VgdswoI5MauW-P8TQXw2_b4Xem-1syVVzF3hRKMhmlHQBSEAaewi6p0y4KkL31ynPHPPZcR7JYLdHb/s1600/nomor-telpon-dan-wa-sriwijaya-grafika-1.png) ](tel:085100888748)   
+[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdlkseOckYWNqyMKggqv_18w7GqDcVv1Mgll4FkeswZUIwRAbfpAgmsIXreoCwu5VgdswoI5MauW-P8TQXw2_b4Xem-1syVVzF3hRKMhmlHQBSEAaewi6p0y4KkL31ynPHPPZcR7JYLdHb/s1600/nomor-telpon-dan-wa-sriwijaya-grafika-1.png) ](tel:+6285215111125)   
 
