@@ -32,14 +32,16 @@ interface Props {
     structuredData,
   } = Astro.props;
 
-const siteUrl = Astro.site?.toString() || import.meta.env.APP_URL || 'https://sriwijayagrafika.com';
+const siteUrlRaw = Astro.site?.toString() || import.meta.env.APP_URL || 'https://sriwijayagrafika.com';
+// Buang trailing slash supaya @id dan url konsisten di seluruh situs.
+const siteUrl = siteUrlRaw.replace(/\/+$/, '');
 const canonical = canonicalUrl || new URL(Astro.url.pathname, siteUrl).toString();
 const fullOgImage = ogImage.startsWith('http') ? ogImage : new URL(ogImage, siteUrl).toString();
 
 const localBusinessSchema = {
   '@context': 'https://schema.org',
   '@type': 'LocalBusiness',
-  '@id': `${siteUrl}#business`,
+  '@id': `${siteUrl}/#business`,
   name: BUSINESS_INFO.name,
   description: description,
   url: siteUrl,

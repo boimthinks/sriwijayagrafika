@@ -19,12 +19,14 @@ const contactSchema = {
   mainEntity: {
     '@type': 'LocalBusiness',
     name: BUSINESS_INFO.name,
-    telephone: [`+62${BUSINESS_INFO.phone1}`],
+    '@id': `${Astro.site}/#business`,
+    url: `${Astro.site}/`,
+    telephone: `+62${BUSINESS_INFO.phone1.substring(1)}`,
     email: 'sriwijayagrafika@gmail.com',
     address: {
       '@type': 'PostalAddress',
-      streetAddress: 'Jl. AMD Jl. Pertanian No.105, RT.029/RW.005, Talang Jambe',
-      addressLocality: 'Kota Palembang',
+      streetAddress: BUSINESS_INFO.address,
+      addressLocality: 'Palembang',
       addressRegion: 'Sumatera Selatan',
       postalCode: '30155',
       addressCountry: 'ID',
@@ -163,7 +165,7 @@ const contactSchema = {
                 <span class="text-xs font-extrabold">1</span>
               </div>
               <div>
-                <h4 class="font-bold text-sm text-neutral-800">Konsultasi Gratis</h4>
+                <h3 class="font-bold text-sm text-neutral-800">Konsultasi Gratis</h3>
                 <p class="text-xs text-neutral-500 mt-0.5">Diskusikan kebutuhan signage tanpa biaya, tanpa komitmen.</p>
               </div>
             </div>
@@ -172,7 +174,7 @@ const contactSchema = {
                 <span class="text-xs font-extrabold">2</span>
               </div>
               <div>
-                <h4 class="font-bold text-sm text-neutral-800">Mockup 3D</h4>
+                <h3 class="font-bold text-sm text-neutral-800">Mockup 3D</h3>
                 <p class="text-xs text-neutral-500 mt-0.5">Lihat desain Anda dalam bentuk 3D sebelum produksi.</p>
               </div>
             </div>
@@ -181,7 +183,7 @@ const contactSchema = {
                 <span class="text-xs font-extrabold">3</span>
               </div>
               <div>
-                <h4 class="font-bold text-sm text-neutral-800">Garansi 1 Tahun</h4>
+                <h3 class="font-bold text-sm text-neutral-800">Garansi 1 Tahun</h3>
                 <p class="text-xs text-neutral-500 mt-0.5">Semua instalasi signage dilindungi garansi penuh.</p>
               </div>
             </div>
@@ -190,7 +192,7 @@ const contactSchema = {
                 <span class="text-xs font-extrabold">4</span>
               </div>
               <div>
-                <h4 class="font-bold text-sm text-neutral-800">Respon Cepat</h4>
+                <h3 class="font-bold text-sm text-neutral-800">Respon Cepat</h3>
                 <p class="text-xs text-neutral-500 mt-0.5">Tim kami merespon pesan dengan cepat dan personal.</p>
               </div>
             </div>

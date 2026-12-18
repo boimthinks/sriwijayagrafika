@@ -10,8 +10,12 @@ const mediaSchema = {
   '@type': 'Article',
   headline: 'Profil & Liputan Media Sriwijaya Grafika Palembang',
   description: GENERAL_DESCRIPTION.slice(0, 160),
-  author: { '@type': 'Organization', name: 'Sriwijaya Grafika' },
-  publisher: { '@type': 'Organization', name: 'Sriwijaya Grafika' },
+  author: {
+    '@type': 'Organization',
+    '@id': 'https://sriwijayagrafika.com/#organization',
+    name: 'Sriwijaya Grafika',
+  },
+  publisher: { '@id': 'https://sriwijayagrafika.com/#business' },
 };
 ---
 

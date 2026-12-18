@@ -21,9 +21,9 @@ export default function AboutAndMediaIsland({ mediaCoverages, videos, fullArticl
               <Heart className="w-3.5 h-3.5 fill-emerald-500 text-emerald-500" />
               <span>Socio-Enterprise lokal</span>
             </div>
-            <h3 className="text-2xl md:text-3xl font-extrabold text-[#224da8] tracking-tight">
+            <h1 className="text-2xl md:text-3xl font-extrabold text-[#224da8] tracking-tight">
               Lebih Dekat Dengan <span className="text-[#ff6634]">Sriwijaya Grafika</span>
-            </h3>
+            </h1>
             <p className="text-sm text-neutral-600 leading-relaxed font-normal">
               {generalDescription}
             </p>

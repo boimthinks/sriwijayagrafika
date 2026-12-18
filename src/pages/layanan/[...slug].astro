@@ -106,21 +106,7 @@ const breadcrumbSchema = {
   ]
 };
 
-const faqSchema = data.faqs.length > 0 ? {
-  '@context': 'https://schema.org',
-  '@type': 'FAQPage',
-  'mainEntity': data.faqs.map(f => ({
-    '@type': 'Question',
-    'name': f.question,
-    'acceptedAnswer': {
-      '@type': 'Answer',
-      'text': f.answer
-    }
-  }))
-} : null;
-
 const allSchemas: object[] = [serviceSchema, breadcrumbSchema];
-if (faqSchema) allSchemas.push(faqSchema);
 ---
 
 <Layout

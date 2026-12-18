@@ -58,8 +58,10 @@ const articleSchema = {
   wordCount: readingTime * 200,
   author: {
     '@type': 'Organization',
+    '@id': 'https://sriwijayagrafika.com/#tim-redaksi',
     name: AUTHOR_NAME,
     url: 'https://sriwijayagrafika.com',
+    parentOrganization: { '@id': 'https://sriwijayagrafika.com/#business' },
   },
   publisher: {
     '@type': 'LocalBusiness',
@@ -91,21 +93,7 @@ const breadcrumbSchema = {
   ],
 };
 
-const faqSchema = data.faq && data.faq.length > 0 ? {
-  '@context': 'https://schema.org',
-  '@type': 'FAQPage',
-  'mainEntity': data.faq.map(f => ({
-    '@type': 'Question',
-    'name': f.question,
-    'acceptedAnswer': {
-      '@type': 'Answer',
-      'text': f.answer
-    }
-  }))
-} : null;
-
 const allSchemas: object[] = [articleSchema, breadcrumbSchema];
-if (faqSchema) allSchemas.push(faqSchema);
 ---
 
 <Layout
