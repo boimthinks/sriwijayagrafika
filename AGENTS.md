@@ -298,3 +298,32 @@ All planned single-page sections will follow the **same pattern as layanan**. Wh
 - Add Navbar entry if user-facing (e.g. add `blog` to `current` union and `menuItems` array). Update `src/pages/sitemap.astro` HTML sitemap.
 - If a section needs an island (e.g. comment widget, share buttons), create a small `.tsx` with `client:visible` — don't reach for full React unless necessary.
 
+---
+
+## Standar Wajib Artikel dan Draft (rujukan AGENTS.md induk)
+
+Berlaku untuk semua artikel dan draft koleksi `blog` dan `cutting`. Rujukan
+lengkap: `AGENTS.md` induk bagian `Standar Wajib Artikel dan Draft`.
+
+- Draft baru wajib `draft: true`; jangan ubah manual, terbitkan lewat
+  `python3 _workflow/terbit.py terbit --site sriwijayagrafika.com`.
+- Judul SEO 50-60 karakter, description/meta (excerpt) 110-160 karakter, tanpa
+  em dash, en dash, emoji, atau pola AI. Semua fakta dari
+  `SUMBER-PENGETAHUAN.md`.
+- Gambar lokal `.webp` dengan nama file = slug artikel; `imgPrompt` bahasa
+  Inggris satu paragraf sesuai placeholder `##srifika##` dan `##workshop##`.
+- Artikel pilar (>=600 kata, intent komersial) wajib punya minimal satu tabel
+  komparasi markdown (3-4 kolom, baris `|---|`) dan blok FAQ minimal 3
+  pertanyaan (disarankan 4-6) sejak tahap draft, bukan menunggu terbit.
+- FAQ project ini: frontmatter `faq` array `{ question, answer }` minimal 3
+  butir (disarankan 4-6), dirender halaman blog/cutting. `FAQPage` JSON-LD
+  DILARANG ditambahkan.
+- Audit wajib sebelum draft dianggap selesai (dari folder induk):
+  `python3 _workflow/audit_pilar.py --draft --site sriwijayagrafika.com --rinci`,
+  `python3 _workflow/audit_teknis.py --site sriwijayagrafika.com --rinci`,
+  `python3 _workflow/cek_tautan.py --site sriwijayagrafika.com`,
+  `python3 _workflow/status.py --stok`. Wajib 0 kurang tabel/FAQ, 0 judul
+  kembar, 0 judul/description di luar rentang, 0 tautan internal rusak.
+  Gambar yang belum ada dicatat menunggu Fase B.
+- Wajib lolos enam butir Gerbang Kepatuhan Spam Google di `AGENTS.md` induk.
+
