@@ -1,6 +1,6 @@
 ---
 title: "Izin Reklame Palembang"
-titleSeo: "Panduan Izin Reklame Palembang, Syarat, Biaya, dan Timeline yang Wajib Anda Tahu"
+titleSeo: "Panduan Izin Reklame Palembang: Syarat, Biaya, Timeline"
 excerpt: "Syarat, biaya, dan timeline izin reklame di Palembang. Panduan lengkap agarsignage Anda tidak kena bongkar Satpol PP."
 date: "2026-02-09"
 topik: "panduan"

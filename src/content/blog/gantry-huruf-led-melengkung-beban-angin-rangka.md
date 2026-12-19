@@ -1,7 +1,7 @@
 ---
 title: "Gantry Huruf LED Melengkung"
 titleSeo: "Gantry Huruf LED Melengkung, Beban Angin atau Rangka Salah"
-excerpt: "Gantry huruf LED yang melendut di tengah biasanya bukan karena angin. Lebih sering karena profil terlalu kecil untuk bentang, atau arah profil dipasang terbalik."
+excerpt: "Gantry huruf LED melendut di tengah biasanya bukan karena angin. Lebih sering karena profil terlalu kecil untuk bentang, atau arah profil terbalik."
 date: "2026-11-30"
 draft: false
 topik: "teknis"

@@ -2,7 +2,7 @@
 title: "Penyebab Neon Box Redup"
 titleSeo: "Penyebab Neon Box Redup dan Cara Mengatasi Driver LED Rusak"
 slug: "penyebab-neon-box-redup-driver-led-rusak"
-excerpt: "Penyebab neon box redup bisa jadi karena driver rusak, voltage drop, atau thermal derating. Pelajari cara mendiagnosis dengan multimeter dan solusi tepatnya di sini."
+excerpt: "Penyebab neon box redup bisa jadi karena driver rusak, voltage drop, atau thermal derating. Pelajari cara mendiagnosis dengan multimeter dan solusi tepatnya."
 date: "2026-08-17"
 topik: "teknis"
 imgurl: "/img/blog/penyebab-neon-box-redup-driver-led-rusak.webp"

@@ -1,6 +1,6 @@
 ---
 title: "Papan Nama per Usaha"
-titleSeo: "Papan Nama Klinik, Bengkel, dan Kantor, Apa Saja yang Beda Secara Teknis"
+titleSeo: "Papan Nama Klinik, Bengkel, dan Kantor: Apa Bedanya"
 excerpt: "Beda papan nama klinik, bengkel, dan kantor bukan cuma soal tampilan. Ini spesifikasi material, pencahayaan, dan info wajib di tiap jenis usaha."
 date: "2026-09-27"
 topik: "panduan"

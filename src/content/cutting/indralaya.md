@@ -1,6 +1,6 @@
 ---
 title: "Laser Cutting Indralaya"
-titleSeo: "Jasa Cutting Laser Akrilik & Plat Indralaya Ogan Ilir Terdekat"
+titleSeo: "Jasa Cutting Laser Akrilik dan Plat Indralaya Ogan Ilir"
 tipe: "daerah"
 jarak: "± 45 Menit via Tol"
 excerpt: "Layanan jasa laser cutting plat besi, stainless steel, potong akrilik, dan CNC router ACP untuk wilayah Indralaya, Tanjung Senai, dan Kabupaten Ogan Ilir."

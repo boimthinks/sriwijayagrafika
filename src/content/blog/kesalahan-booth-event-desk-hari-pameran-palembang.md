@@ -1,6 +1,6 @@
 ---
 title: "Booth Pameran Gagal Pasang"
-titleSeo: "Kesalahan Booth Event Desk yang Baru Ketahuan di Hari Pameran"
+titleSeo: "Kesalahan Booth Event Desk yang Baru Ketahuan Saat Pameran"
 excerpt: "Booth pameran di Palembang jarang gagal karena desainnya. Biasanya modul tidak muat lift, backdrop rubuh kena angin, atau listrik kurang satu titik."
 date: "2026-11-26"
 draft: false

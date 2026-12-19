@@ -1,6 +1,6 @@
 ---
 title: "Standar Kemnaker K3"
-titleSeo: "Standar Kemnaker Rambu K3 Pabrik, Checklist 12 Poin yang Sering Diabaikan"
+titleSeo: "Standar Kemnaker Rambu K3 Pabrik: Checklist 12 Poin"
 excerpt: "12 poin wajib standar Kemnaker untuk rambu K3 pabrik yang sering diabaikan kontraktor. Checklist visual + rekomendasi material."
 date: "2025-12-29"
 topik: "panduan"

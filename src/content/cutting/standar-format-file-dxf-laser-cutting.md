@@ -1,6 +1,6 @@
 ---
 title: "Format File Laser Cutting"
-titleSeo: "Panduan Menyiapkan Format File DXF dan CDR untuk Jasa Laser Cutting"
+titleSeo: "Panduan Menyiapkan Format File DXF untuk Laser Cutting"
 tipe: "artikel"
 excerpt: "Panduan teknis menyiapkan file gambar kerja DXF, DWG, dan CorelDRAW untuk pemotongan CNC laser cutting plat agar presisi, hemat bahan, dan bebas revisi."
 date: "2026-10-28"

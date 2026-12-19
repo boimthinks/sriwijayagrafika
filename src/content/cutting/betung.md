@@ -1,6 +1,6 @@
 ---
 title: "Potong ACP & Laser Plat Betung"
-titleSeo: "Jasa Potong ACP & Plat Laser Cutting Betung Banyuasin Terdekat"
+titleSeo: "Jasa Potong ACP dan Plat Laser Cutting Betung Banyuasin"
 tipe: "daerah"
 jarak: "± 1.5 Jam dari Palembang"
 excerpt: "Pusat jasa potong panel ACP ruko, cutting laser plat besi motif pagar, dan CNC router multiplek di Betung dan Pangkalan Balai Kabupaten Banyuasin."

@@ -1,6 +1,6 @@
 ---
 title: "Neon Flex Outdoor Palembang"
-titleSeo: "Neon Flex Indoor vs Outdoor, Apa yang Tidak Tahan Cuaca Palembang"
+titleSeo: "Neon Flex Indoor vs Outdoor, Apa yang Tak Tahan Cuaca"
 excerpt: "Neon flex di Palembang jarang mati karena LED-nya. Biasanya adaptor, segel silikon, atau backing akrilik yang menyerah lebih dulu. Ini urutan gagalnya."
 date: "2026-11-25"
 draft: false

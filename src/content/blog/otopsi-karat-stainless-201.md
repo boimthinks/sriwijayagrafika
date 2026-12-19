@@ -1,8 +1,8 @@
 ---
 title: "Mengenal Stainless 201 dan 304"
-titleSeo: "Stainless 201 vs 304 untuk Huruf Timbul, Pilih Sesuai Kebutuhan"
+titleSeo: "Stainless 201 vs 304 untuk Huruf Timbul: Pilih yang Tepat"
 slug: "otopsi-karat-stainless-201"
-excerpt: "Stainless 201 dan 304 sering dianggap musuh satu sama lain, padahal keduanya punya pasar masing-masing. Kenali keunggulan, harga, dan kapan material yang satu lebih pas dipakai."
+excerpt: "Stainless 201 dan 304 sering dianggap musuh satu sama lain, padahal keduanya punya pasar masing-masing. Kenali keunggulan, harga, dan kapan lebih pas."
 date: "2026-06-18"
 topik: "teknis"
 imgurl: "/img/blog/stainless-201-vs-304.webp"

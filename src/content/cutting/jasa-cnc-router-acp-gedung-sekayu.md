@@ -2,7 +2,7 @@
 title: "Potong ACP Fasad Sekayu"
 titleSeo: "Jasa CNC Router ACP Gedung Kantor dan Ruko di Sekayu"
 tipe: "artikel"
-excerpt: "Jasa CNC router ACP untuk fasad gedung kantor dinas dan ruko komersial di Sekayu Musi Banyuasin. Presisi grooving 90 derajat dan pengiriman aman Palembang ke Sekayu."
+excerpt: "Jasa CNC router ACP untuk fasad gedung kantor dinas dan ruko komersial di Sekayu Musi Banyuasin. Presisi grooving 90 derajat dan pengiriman aman dari Palembang."
 date: "2026-11-09"
 kategori: "acp"
 imgurl: "/img/cutting-plat/jasa-cnc-router-acp-gedung-sekayu_poco.webp"

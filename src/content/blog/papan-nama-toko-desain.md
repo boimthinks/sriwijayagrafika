@@ -1,6 +1,6 @@
 ---
 title: "Desain Papan Nama Toko"
-titleSeo: "Desain Papan Nama Toko yang Laku, 5 Kesalahan Umum di Palembang"
+titleSeo: "Desain Papan Nama Toko yang Laku, 5 Kesalahan Umum"
 excerpt: "5 kesalahan desain papan nama toko yang bikin plang tidak laku. Simak font, warna, material, ukuran, dan pencahayaan sebelum pesan plang."
 date: "2026-08-12"
 topik: "tips"

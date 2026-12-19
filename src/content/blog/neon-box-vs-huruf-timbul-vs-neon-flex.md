@@ -1,6 +1,6 @@
 ---
 title: "Pilih Signage Toko yang Tepat"
-titleSeo: "Neon Box vs Huruf Timbul vs Neon Flex untuk Signage Toko Anda"
+titleSeo: "Neon Box vs Huruf Timbul vs Neon Flex untuk Signage Toko"
 slug: "neon-box-vs-huruf-timbul-vs-neon-flex"
 excerpt: "Bingung memilih neon box, huruf timbul, atau neon flex untuk toko Anda? Bandingkan harga, visibilitas, dan perawatan ketiganya untuk bisnis di Palembang."
 date: "2026-08-11"

@@ -1,6 +1,6 @@
 ---
 title: "Ukuran Huruf Timbul"
-titleSeo: "Panduan Ukuran Huruf Timbul untuk Toko di Jalan Utama Palembang"
+titleSeo: "Panduan Ukuran Huruf Timbul untuk Toko di Jalan Utama"
 slug: "ukuran-huruf-timbul-jalan-utama"
 excerpt: "Bingung menentukan ukuran huruf timbul yang pas untuk toko di jalan utama Palembang? Simak panduan teknis agar signage Anda terbaca jelas dan efektif."
 date: "2026-08-13"

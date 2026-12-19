@@ -1,6 +1,6 @@
 ---
 title: "Hitung LED Strip"
-titleSeo: "Cara Menghitung Kebutuhan LED Strip untuk Neon Box Sesuai Kapasitas Listrik Toko"
+titleSeo: "Cara Menghitung Kebutuhan LED Strip untuk Neon Box"
 excerpt: "Cara hitung kebutuhan LED strip untuk neon box agar cahaya merata dan listrik tidak bengkak. Rumus + contoh kasus 1x1 meter."
 date: "2026-02-02"
 topik: "teknis"

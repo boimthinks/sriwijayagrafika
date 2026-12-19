@@ -1,6 +1,6 @@
 ---
 title: "Bahan Huruf Timbul Outdoor"
-titleSeo: "Panduan Memilih Bahan Huruf Timbul Outdoor, Stainless 304 vs Galvanil vs Akrilik"
+titleSeo: "Bahan Huruf Timbul Outdoor: Stainless 304 vs Galvanil"
 excerpt: "Stainless 304 anti karat tapi mahal, akrilik ringan, galvanil terjangkau. Panduan memilih bahan huruf timbul outdoor dari produsen signage Palembang."
 date: "2026-06-11"
 topik: "panduan"

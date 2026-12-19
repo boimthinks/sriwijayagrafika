@@ -1,8 +1,8 @@
 ---
 title: "Ukuran Huruf Timbul"
-titleSeo: "Cara Menentukan Ukuran Huruf Timbul Palembang agar Terbaca Jelas"
+titleSeo: "Cara Menentukan Ukuran Huruf Timbul agar Terbaca Jelas"
 slug: "ukuran-huruf-timbul-palembang-terbaca-jelas"
-excerpt: "Panduan lengkap menentukan ukuran huruf timbul Palembang yang ideal. Pastikan signage Anda terbaca jelas dari berbagai jarak dan sudut pandang, maksimalkan visibilitas bisnis."
+excerpt: "Panduan menentukan ukuran huruf timbul Palembang yang ideal. Pastikan signage terbaca jelas dari berbagai jarak, maksimalkan visibilitas bisnis."
 date: "2026-06-16"
 topik: "panduan"
 imgurl: "/img/blog/huruf-timbul-i-love-palembang.webp"

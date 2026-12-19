@@ -1,8 +1,8 @@
 ---
 title: "Efisiensi Cutting Laser Akrilik"
-titleSeo: "Keunggulan Jasa Cutting Laser Akrilik Palembang untuk Produk Custom Presisi"
+titleSeo: "Keunggulan Jasa Cutting Laser Akrilik Palembang Presisi"
 slug: "cutting-laser-akrilik"
-excerpt: "Laser cutting akrilik tidak sekadar soal presisi. Kami bongkar bagaimana mesin fiber laser di Laserindo Palembang mempercepat produksi huruf timbul Sriwijaya Grafika, serta kapan jasa ini layak dipilih untuk produk custom."
+excerpt: "Laser cutting akrilik tidak sekadar presisi. Kami bongkar bagaimana mesin fiber laser mempercepat produksi huruf timbul Sriwijaya Grafika dan kapan layak."
 date: "2026-06-20"
 topik: "panduan"
 imgurl: "/img/blog/cutting-laser-akrilik.webp"

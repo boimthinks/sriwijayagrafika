@@ -1,6 +1,6 @@
 ---
 title: "Harga Neon Box Palembang"
-titleSeo: "Estimasi Harga Neon Box Palembang per Meter, Material, dan Tips Bengkel"
+titleSeo: "Estimasi Harga Neon Box Palembang per Meter dan Material"
 excerpt: "Estimasi harga neon box Palembang per meter persegi, pilihan material akrilik vs flexy, dan tips memilih bengkel reklame bergaransi 1 tahun."
 date: "2026-09-15"
 topik: "panduan"

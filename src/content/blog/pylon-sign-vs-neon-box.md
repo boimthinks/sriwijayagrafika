@@ -1,8 +1,8 @@
 ---
 title: "Pylon Sign vs Neon Box"
-titleSeo: "Pylon Sign vs Neon Box untuk Bisnis di Pinggir Jalan Raya Palembang"
+titleSeo: "Pylon Sign vs Neon Box untuk Bisnis di Pinggir Jalan"
 slug: "pylon-sign-vs-neon-box"
-excerpt: "Kebingungan pilih antara pylon sign atau neon box untuk toko Anda? Simak perbandingan visibilitas, biaya, dan efektivitasnya untuk usaha di pinggir jalan raya Palembang."
+excerpt: "Kebingungan pilih antara pylon sign atau neon box untuk toko Anda? Simak perbandingan visibilitas, biaya, dan efektivitasnya untuk usaha di pinggir jalan raya."
 date: "2026-06-13"
 topik: "tips"
 imgurl: "/img/blog/pylon-sign-vs-neon-box.webp"

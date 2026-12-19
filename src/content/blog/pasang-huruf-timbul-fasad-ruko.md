@@ -1,5 +1,5 @@
 ---
-titleSeo: Cara Pasang Huruf Timbul Fasad Ruko, Baut Tembus atau Lem Khusus
+titleSeo: "Cara Pasang Huruf Timbul di Fasad Ruko: Baut atau Lem Khusus"
 excerpt: Panduan teknik pemasangan huruf timbul di fasad ruko Palembang.
   Komparasi metode baut tembus bracket vs lem sealant bonding untuk ACP dan
   beton.

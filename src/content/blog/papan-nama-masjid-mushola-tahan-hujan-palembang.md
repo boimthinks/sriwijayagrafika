@@ -1,7 +1,7 @@
 ---
 title: "Papan Nama Masjid Tahan Hujan"
 titleSeo: "Papan Nama Masjid dan Mushola yang Tahan Hujan Palembang"
-excerpt: "Papan nama masjid sering dipasang di posisi yang paling terbuka terhadap hujan dan matahari. Ini material dan pemasangan yang membuatnya tetap terbaca bertahun-tahun."
+excerpt: "Papan nama masjid sering dipasang di posisi terbuka terhadap hujan dan matahari. Ini material dan pemasangan yang membuatnya tetap terbaca bertahun-tahun."
 date: "21 Desember 2026"
 topik: "panduan"
 imgurl: "/img/blog/papan-nama-masjid-mushola-tahan-hujan-palembang_poco.webp"

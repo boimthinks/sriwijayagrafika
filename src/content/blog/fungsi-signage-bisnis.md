@@ -1,6 +1,6 @@
 ---
 title: "Fungsi Signage untuk Bisnis"
-titleSeo: "5 Fungsi Signage untuk Bisnis di Palembang"
+titleSeo: "5 Fungsi Signage untuk Bisnis di Palembang dan Sekitarnya"
 excerpt: "Signage bukan sekadar papan nama. Pelajari 5 fungsi signage untuk bisnis: identitas, informasi, promosi, branding, dan wayfinding. Contoh di Palembang."
 date: "2026-06-10"
 topik: "panduan"

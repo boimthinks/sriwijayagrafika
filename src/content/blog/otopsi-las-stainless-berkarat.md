@@ -1,6 +1,6 @@
 ---
 title: "Sambungan Las Stainless Berkarat"
-titleSeo: "Otopsi Sambungan Las Stainless, Mengapa Huruf Timbul Berkarat Setelah 2 Tahun"
+titleSeo: "Otopsi Sambungan Las Stainless, Mengapa Timbul Berkarat"
 excerpt: "Sambungan las adalah titik terlemah huruf timbul stainless. Pelajari mengapa korosi muncul 2 tahun setelah pasang dan cara mengatasinya."
 date: "2025-12-15"
 topik: "teknis"

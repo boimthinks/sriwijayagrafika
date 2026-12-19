@@ -1,6 +1,6 @@
 ---
 title: "Estimasi Biaya Rambu Palembang"
-titleSeo: "Estimasi Biaya Pengadaan Rambu Palembang untuk Gudang dan Area Publik"
+titleSeo: "Estimasi Biaya Pengadaan Rambu Palembang untuk Gudang"
 excerpt: "Estimasi biaya rambu K3 dan safety sign di Palembang per jenis, ukuran, dan material. Lengkap biaya pemasangan dan tips hemat."
 date: "2026-06-08"
 topik: "panduan"

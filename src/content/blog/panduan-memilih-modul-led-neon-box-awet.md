@@ -1,6 +1,6 @@
 ---
 title: "Modul LED Neon Box"
-titleSeo: "Cara Memilih Modul LED Neon Box Tahan Cuaca Ekstrem Palembang"
+titleSeo: "Cara Memilih Modul LED Neon Box Tahan Cuaca Ekstrem"
 excerpt: "Panduan memilih modul LED neon box tahan panas hujan di Palembang. Trik lensa cembung 160 derajat, proteksi IP68 injection, dan rumus trafo anti drop."
 date: "2026-11-07"
 topik: "panduan"

@@ -2,7 +2,7 @@
 title: "Jasa Potong Bahan Sendiri"
 titleSeo: "Jasa Laser Cutting Tanpa Bahan Bawa Bahan Sendiri Palembang"
 tipe: "artikel"
-excerpt: "Jasa laser cutting tanpa bahan di Palembang untuk plat logam, akrilik, ACP, dan kayu. Syarat file DXF CDR, tarif per m2 dan per menit, plus risiko bawa bahan sendiri."
+excerpt: "Jasa laser cutting tanpa bahan di Palembang untuk plat logam, akrilik, ACP, dan kayu. Syarat file DXF CDR, tarif per m2 dan per menit, plus risiko bawa bahan."
 date: "2026-11-18"
 kategori: "fiber-laser"
 imgurl: "/img/cutting-plat/jasa-potong-bahan-sendiri-tanpa-bahan-palembang_poco.webp"

@@ -1,6 +1,6 @@
 ---
 title: "Huruf Timbul Kuningan Fasad Klasik"
-titleSeo: "Huruf Timbul Kuningan untuk Fasad Klasik, Patina dan Biaya Perawatan"
+titleSeo: "Huruf Timbul Kuningan untuk Fasad Klasik dan Biayanya"
 excerpt: "Kuningan sering dianggap bebas karat. Setelah dua tahun di fasad Palembang, yang muncul justru patina. Ini cara menghitung dan merawatnya."
 date: "2026-12-09"
 topik: "teknis"

@@ -1,6 +1,6 @@
 ---
 title: "Neon Box Cafe"
-titleSeo: "Studi Kasus Neon Box Cafe Pempek, Naik 40% Kunjungan Usai Signage Baru"
+titleSeo: "Studi Kasus Neon Box Cafe Pempek, Kunjungan Naik 40%"
 excerpt: "Kedai Pempek Maris naik 40% kunjungan 3 bulan setelah ganti neon box baru. Studi kasus signage UMKM yang bekerja."
 date: "2025-12-22"
 topik: "studi-kasus"

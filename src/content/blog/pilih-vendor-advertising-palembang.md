@@ -1,6 +1,6 @@
 ---
 title: "Pilih Vendor Advertising Palembang"
-titleSeo: "Pilih Jasa Advertising Palembang, Hal yang Sering Terlewat Pemilik Toko"
+titleSeo: "Pilih Jasa Advertising Palembang: Hal yang Sering Terlewat"
 excerpt: "Tips memilih vendor advertising Palembang. Cek kualitas workshop, garansi, mockup 3D, dan konsultasi gratis sebelum pesan signage."
 date: "2026-06-06"
 topik: "tips"

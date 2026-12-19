@@ -1,8 +1,8 @@
 ---
 title: "Potong ACP Prabumulih"
-titleSeo: "Jasa Potong ACP Prabumulih Presisi CNC Router untuk Fasad & Reklame"
+titleSeo: "Jasa Potong ACP Prabumulih Presisi CNC Router untuk Fasad"
 tipe: "artikel"
-excerpt: "Jasa potong panel ACP (Aluminium Composite Panel) di Prabumulih untuk fasad ruko, neon box, plafon motif, dan partisi interior dengan mesin CNC router area kerja luas."
+excerpt: "Jasa potong panel ACP di Prabumulih untuk fasad ruko, neon box, plafon motif, dan partisi interior dengan mesin CNC router area kerja luas dan presisi tinggi."
 date: "2026-10-28"
 daerah: "Kota Prabumulih"
 kategori: "acp"

@@ -1,6 +1,6 @@
 ---
 title: "Biaya Laser vs Plasma"
-titleSeo: "Perbandingan Biaya Jasa Laser Cutting Fiber vs Plasma Cutting Plat"
+titleSeo: "Perbandingan Biaya Jasa Laser Cutting Fiber vs Plasma"
 tipe: "artikel"
 excerpt: "Analisis perbandingan biaya riil, kualitas hasil potong, dan efisiensi waktu antara mesin CNC Fiber Laser modern dan Plasma Cutting untuk bengkel las."
 date: "2026-10-28"

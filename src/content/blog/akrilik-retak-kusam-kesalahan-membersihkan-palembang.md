@@ -1,6 +1,6 @@
 ---
 title: "Akrilik Rusak Karena Dibersihkan"
-titleSeo: "Akrilik Retak dan Kusam, Kesalahan Membersihkan Display Palembang"
+titleSeo: "Akrilik Retak dan Kusam, Kesalahan Membersihkan Display"
 excerpt: "Display akrilik jarang rusak karena dipakai. Biasanya retak karena alkohol, kusam karena kanebo kering, atau melengkung karena tertinggal di mobil."
 date: "2026-11-28"
 draft: false

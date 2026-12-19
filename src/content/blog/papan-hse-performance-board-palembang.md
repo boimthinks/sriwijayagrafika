@@ -1,6 +1,6 @@
 ---
 title: "Papan HSE Board Palembang"
-titleSeo: "Jual Papan HSE Performance Board Murah Palembang Bahan ACP Tahan Cuaca"
+titleSeo: "HSE Performance Board ACP Tahan Cuaca di Palembang"
 excerpt: "Pabrikasi papan HSE performance board murah di Palembang. Bahan ACP 3mm anti karat, slot angka akrilik atau magnetik, tahan cuaca outdoor untuk audit SMK3."
 date: "2026-10-06"
 topik: "panduan"

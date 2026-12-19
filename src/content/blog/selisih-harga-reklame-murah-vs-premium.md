@@ -1,6 +1,6 @@
 ---
 title: "Reklame Murah vs Premium"
-titleSeo: "Selisih Harga Reklame Palembang Murah vs Premium, Apakah Setimpal"
+titleSeo: "Selisih Harga Reklame Murah vs Premium: Apakah Setimpal"
 excerpt: "Perbandingan reklame murah vs premium di Palembang. Selisih material, LED, frame, dan biaya perawatan 5 tahun."
 date: "2026-06-07"
 topik: "panduan"

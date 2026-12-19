@@ -1,6 +1,6 @@
 ---
 title: "Huruf Timbul Depan vs Backlit"
-titleSeo: "Perbandingan Huruf Timbul Menyala Depan vs Backlit Samping Fasad"
+titleSeo: "Perbandingan Huruf Timbul Depan vs Backlit Samping Fasad"
 slug: "perbandingan-huruf-timbul-menyala-depan-vs-backlit-samping-fasad"
 excerpt: "Pilih menyala depan atau backlit samping untuk signage Anda? Simak perbandingan efek visual, material, dan kesan eksklusif untuk bisnis di Palembang."
 date: "2026-08-15"

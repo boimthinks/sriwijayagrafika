@@ -1,6 +1,6 @@
 ---
 title: 16 Tahun Sriwijaya Grafika
-titleSeo: Sriwijaya Grafika Palembang 16 Tahun Menjadi Mitra UMKM, Hotel, dan Korporat
+titleSeo: "Sriwijaya Grafika Palembang 16 Tahun Melayani UMKM dan Hotel"
 excerpt: 16 tahun berkarya, ratusan proyek signage untuk UMKM, hotel, korporat,
   dan instansi. Kilas balik dan komitmen ke depan dari workshop Talang Jambe.
 date: "2026-02-23"

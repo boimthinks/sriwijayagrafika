@@ -1,8 +1,8 @@
 ---
 title: "Rincian Harga Huruf Timbul"
-titleSeo: "Rincian Harga Huruf Timbul per Meter, Stainless vs Akrilik Palembang"
+titleSeo: "Rincian Harga Huruf Timbul per Meter: Stainless vs Akrilik"
 slug: "rincian-harga-huruf-timbul-per-meter"
-excerpt: "Rincian harga huruf timbul Palembang per cm dan per meter untuk stainless, akrilik LED, akrilik non-LED, galvanil, dan kuningan, lengkap dengan contoh kalkulasi biaya."
+excerpt: "Rincian harga huruf timbul Palembang per cm dan per meter untuk stainless, akrilik LED, akrilik non-LED, galvanil, dan kuningan, plus contoh kalkulasi biaya."
 date: "2026-08-10"
 topik: "panduan"
 imgurl: "/img/blog/rincian-harga-huruf-timbul-per-meter.webp"

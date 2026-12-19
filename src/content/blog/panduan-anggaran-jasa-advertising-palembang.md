@@ -1,6 +1,6 @@
 ---
 title: "Anggaran Advertising"
-titleSeo: "Panduan Anggaran Jasa Advertising Palembang untuk Pemilik Usaha Baru"
+titleSeo: "Panduan Anggaran Jasa Advertising Palembang untuk Usaha Baru"
 slug: "panduan-anggaran-jasa-advertising-palembang"
 excerpt: "Bingung menentukan anggaran advertising untuk bisnis baru di Palembang? Pelajari faktor penentu biaya dan cara optimalkan investasi Anda di Sriwijaya Grafika."
 date: "2026-06-15"

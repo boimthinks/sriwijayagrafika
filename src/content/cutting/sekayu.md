@@ -1,6 +1,6 @@
 ---
 title: "Laser Cutting Sekayu"
-titleSeo: "Jasa CNC Router ACP & Cutting Laser Plat Besi Sekayu Musi Banyuasin"
+titleSeo: "Jasa CNC Router ACP dan Cutting Laser Plat Besi Sekayu"
 tipe: "daerah"
 jarak: "± 2.5 Jam dari Palembang"
 excerpt: "Pusat jasa potong ACP fasad kantor dinas dan cutting laser plat motif pagar di Sekayu, Kabupaten Musi Banyuasin dengan standar presisi tinggi."

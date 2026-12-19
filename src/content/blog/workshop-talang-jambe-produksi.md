@@ -1,6 +1,6 @@
 ---
 title: "Workshop Talang Jambe"
-titleSeo: "Behind the Scene Workshop Talang Jambe, Proses Produksi Huruf Timbul Laser Cutting"
+titleSeo: "Behind the Scene Workshop Talang Jambe, Proses Produksi"
 excerpt: "Masuk ke dalam workshop Sriwijaya Grafika Talang Jambe. Proses produksi huruf timbul dari laser cutting sampai finishing, dijelaskan langkah demi langkah."
 date: "2026-01-26"
 topik: "kabar"

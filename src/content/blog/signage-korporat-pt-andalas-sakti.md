@@ -1,6 +1,6 @@
 ---
 title: "PT Andalas Sakti"
-titleSeo: "Studi Kasus Signage Korporat PT Andalas Sakti, Huruf Timbul Akrilik Gedung Kantor"
+titleSeo: "Studi Kasus Signage Korporat PT Andalas Sakti Palembang"
 excerpt: "Studi kasus signage korporat PT Andalas Sakti Perkasa, huruf timbul akrilik untuk gedung kantor, dari brief sampai instalasi 14 hari."
 date: "2026-01-19"
 topik: "studi-kasus"

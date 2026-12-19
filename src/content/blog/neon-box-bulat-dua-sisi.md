@@ -1,6 +1,6 @@
 ---
 title: "Neon Box Bulat Dua Sisi"
-titleSeo: "Efektivitas Neon Box Bulat Dua Sisi untuk Menarik Pembeli Pejalan Kaki"
+titleSeo: "Neon Box Bulat Dua Sisi untuk Menarik Pembeli Pejalan Kaki"
 excerpt: "Kenapa neon box bulat dua sisi lebih efektif memikat pejalan kaki dan pengendara? Simak analisis sudut pandang, rangka bracket, dan material outdoor."
 date: "2026-08-14"
 topik: "panduan"
