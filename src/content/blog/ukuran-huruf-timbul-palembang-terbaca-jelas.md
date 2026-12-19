@@ -9,6 +9,17 @@ imgurl: "/img/blog/huruf-timbul-i-love-palembang.webp"
 imgalt: "Huruf timbul di fasad bangunan dengan ukuran yang proporsional di Palembang"
 pengantar: "Pernahkah Anda melewati sebuah toko atau kantor, namun tidak bisa membaca nama atau informasi di signage mereka karena ukurannya yang terlalu kecil? Ini adalah masalah umum yang sering kami temui di Palembang, terutama di area dengan kepadatan lalu lintas. Membangun brand awareness dimulai dari visibilitas yang baik, dan kunci utamanya ada pada ukuran huruf timbul yang tepat. Artikel ini akan memandu Anda menentukan ukuran ideal agar signage bisnis Anda terbaca jelas."
 kesimpulan: "Menentukan ukuran huruf timbul adalah investasi strategis. Pahami jarak pandang, sudut, material, dan manfaatkan mockup 3D untuk signage optimal. Butuh konsultasi material signage? Tim Sriwijaya Grafika siap membantu via WhatsApp. Respon cepat, konsultasi gratis, dan mockup 3D untuk material pilihan Anda."
+faq:
+  - question: "Berapa tinggi huruf timbul agar terbaca dari jarak tertentu?"
+    answer: "Panduan praktisnya, setiap 10 meter jarak pandang membutuhkan tinggi huruf sekitar 10 sampai 15 cm. Untuk jarak pandang 50 meter, tinggi minimum sekitar 50 cm dan tinggi ideal sekitar 75 cm. Lebar huruf sebaiknya 60 sampai 80 persen dari tingginya agar proporsional dan tetap mudah dibaca."
+  - question: "Apakah jenis material memengaruhi ukuran huruf timbul?"
+    answer: "Ya, secara visual. Stainless dengan finishing mirror atau hairline bisa memantulkan cahaya dan membuat huruf tampak tajam, akrilik dengan pencahayaan LED internal sering terasa lebih besar karena cahaya yang dipancarkan, sedangkan galvanil dengan cat doff terlihat solid dan berat sehingga kadang perlu ukuran sedikit lebih besar agar tidak tenggelam."
+  - question: "Berapa ukuran huruf timbul untuk fasad gedung dan toko?"
+    answer: "Di fasad korporat seperti Kejati Sumsel atau mall besar, huruf setinggi 1,5 sampai 2 meter adalah hal biasa karena target pembacanya melintas di jalan utama. Kafe atau butik di area pedestrian seperti Kambang Iwak cukup memakai tinggi 20 sampai 40 cm, sedangkan signage di lobi kantor umumnya 15 sampai 30 cm."
+  - question: "Bagaimana cara memastikan ukuran huruf timbul pas sebelum produksi?"
+    answer: "Gunakan mockup 3D gratis dari Sriwijaya Grafika untuk melihat proporsi huruf pada fasad bangunan secara realistis. Ukuran, jenis font, dan material bisa disesuaikan lebih dulu sebelum produksi, sehingga menghindari kekecewaan setelah pemasangan."
+  - question: "Bagaimana cara konsultasi ukuran huruf timbul?"
+    answer: "Hubungi tim Sriwijaya Grafika melalui WhatsApp untuk konsultasi gratis, pemilihan material, dan pembuatan mockup 3D sesuai kebutuhan signage bisnis Anda di Palembang."
 published: true
 ---
 

@@ -8,6 +8,17 @@ imgurl: "/img/blog/panduan-izin-reklame-palembang.webp"
 imgalt: "Contoh neon box dan signage toko di Palembang dengan izin reklame yang lengkap"
 pengantar: "Anda sudah pesan neon box keren dari vendor, material dipilih, desain disetujui, produksi selesai. Lalu di hari instalasi, tim vendor datang dengan wajah bingung, mereka baru ingat belum ada izin reklame dari pemerintah kota. Hasilnya? Neon box jadi tidak bisa dipasang, atau kalau nekat dipasang, kena sidak Satpol PP dan harus bongkar. Artikel ini membahas izin reklame di Palembang, supaya signage Anda aman dan legal."
 kesimpulan: "Izin reklame bukan hambatan, tapi perlindungan agar tidak kena sidak atau bongkar paksa. Prosesnya tidak serumit yang dibayangkan, asal dokumen lengkap dan vendor Anda paham regulasinya. Kami biasa membantu klien menyiapkan dokumen teknis yang diminta DPMPTSP. Untuk konsultasi gratis area Palembang dan Sumatera Selatan, hubungi WhatsApp 0852-1511-1125."
+faq:
+  - question: "Siapa yang mengawasi izin reklame di Palembang?"
+    answer: "DPMPTSP bersama Satpol PP mengawasi tata ruang dan penertiban signage, sekaligus memungut pajak reklame sebagai sumber Pendapatan Asli Daerah. Tanpa izin, signage bisa kena sidak sewaktu-waktu dan harus dibongkar dengan biaya sendiri."
+  - question: "Apa saja jenis izin reklame di Palembang?"
+    answer: "Reklame permanen seperti neon box, huruf timbul, pylon sign, dan baliho dihitung pajaknya berdasarkan luas, tinggi, lokasi, dan lama pemasangan per tahun. Reklame non-permanen seperti banner dan spanduk dihitung per periode mingguan atau bulanan. Reklame video atau LED seperti videotron punya kategori khusus dengan aturan lebih ketat dan izin tambahan dari dinas Perhubungan."
+  - question: "Berapa lama proses dan biaya mengurus izin reklame di Palembang?"
+    answer: "Timeline normal 14 sampai 21 hari kerja, atau 7 sampai 10 hari kerja untuk layanan ekspres dengan biaya tambahan. Biaya administrasi di bawah Rp500.000, pajak reklame dihitung per tahun, misalnya neon box 1x1 meter kelas B sekitar Rp200.000 sampai Rp500.000 dan 2x1 meter kelas A sekitar Rp800.000 sampai Rp1.500.000. Jasa pengurusan pihak ketiga Rp500.000 sampai Rp1.500.000 per izin."
+  - question: "Dokumen apa saja yang perlu disiapkan untuk izin reklame?"
+    answer: "KTP atau akta pendirian badan usaha, NPWP, NIB atau surat izin usaha, bukti kepemilikan atau sewa bangunan, gambar teknis desain lengkap dengan ukuran dan material, surat pernyataan tidak mengganggu ketertiban umum, dan izin tetangga atau RT/RW untuk signage di atas 4 m²."
+  - question: "Kesalahan apa yang sering membuat izin reklame molor atau ditolak?"
+    answer: "Dokumen tidak lengkap, desain menutupi jendela atau melewati garis sempadan, lokasi terlarang seperti kawasan cagar budaya atau depan rumah ibadah, salah menghitung pajak sendiri, dan lupa memperpanjang izin yang berlaku 1 tahun. Ajukan izin sebelum produksi dan minta vendor siapkan gambar teknis sesuai regulasi."
 published: true
 ---
 
@@ -34,6 +45,14 @@ Palembang juga membagi lokasi signage menjadi beberapa kelas yang menentukan tar
 
 Semakin premium lokasinya, semakin tinggi pajaknya. Untuk usaha kecil atau UMKM yang memasang signage di depan toko sendiri dengan ukuran sedang, biasanya mereka masuk kelas B atau C dengan pajak yang relatif terjangkau.
 
+| Kategori reklame | Contoh media | Dasar perhitungan pajak | Catatan prosedur |
+|---|---|---|---|
+| Reklame permanen | Neon box, huruf timbul, pylon sign, baliho | Luas, tinggi, lokasi, dan lama pemasangan biasanya per tahun | Wajib izin reklame dan termasuk objek pajak daerah |
+| Reklame non-permanen | Banner, spanduk, umbul-umbul, standing banner | Per periode pemasangan, umumnya mingguan atau bulanan | Dipasang sementara untuk acara tertentu |
+| Reklame video atau LED | Videotron dan papan reklame digital | Kategori khusus karena dampak visual lebih besar | Aturan lebih ketat dan biasanya butuh izin tambahan dari dinas Perhubungan |
+
+Lokasi juga dibagi menjadi tiga kelas: Kelas A untuk jalan protokol dan kawasan premium seperti Sudirman, Demang, dan sebagian Ilir; Kelas B untuk jalan utama bukan protokol; Kelas C untuk jalan lingkungan. Semakin premium lokasinya, semakin tinggi pajaknya.
+
 ## Dokumen yang Harus Disiapkan
 
 Sebelum mengurus izin, siapkan beberapa dokumen utama. Ini berlaku untuk izin reklame permanen seperti neon box atau huruf timbul.
@@ -57,6 +76,15 @@ Waktu pengurusan izin di Palembang berbeda-beda tergantung kelengkapan dokumen d
 Ada tiga komponen biaya utama. Pertama, biaya administrasi (relatif kecil, biasanya di bawah Rp 500.000). Kedua, pajak reklame yang dihitung per tahun, biasanya 10-25% dari NJOP (Nilai Jual Objek Pajak) reklame. Ketiga, biaya materai dan legalisir dokumen.
 
 Sebagai gambaran pajak untuk UMKM, neon box ukuran 1x1 meter di lokasi kelas B biasanya kena pajak sekitar Rp 200.000-500.000 per tahun. Untuk signage 2x1 meter di kelas A, pajaknya bisa mencapai Rp 800.000-1.500.000 per tahun. Angka ini bisa berubah, jadi pastikan konfirmasi ke DPMPTSP Palembang untuk angka terkini. Jika memakai jasa pengurusan izin (pihak ketiga), mereka biasanya mematok biaya jasa Rp 500.000-1.500.000 per izin.
+
+| Komponen waktu atau biaya | Kisaran | Keterangan |
+|---|---|---|
+| Timeline normal | 14 sampai 21 hari kerja | Verifikasi berkas, survei lokasi DPMPTSP, hingga penerbitan izin |
+| Timeline ekspres | 7 sampai 10 hari kerja | Dengan biaya tambahan |
+| Biaya administrasi | Di bawah Rp500.000 | Relatif kecil |
+| Pajak reklame | 10 sampai 25 persen dari NJOP reklame, dihitung per tahun | Contoh UMKM 1x1 meter kelas B sekitar Rp200.000 sampai Rp500.000 per tahun; 2x1 meter kelas A sekitar Rp800.000 sampai Rp1.500.000 per tahun |
+| Jasa pengurusan pihak ketiga | Rp500.000 sampai Rp1.500.000 per izin | Opsional |
+| Masa berlaku izin | 1 tahun | Pasang pengingat perpanjangan 1 bulan sebelum jatuh tempo |
 
 ## Kesalahan yang Sering Menghambat Proses
 

@@ -8,6 +8,17 @@ imgurl: "/img/portfolio/huruf_timbul_acrylic_indah_cake_bakery.webp"
 imgalt: "Perbandingan tiga bahan huruf timbul outdoor, stainless 304 vs galvanil vs akrilik untuk signage Palembang"
 pengantar: "Pilih material yang salah untuk huruf timbul outdoor di Palembang, dan dalam 2 tahun Anda lihat karat di stainless, cat mengelupas di galvanil, atau akrilik retak karena panas. Bukan karena kualitas produksi, tapi karena setiap material punya karakteristik untuk kondisi tertentu. Iklim Palembang yang lembap, hujan deras, dan suhu tinggi adalah penguji paling keras. Artikel ini mengupas tiga material utama, kelebihan, kekurangan, dan mana yang paling cocok untuk kebutuhan Anda."
 kesimpulan: "Pilih stainless 304 untuk signage premium tanpa perawatan. Pilih galvanil untuk non-LED budget terbatas dengan tampilan profesional. Pilih akrilik kalau efek LED backlit prioritas utama. Ketiganya awet 5-10 tahun, asal sesuai kondisi lapangan. Bingung menentukan material untuk toko Anda? Tim Sriwijaya Grafika siap konsultasi via WhatsApp 0852-1511-1125, gratis, tanpa komitmen."
+faq:
+  - question: "Material apa yang paling tahan untuk huruf timbul outdoor di Palembang?"
+    answer: "Stainless steel 304 adalah pilihan paling andal karena kandungan kromium 18 persen dan nikel 8 persen membentuk lapisan pelindung karat. Di kelembapan Palembang yang di atas 80 persen, stainless 304 yang difinishing rapi bisa bertahan lebih dari 10 tahun, meski harganya paling mahal mulai Rp15.000 per cm tinggi."
+  - question: "Apakah stainless 201 cocok untuk huruf timbul outdoor?"
+    answer: "Tidak direkomendasikan. Stainless 201 memang lebih murah mulai Rp11.000 per cm tinggi, tetapi kandungan nikelnya hanya sekitar 4 persen sehingga bintik karat bisa muncul dalam 6 sampai 12 bulan di area sambungan las dan pinggiran yang finishing-nya kurang sempurna."
+  - question: "Apakah galvanil bisa untuk huruf timbul LED backlit?"
+    answer: "Tidak bisa. Galvanil tidak tembus cahaya sehingga tidak cocok untuk huruf timbul LED backlit. Untuk efek menyala malam hari, pilih akrilik susu atau kombinasikan bodi galvanil sebagai elemen struktural dengan panel akrilik LED."
+  - question: "Kapan sebaiknya memilih galvanil dan kapan memilih akrilik?"
+    answer: "Pilih galvanil powder coating untuk toko retail kecil, kios, atau UMKM dengan budget mulai Rp7.500 per cm tinggi yang tidak membutuhkan LED. Pilih akrilik LED backlit untuk cafe, butik, klinik, atau brand yang mengutamakan efek menyala dan posisinya tidak terkena matahari penuh sepanjang hari."
+  - question: "Berapa lama umur pakai dan biaya perawatan tiap material?"
+    answer: "Stainless 304 nyaris tanpa perawatan dengan umur 10 tahun lebih. Galvanil perlu re-paint sekitar tahun ke-4 dengan umur 6 sampai 8 tahun. Akrilik LED perlu ganti LED setiap 4 sampai 6 tahun dan mulai menguning setelah 6 sampai 8 tahun, sedangkan akrilik non-LED bertahan 5 sampai 7 tahun."
 published: true
 ---
 
@@ -56,6 +67,14 @@ Pilih galvanil kalau: budget Anda terbatas (Rp 3-8 juta untuk signage toko), sig
 Pilih akrilik LED kalau: efek visual signage menyala adalah prioritas utama, Anda siap investasi untuk perawatan (penggantian LED, pembersihan rutin), dan posisi signage tidak kena sinar matahari langsung sepanjang hari. Cocok untuk cafe, butik, klinik, co-working space.
 
 Ada opsi keempat untuk proyek yang lebih besar: kombinasi material. Bodi huruf dari stainless 304 atau galvanil untuk ketahanan struktural, dengan panel akrilik LED untuk efek cahaya. Ini yang sering dipilih klien korporat yang ingin tahan lama tapi tetap punya dampak visual di malam hari.
+
+| Material | Harga mulai per cm tinggi | Umur pakai outdoor | Kelebihan | Keterbatasan |
+|---|---|---|---|---|
+| Stainless 304 | Rp15.000 | 10 tahun lebih | Anti karat karena kromium 18 persen dan nikel 8 persen, tampilan premium | Paling mahal, fabrikasi butuh tukang las TIG yang paham stainless |
+| Stainless 201 | Rp11.000 | Bintik karat muncul dalam 6 sampai 12 bulan | Lebih murah dari 304 | Kandungan nikel sekitar 4 persen, tidak direkomendasikan untuk luar ruangan |
+| Galvanil powder coating | Rp7.500 | 6 sampai 8 tahun | Kuat secara struktural, tahan benturan, ekonomis | Cat bisa chipping di sudut setelah 2 sampai 3 tahun, perlu re-paint tahun ke-4, tidak bisa untuk LED backlit |
+| Akrilik LED backlit | Rp12.000 | LED perlu ganti setiap 4 sampai 6 tahun, akrilik mulai menguning setelah 6 sampai 8 tahun | Ringan, cutting presisi, cahaya LED merata dan tampilan modern | Rentan goresan dan benturan, memudar bila terkena UV langsung bertahun-tahun |
+| Akrilik non-LED | Rp8.500 | 5 sampai 7 tahun | Ringan dan mudah dibentuk | Rentan goresan, retak oleh getaran atau benturan, warna bisa memudar |
 
 ## Contoh Nyata dari Proyek di Palembang
 

@@ -8,6 +8,17 @@ imgurl: "/img/blog/akrilik-galvanil.webp"
 imgalt: "Perbandingan huruf timbul akrilik dan galvanil setelah 6 bulan di outdoor Palembang"
 pengantar: "Bayangkan Anda memesan huruf timbul untuk toko. Vendor menawarkan dua pilihan, akrilik atau galvanil. Keduanya terlihat oke di mockup, harganya pun berselisih tipis. Enam bulan kemudian, Anda berdiri di depan toko Anda dan mulai melihat perbedaan. Yang satu masih kinclong, yang satu sudah kusam dan berjamur. Artikel ini adalah cerita dan data tentang kenapa material itu penting, terutama di iklim tropis Palembang yang lembap dan punya curah hujan tinggi sepanjang tahun."
 kesimpulan: "Akrilik dan galvanil bukan lawan yang saling mengalahkan. Masing-masing punya tempat. Pilih berdasarkan exposure, budget, dan ekspektasi umur pakai. Untuk UMKM di Palembang, galvanil dengan finishing cat yang tepat masih paling efisien. Untuk klien yang mau tampilan premium dan siap investasi lebih, akrilik LED lebih menguntungkan. Mau diskusi material yang pas untuk signage Anda? Tim kami via WhatsApp 0852-1511-1125, siap konsultasi gratis dan mockup 3D untuk area Palembang."
+faq:
+  - question: "Apa beda akrilik dan galvanil untuk huruf timbul?"
+    answer: "Akrilik adalah sheet ringan berdensitas sekitar 1,18 g/cm³ yang bisa dibuat susu atau translucent untuk mendistribusikan cahaya LED internal. Galvanil adalah plat baja berlapis seng yang lebih berat sekitar 7,85 g/cm³, lebih rigid dan tahan benturan, tetapi tidak tembus cahaya."
+  - question: "Mana yang lebih tahan lama di iklim Palembang?"
+    answer: "Keduanya bertahan baik bila dipakai sesuai kondisi. Pada uji outdoor 6 bulan di workshop Talang Jambe, akrilik susu 5 mm dengan LED tetap stabil, sedangkan galvanil cat duco mulai menunjukkan chipping tipis di sudut tajam dan pinggiran. Galvanil memang lebih kuat terhadap benturan, sedangkan akrilik unggul pada tampilan modern dan efek cahaya."
+  - question: "Mana yang lebih hemat untuk umur pakai 5 tahun?"
+    answer: "Untuk signage sederhana non-LED, galvanil lebih hemat karena harga awalnya 20 sampai 30 persen lebih murah. Untuk signage LED, akrilik bisa lebih hemat dalam total kepemilikan 5 tahun karena efisiensi LED baik, perawatan sedikit, dan tidak perlu re-coating seperti galvanil yang perlu re-paint di tahun ke-3 atau ke-4."
+  - question: "Berapa kisaran harga huruf timbul akrilik dan galvanil?"
+    answer: "Di workshop Sriwijaya Grafika per Januari 2026, huruf timbul galvanil non-LED mulai Rp7.500 per cm tinggi, akrilik non-LED mulai Rp8.500 per cm, dan akrilik LED internal mulai Rp12.000 per cm sudah termasuk LED Samsung dan instalasi kelistrikan. Stainless 304 sebagai pembanding premium mulai Rp15.000 per cm."
+  - question: "Material apa yang direkomendasikan untuk tiap budget?"
+    answer: "Budget Rp1 sampai 3 juta untuk toko retail kecil non-LED sebaiknya memilih galvanil cat duco 2 sampai 3 lapis plus top coat yang biasanya awet 4 sampai 6 tahun sebelum repaint. Budget Rp3 sampai 8 juta untuk cafe atau butik sebaiknya memilih akrilik susu 5 mm dengan LED Samsung berumur 8 sampai 10 tahun. Budget di atas Rp10 juta untuk korporat bisa memakai stainless 304 atau kombinasi akrilik LED dengan galvanil."
 published: true
 ---
 
@@ -72,6 +83,16 @@ Kalau bicara total cost of ownership 5 tahun, akrilik bisa lebih hemat untuk sig
 Kalau bicara biaya perbaikan, akrilik yang rusak biasanya harus diganti unit, tidak bisa di-repair. Galvanil bisa di-repaint atau di-patch jika ada bagian yang rusak. Untuk pemilik yang tidak keberatan dengan maintenance berkala, galvanil lebih fleksibel.
 
 Untuk UMKM dengan signage sederhana non-LED, galvanil adalah pilihan paling cost-effective. Untuk signage LED dengan efek visual premium, akrilik adalah pilihan terbaik meskipun investasi awalnya lebih besar.
+
+| Aspek | Akrilik | Galvanil |
+|---|---|---|
+| Berat jenis | Sekitar 1,18 g/cm³, ringan | Sekitar 7,85 g/cm³, lebih berat |
+| Kekuatan dan benturan | Rentan goresan, retak bila terkena benturan keras atau getaran | Lebih rigid dan kuat, tidak mudah retak atau pecah |
+| Efek LED internal | Akrilik susu mendistribusikan cahaya LED merata | Tidak bisa translucent sehingga tidak cocok untuk LED backlit |
+| Finishing | Warna solid, susu, atau print gradasi; potong laser presisi | Cat duco, powder coating, atau epoxy dengan warna variatif |
+| Ketahanan iklim | Bisa memudar perlahan bila terpapar UV langsung bertahun-tahun | Cat di sudut dan pinggiran mulai terkelupas setelah 3 sampai 6 bulan di uji outdoor, perlu re-paint tahun ke-3 atau ke-4 |
+| Biaya awal | Akrilik non-LED mulai Rp8.500 per cm, akrilik LED internal mulai Rp12.000 per cm | Mulai Rp7.500 per cm, sekitar 20 sampai 30 persen lebih murah untuk ukuran setara |
+| Perbaikan | Unit yang rusak umumnya harus diganti | Bisa di-repaint atau di-patch |
 
 ## Rekomendasi Kami untuk Kasus Anda
 

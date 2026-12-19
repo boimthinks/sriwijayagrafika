@@ -9,6 +9,17 @@ imgurl: "/img/blog/neon-box-vs-huruf-timbul-vs-neon-flex.webp"
 imgalt: "Perbandingan neon box, huruf timbul, dan neon flex untuk signage toko di Palembang"
 pengantar: "Saat sebuah usaha baru mau buka di Palembang, pertanyaan pertama yang hampir selalu muncul adalah pakai apa untuk papan namanya. Ada tiga opsi yang paling sering ditanyakan pelanggan kami, neon box, huruf timbul, dan neon flex. Ketiganya sama-sama menyala, tapi karakter, harga, dan fungsinya berbeda jauh."
 kesimpulan: "Tidak ada pilihan yang paling baik di antara ketiganya. Yang ada adalah mana yang paling sesuai dengan jenis usaha, budget, dan lokasi Anda. Kalau masih ragu, kirim saja nama usaha, ukuran fasad, dan estimasi budget ke WhatsApp 0852-1511-1125. Tim Sriwijaya Grafika akan menyarankan pilihan yang tepat, lengkap dengan mockup 3D gratis sebelum produksi."
+faq:
+  - question: "Apa beda neon box, huruf timbul, dan neon flex untuk toko?"
+    answer: "Neon box adalah panel kotak menyala dari dalam yang bisa memuat logo, harga, dan promo. Huruf timbul adalah huruf tiga dimensi menonjol dari fasad dengan kesan premium. Neon flex adalah pita LED lentur bertegangan adaptor 12V untuk tulisan artistik, cocok untuk interior atau dekorasi."
+  - question: "Berapa harga mulai ketiga jenis signage tersebut?"
+    answer: "Neon box mulai Rp1.500.000 per m², huruf timbul mulai Rp7.500 per cm tinggi untuk galvanil, Rp12.000 untuk akrilik LED, dan Rp15.000 untuk stainless 304, sedangkan neon flex mulai Rp25.000 per cm panjang LED belum termasuk instalasi."
+  - question: "Jenis bisnis apa yang cocok memakai neon box, huruf timbul, atau neon flex?"
+    answer: "Retail atau franchise yang visualnya sering berubah seperti menu dan promo cocok memakai neon box. Toko atau kantor yang ingin terlihat premium dari jauh cocok memakai huruf timbul. Cafe, bar, atau dekorasi interior bisa memakai neon flex."
+  - question: "Apakah neon flex bisa dipasang di luar ruangan?"
+    answer: "Tersedia varian waterproof IP65 untuk area lembap, tetapi untuk fasad yang setiap hari terkena hujan dan panas, huruf timbul atau neon box tetap lebih tahan bertahun-tahun. Neon flex lebih cocok di interior atau area terlindung."
+  - question: "Berapa estimasi biaya untuk fasad ruko lebar 4 meter?"
+    answer: "Untuk nama usaha 5 karakter, neon box 2x0,5 meter dengan cutting sticker mulai Rp1.500.000, huruf timbul akrilik LED tinggi 30 cm sekitar Rp1.800.000, dan neon flex 3 meter sekitar Rp750.000. Tim Sriwijaya Grafika menyediakan mockup 3D gratis dan garansi 1 tahun untuk instalasi huruf timbul."
 published: true
 ---
 

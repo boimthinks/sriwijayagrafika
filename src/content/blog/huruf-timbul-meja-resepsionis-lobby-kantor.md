@@ -9,6 +9,17 @@ imgPrompt: "Photorealistic photo of Srifika inspecting an elegant backlit 3D sta
 imgalt: "Pemasangan huruf timbul stainless gold backlit di meja resepsionis lobby kantor Palembang"
 pengantar: "Lobby kantor dan meja resepsionis adalah titik temu pertama yang menyambut klien, mitra bisnis, serta tamu penting perusahaan. Area penerima tamu ini memegang peranan besar dalam membentuk kesan pertama terhadap profesionalisme instansi. Papan nama atau signage datar sering kali terasa kaku dan monoton ketika disandingkan dengan interior kantor modern. Memasang huruf timbul berdimensi tiga dengan sentuhan material premium dan tata cahaya lembut mampu mengubah dinding polos menjadi representasi identitas visual yang berwibawa."
 kesimpulan: "Menata huruf timbul meja resepsionis dan lobby kantor membutuhkan ketelitian ekstra pada pemilihan material, kerapian instalasi kabel, serta keselarasan warna cahaya. Penggunaan plat stainless hairline atau akrilik laser cut yang presisi memberikan sentuhan profesional tanpa merusak estetika arsitektur interior. Untuk konsultasi desain visual, simulasi ukuran proporsional, serta pembuatan mockup 3D gratis bagi kantor Anda di Palembang dan Sumatera Selatan, hubungi workshop Sriwijaya Grafika melalui WhatsApp 0852-1511-1125."
+faq:
+  - question: "Material apa yang cocok untuk huruf timbul meja resepsionis?"
+    answer: "Pilihan utamanya stainless steel hairline untuk kesan elegan dan tenang, stainless titanium gold dengan PVD untuk nuansa mewah, akrilik solid 5 sampai 15 mm hasil laser cut untuk tampilan modern, serta kuningan asli yang dipoles untuk kesan klasik. Karena berada di dalam ruangan, material lebih terlindung dari hujan dan panas langsung."
+  - question: "Suhu warna lampu apa yang tepat untuk lobby kantor?"
+    answer: "Gunakan warm white 3000K atau natural white 4000K, dan hindari cool daylight 6500K yang terlalu tajam untuk jarak pandang dekat 1,5 sampai 4 meter. Modul LED backlit diarahkan ke dinding latar agar membentuk halo effect, dan sebaiknya dilengkapi dimmer."
+  - question: "Berapa estimasi tinggi huruf dan biaya per cm untuk resepsionis?"
+    answer: "Akrilik solid 5-8 mm tinggi 8 sampai 20 cm mulai Rp8.500 per cm, stainless hairline non-lampu 12 sampai 35 cm mulai Rp12.000 per cm, akrilik samping LED frontlit 15 sampai 40 cm mulai Rp12.000 per cm, stainless hairline backlit LED 15 sampai 45 cm mulai Rp15.000 per cm, dan kuningan asli 15 sampai 35 cm mulai Rp18.000 per cm."
+  - question: "Bagaimana cara memasang huruf timbul tanpa merusak marmer atau panel HPL?"
+    answer: "Gunakan sistem baut tanam standoff pin dengan spacer 1 sampai 2 cm agar huruf mengambang dan memberi ruang backlit. Untuk akrilik ringan tanpa lampu bisa memakai double tape VHB dan sealant silikon asam netral tanpa pengeboran. Kabel 12V dialirkan tersembunyi di partisi gipsum atau rongga panel, dengan trafo di dalam lemari bawah meja atau plafon."
+  - question: "Apa yang perlu dipastikan dari vendor huruf timbul interior?"
+    answer: "Pastikan vendor punya mesin fiber laser cutting logam dan CNC laser akrilik sendiri, menyediakan mockup 3D pada foto dinding lobby, memberi garansi satu tahun penuh untuk kelistrikan LED dan fisik konstruksi, serta punya portofolio pengerjaan gedung perkantoran di Palembang."
 published: true
 ---
 

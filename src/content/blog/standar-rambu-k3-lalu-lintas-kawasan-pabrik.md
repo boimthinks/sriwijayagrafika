@@ -9,6 +9,17 @@ imgPrompt: "Photorealistic photo of Srifika inspecting industrial traffic safety
 imgalt: "Pemasangan rambu K3 dan batas kecepatan lalu lintas kawasan pabrik di Palembang"
 pengantar: "Aktivitas logistik di area pabrik dan kawasan industri menuntut manajemen lalu lintas yang ketat demi mencegah kecelakaan fatal antara armada angkutan berat dan pekerja pejalan kaki. Pemasangan rambu K3 lalu lintas bukan hanya urusan menancapkan plang di pinggir jalan, melainkan menyangkut kalkulasi visibilitas blind spot, ketahanan stiker reflektif terhadap debu operasional, hingga kekuatan struktur tiang terhadap getaran kendaraan bermuatan puluhan ton."
 kesimpulan: "Penerapan sistem rambu K3 lalu lintas internal yang presisi membuktikan komitmen nyata perusahaan dalam mewujudkan target nihil kecelakaan kerja atau Zero Harm. Jangan biarkan insiden fatal terjadi akibat rambu yang pudar atau tiang yang doyong tertiup angin dan getaran truk. Untuk survei lokasi, perencanaan layout rambu, dan produksi rambu keselamatan industri di Palembang serta seluruh kabupaten Sumatera Selatan, hubungi tim Sriwijaya Grafika via WhatsApp 0852-1511-1125."
+faq:
+  - question: "Berapa batas kecepatan kendaraan di dalam kawasan pabrik?"
+    answer: "Jalan lingkar pabrik umumnya dibatasi maksimal 20 kilometer per jam. Saat memasuki lorong sempit antargudang atau area bongkar muat, batas kecepatan wajib diturunkan menjadi maksimal 10 kilometer per jam agar pengemudi punya ruang reaksi."
+  - question: "Bagaimana menandai persilangan forklift dan jalur pejalan kaki?"
+    answer: "Gunakan marka zebra cross berpadu plang peringatan segitiga kuning bergambar siluet forklift. Pada tikungan buta, tambahkan plang instruksi klakson sebelum belokan dan cermin cembung diameter minimal 80 cm."
+  - question: "Kenapa tiang rambu di pabrik cepat miring atau patah?"
+    answer: "Penyebabnya bukan tabrakan, melainkan getaran terus-menerus dari truk bertonase puluhan ton yang meretakkan tanah urukan. Karena itu tiang perlu pipa galvanis diameter minimal 2 sampai 2,5 inci dengan pondasi cor beton K-175 sampai K-225 berukuran minimal 40 x 40 x 60 cm dan 4 baut angkur."
+  - question: "Plat dan stiker apa yang tahan debu industri?"
+    answer: "Gunakan plat aluminium murni 1,2 sampai 2,0 mm atau ACP 3 mm, lalu lapisi stiker retroreflektif Engineer Grade Prismatic atau High Intensity Prismatic. Keduanya tidak korosi dan membiaskan cahaya lampu truk di malam hari meski terkena debu batubara atau semen."
+  - question: "Berapa ketinggian dan jarak aman pemasangan rambu lalu lintas pabrik?"
+    answer: "Daun rambu dipasang pada ketinggian 1,8 sampai 2,2 meter dari permukaan aspal agar tidak terhalang bodi truk boks. Tepi plang berjarak aman minimal 60 sentimeter dari bahu perkerasan untuk menghindari senggolan spion truk."
 published: true
 ---
 
@@ -29,6 +40,16 @@ Saat memasuki lorong sempit antargudang atau area penumpukan material bongkar mu
 Persilangan antara rute forklift dan jalur pejalan kaki membutuhkan rambu prioritas berupa marka zebra cross berpadu plang peringatan segitiga kuning bergambar siluet forklift. Penambahan plang instruksi klakson sebelum belokan tajam sangat membantu meminimalisasi insiden tabrakan di persimpangan buta gudang logistik.
 
 Bagi perusahaan yang sedang mempersiapkan sertifikasi keselamatan kerja berkala, pastikan seluruh kebutuhan safety sign telah terverifikasi dengan membaca [checklist rambu K3 wajib audit SMK3](/blog/panduan/daftar-rambu-k3-wajib-audit-smk3/).
+
+| Lokasi atau komponen | Ketentuan | Keterangan |
+|---|---|---|
+| Jalan lingkar pabrik | Kecepatan maksimal 20 km/jam | Zona lalu lintas internal, bukan jalan raya umum |
+| Lorong sempit antargudang dan area bongkar muat | Kecepatan maksimal 10 km/jam | Setara kecepatan orang berjalan cepat agar pengemudi punya ruang reaksi |
+| Persilangan forklift dan pejalan kaki | Marka zebra cross, plang segitiga kuning bergambar forklift, instruksi klakson sebelum belokan tajam | Diterapkan di persimpangan buta gudang logistik |
+| Tiang rambu | Pipa besi galvanis medium diameter minimal 2 sampai 2,5 inci, hot-dip galvanizing | Mencegah karat akibat hujan asam tropis dan kelembapan tanah rawa |
+| Pondasi | Cor beton bertulang mutu K-175 sampai K-225, ukuran minimal 40 x 40 x 60 cm, 4 baut angkur baja | Baseplate memudahkan penggantian plang saat layout berubah |
+| Daun rambu | Plat aluminium murni 1,2 sampai 2,0 mm atau ACP 3 mm dengan stiker reflektif Engineer Grade Prismatic atau High Intensity Prismatic | Tidak korosi dan tetap terbaca dari jarak puluhan meter saat malam |
+| Posisi dan pemeliharaan | Tinggi daun 1,8 sampai 2,2 meter dari aspal, jarak tepi minimal 60 cm dari bahu jalan, baut stainless atau galvanis mur ganda | Cermin cembung diameter minimal 80 cm di tikungan buta |
 
 ## Spesifikasi Tiang Galvanis dan Pondasi Cor Angkur Bebas Doyong
 

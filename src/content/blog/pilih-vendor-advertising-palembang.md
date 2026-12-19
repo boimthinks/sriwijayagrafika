@@ -8,6 +8,17 @@ imgurl: "/img/portfolio/huruf-timbul-akrilik-gemini.webp"
 imgalt: "Contoh huruf timbul akrilik LED gemini buatan Sriwijaya Grafika Palembang"
 pengantar: "Punya budget untuk signage toko baru, tapi bingung pilih vendor advertising di Palembang? Ini dilema yang sering kami dengar. Di satu sisi Anda ingin hasil bagus dan tahan lama. Di sisi lain, tawaran harga murah dari sana-sini bikin ragu. Apakah vendor termurah bisa diandalkan? Artikel ini membahas hal yang sering terlewat saat memilih vendor advertising, berdasarkan pengalaman belasan tahun di workshop Talang Jambe."
 kesimpulan: "Intinya, memilih vendor advertising bukan soal harga termurah atau termahal. Yang penting adalah transparansi material, kesediaan menunjukkan workshop, garansi yang jelas, dan konsultasi sebelum produksi. Semua ini bisa Anda cek dalam 15 menit percakapan WhatsApp. Di Sriwijaya Grafika, Anda bisa konsultasi gratis, minta mockup 3D, dan survey lokasi tanpa biaya. Hubungi kami di WhatsApp 0852-1511-1125 untuk diskusi kebutuhan signage toko Anda."
+faq:
+  - question: "Apa risiko memilih vendor advertising dengan harga jauh di bawah rata-rata?"
+    answer: "Vendor murah biasanya memakai material grade bawah seperti stainless 201 bukan 304, akrilik 2 mm bukan 5 mm, atau LED tanpa merek Samsung waterproof, serta mempercepat proses tanpa las argon atau pasivasi. Selisih awal Rp500.000 sampai Rp1.000.000 bisa kalah oleh biaya perbaikan Rp4 sampai Rp5 juta di tahun kedua."
+  - question: "Bagaimana cara memastikan vendor punya workshop sendiri?"
+    answer: "Minta foto atau video proses las, cutting, dan assembling, lalu tanyakan detail teknis material yang dipakai. Vendor yang memproduksi sendiri biasanya bisa menunjukkan stok material di workshop dan menjelaskan prosesnya, bukan hanya menyodorkan foto produk jadi."
+  - question: "Berapa standar garansi signage outdoor yang wajar?"
+    answer: "Garansi yang wajar adalah 1 tahun penuh untuk kerusakan kelistrikan seperti LED mati atau driver rusak dan kerusakan fisik seperti las retak atau frame bengkok. Garansi tidak mencakup bencana alam, vandalisme, atau modifikasi oleh pihak ketiga, dan vendor yang jujur menjelaskan batasan ini."
+  - question: "Apa manfaat meminta mockup 3D sebelum produksi?"
+    answer: "Mockup 3D membantu memeriksa ukuran proporsional, warna, pencahayaan, dan posisi signage pada fasad toko sebelum produksi. Tanpa mockup, hasil akhir rawan tidak proporsional atau tidak cocok dengan cat dinding. Di Sriwijaya Grafika, mockup 3D dan revisi desain sebelum produksi tidak dikenakan biaya tambahan."
+  - question: "Pertanyaan apa yang sebaiknya diajukan ke vendor sebelum deal?"
+    answer: "Tanyakan portofolio proyek sebelum dan sesudah di Palembang, grade stainless dan merek LED yang dipakai, ketebalan akrilik, referensi atau testimoni klien, ketersediaan survei lokasi gratis, serta rincian harga material, jasa, dan instalasi."
 published: true
 ---
 
@@ -60,6 +71,15 @@ Pertanyaan-pertanyaan ini menunjukkan bahwa vendor ingin memastikan produk yang 
 Vendor yang asal terima order biasanya tidak bertanya apa-apa. Mereka hanya minta ukuran dan desain, lalu produksi. Hasilnya seringkali klien kecewa dan harus revisi dengan biaya tambahan.
 
 Kalau Anda menghubungi vendor dan mereka langsung kirim penawaran tanpa bertanya detail lokasi dan kebutuhan, sebaiknya curiga.
+
+| Aspek | Vendor yang produksi sendiri | Tanda vendor bermasalah |
+|---|---|---|
+| Workshop dan proses | Bisa menunjukkan foto atau video proses las, cutting, dan assembling serta stok material | Tidak bisa menjawab detail teknis karena hanya meneruskan order ke bengkel pihak ketiga |
+| Material | Transparan menyebut grade stainless 304, ketebalan akrilik, dan merek LED | Diam-diam memakai stainless 201, akrilik 2 mm, atau LED tanpa merek |
+| Garansi | Garansi tertulis 1 tahun penuh untuk kelistrikan dan fisik | Garansi 3 bulan, tidak ada garansi, atau janji seumur hidup tanpa syarat jelas |
+| Mockup dan konsultasi | Memberi mockup 3D gratis, bertanya lokasi indoor atau outdoor, warna dinding, pencahayaan, dan tinggi pemasangan | Langsung minta ukuran dan desain tanpa bertanya detail lokasi |
+| Harga | Rincian material, jasa, dan instalasi transparan | Hanya menyebut harga total tanpa rincian |
+| Kredibilitas | Portofolio proyek Palembang, testimoni klien, dan survei lokasi gratis | Portofolio hanya foto hasil dari internet tanpa referensi yang bisa dihubungi |
 
 ## Cara Cek Kredibilitas Vendor Sebelum Deal
 

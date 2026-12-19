@@ -9,6 +9,17 @@ imgPrompt: "Photorealistic photo of Srifika holding an injection IP68 LED module
 imgalt: "Pemilihan modul LED injection IP68 lensa cembung untuk neon box outdoor di Palembang"
 pengantar: "Neon box toko yang mendadak redup sebelah, berkedip saat hujan deras, atau memunculkan garis bayangan gelap seperti zebra cross kerap menjadi mimpi buruk bagi pemilik usaha. Di tengah iklim tropis Palembang dengan paparan terik matahari menyengat dan guyuran hujan lebat muson, lampu penerangan di dalam kotak signage memikul beban kerja yang sangat berat. Memilih modul LED outdoor berkualitas bukan sekadar mencari spek yang paling menyilaukan mata, melainkan memahami konstruksi fisik modul, sudut sebaran lensa, hingga manajemen arus listrik searah agar neon box menyala terang merata selama bertahun-tahun."
 kesimpulan: "Pencahayaan neon box yang terang merata dan tahan banting berawal dari ketepatan memilih spesifikasi modul LED serta kalkulasi beban kelistrikan yang realistis. Jangan biarkan estetika identitas bisnis Anda tercoreng oleh lampu redup atau korsleting akibat kompromi material murahan. Untuk konsultasi desain, perhitungan kebutuhan lampu signage, dan pembuatan unit neon box outdoor bergaransi di Palembang serta seluruh wilayah Sumatera Selatan, hubungi tim Sriwijaya Grafika via WhatsApp 0852-1511-1125."
+faq:
+  - question: "Modul LED apa yang paling cocok untuk neon box outdoor di Palembang?"
+    answer: "Modul dengan kemasan injeksi ABS padat bersertifikat IP67 atau IP68, lensa cembung polikarbonat bersudut pancar 160 sampai 170 derajat, chip SMD 2835, dan pelat aluminium di bagian belakang. Kombinasi ini tahan uap air hujan tropis, meratakan cahaya, dan membuang panas lebih baik daripada modul resin cor atau LED strip fleksibel."
+  - question: "Mengapa neon box sering muncul garis gelap atau titik terang?"
+    answer: "Karena modul lampu berjarak terlalu renggang atau memakai lensa datar bersudut sempit 120 derajat. Modul injeksi berlensa cembung 160 sampai 170 derajat yang dipasang dengan jarak 9 sampai 12 cm pada boks setebal 10 sampai 13 cm membuat permukaan akrilik menyala merata tanpa bayangan striping."
+  - question: "Bagaimana menghitung kapasitas trafo untuk neon box?"
+    answer: "Terapkan aturan beban maksimal 80 persen. Jika total konsumsi modul LED 160 watt, jangan memakai trafo 150 atau 160 watt, tetapi pilih kapasitas 200 sampai 250 watt agar ada ruang toleransi daya. Trafo yang dipaksa 100 persen terus-menerus panas berlebih dan mudah drop tegangan."
+  - question: "Bagaimana mencegah modul LED di ujung rangkaian terlihat lebih redup?"
+    answer: "Hindari sambungan seri lebih dari 20 modul sekaligus. Bagi modul menjadi beberapa grup dengan maksimal 20 titik per jalur, lalu satukan jalur positif dan negatifnya kembali ke terminal output trafo dalam sistem pengkabelan paralel loop tertutup. Gunakan kabel tembaga serabut berinsulasi tebal minimal 1,5 mm persegi untuk rute utama."
+  - question: "Apa saja yang perlu dicek saat serah terima neon box baru?"
+    answer: "Lakukan inspeksi malam hari dari jarak 5 sampai 15 meter untuk memastikan cahaya merata tanpa hotspot atau garis gelap. Periksa kotak trafo yang rainproof dan berventilasi, sambungan kabel yang disolder rapi dengan heat shrink, kabel arde ke tanah, serta kartu garansi tertulis yang mencakup modul LED dan trafo."
 published: true
 ---
 

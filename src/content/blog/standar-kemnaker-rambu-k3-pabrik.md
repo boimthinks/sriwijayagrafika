@@ -8,6 +8,17 @@ imgurl: "/img/portfolio/rambu-k3-jalur-evakuasi.webp"
 imgalt: "Contoh rambu K3 standar Kemnaker untuk area pabrik, hasil produksi Sriwijaya Grafika"
 pengantar: "Dari puluhan pabrik dan gudang yang kami tangani rambu K3-nya di Palembang, lebih dari separuh punya masalah yang sama. Rambu sudah terpasang tapi tidak memenuhi standar Kemnaker. Bukan karena vendor lamban, tapi banyak kontraktor dan bagian HSE internal yang tidak tahu 12 poin wajib yang diminta regulasi. Artikel ini merangkum poin-poin tersebut dari pengalaman workshop kami, supaya Anda tidak kena tilang auditor atau, lebih buruk, mengalami kecelakaan karena rambu yang menyesatkan."
 kesimpulan: "Singkatnya, rambu K3 yang sesuai standar bukan sekadar formalitas. Ini soal keselamatan pekerja dan perlindungan hukum perusahaan. Semua rambu K3 dari workshop kami sudah dicek terhadap 12 poin Kemnaker. Kalau Anda butuh rambu untuk area pabrik, gudang, atau proyek konstruksi, halaman [rambu K3](/layanan/rambu-rambu/) kami punya rincian material. Mau diskusi kebutuhan rambu untuk site Anda? Tim kami siap via WhatsApp 0852-1511-1125, survey lokasi dan konsultasi gratis untuk area Palembang."
+faq:
+  - question: "Regulasi apa yang menjadi acuan standar rambu K3 di pabrik?"
+    answer: "Standar rambu K3 di Indonesia terutama merujuk Permenaker No. 5 Tahun 2018 tentang Keselamatan dan Kesehatan Kerja Lingkungan Kerja, dilengkapi SNI untuk rambu serta simbol universal ISO 7010. Warna memiliki fungsi baku: kuning untuk peringatan, merah untuk larangan, biru untuk perintah, dan hijau untuk evakuasi serta kondisi aman."
+  - question: "Apa saja poin yang paling sering diabaikan pada rambu K3?"
+    answer: "Antara lain bahasa yang dipahami mayoritas pekerja, ukuran yang proporsional dengan jarak pandang, simbol ISO 7010, reflektivitas untuk area outdoor, posisi rambu 5 sampai 10 meter sebelum titik bahaya, tinggi pemasangan 1,5 sampai 2 meter untuk rambu tiang dan 1,6 sampai 1,8 meter untuk rambu dinding, material tahan lingkungan, pencahayaan tambahan, jalur evakuasi yang tidak terhalang, titik kumpul, rambu bahaya khusus, serta inspeksi berkala."
+  - question: "Berapa ukuran rambu K3 yang disarankan untuk pabrik?"
+    answer: "Rambu bahaya indoor minimal 30 x 40 cm, outdoor atau jalur forklift minimal 60 x 80 cm, rambu perintah APD biasanya 20 x 30 cm, dan rambu evakuasi minimal 40 x 60 cm. Huruf di bawah 5 cm untuk jarak 10 meter umumnya sudah tidak terbaca."
+  - question: "Material apa yang cocok untuk rambu K3 outdoor?"
+    answer: "Plat aluminium 2 mm dengan stiker reflektif grade industri seperti 3M Scotchlite atau Asahi adalah pilihan paling umum karena tahan karat dan ringan. ACP 4 mm cocok untuk rambu yang juga menjadi elemen dekorasi, sedangkan akrilik 5-10 mm untuk indoor atau area risiko benturan rendah."
+  - question: "Berapa lama produksi dan seperti apa dokumentasi rambu K3?"
+    answer: "Order 20 sampai 50 rambu custom standar 7 sampai 10 hari kerja, dengan opsi 3 sampai 5 hari untuk kebutuhan mendesak. Untuk klien korporat yang akan diaudit, dokumentasi mencakup ukuran, material, lokasi, tanggal pasang, sertifikat material, layout peta rambu, dan jadwal inspeksi."
 published: true
 ---
 
@@ -74,6 +85,19 @@ Untuk material, kami di Sriwijaya Grafika biasanya merekomendasikan tiga opsi se
 - Akrilik 5-10 mm dengan stiker reflektif. Untuk rambu indoor atau area dengan risiko benturan rendah. Tampilannya lebih premium dan mudah dibersihkan, tapi tidak sekuat aluminium untuk outdoor.
 
 Untuk ukuran, ada patokan praktis yang bisa dipakai. Rambu bahaya umum di area indoor minimal 30 x 40 cm. Untuk area outdoor atau jalur forklift, minimal 60 x 80 cm. Rambu perintah APD biasanya 20 x 30 cm karena dipasang di banyak titik. Rambu evakuasi minimal 40 x 60 cm karena harus terlihat dari kejauhan.
+
+| Pilihan material | Ketahanan dan kelebihan | Cocok untuk | Catatan |
+|---|---|---|---|
+| Plat aluminium 2 mm + stiker reflektif | Tahan karat, ringan, reflektivitas tinggi | Rambu outdoor dan area terpapar cuaca | Standar paling umum, gunakan minimal 2 mm untuk lingkungan kerja |
+| ACP 4 mm | Lebih kaku dari aluminium murni, finishing rapi | Rambu yang sekaligus elemen dekorasi lobi atau koridor | Kurang fleksibel untuk pemasangan khusus |
+| Akrilik 5-10 mm + stiker reflektif | Tampilan premium, mudah dibersihkan | Rambu indoor atau area dengan risiko benturan rendah | Tidak sekuat aluminium untuk outdoor |
+
+| Jenis rambu | Ukuran minimal | Penempatan |
+|---|---|---|
+| Rambu bahaya umum | 30 x 40 cm | Area indoor |
+| Rambu bahaya outdoor atau jalur forklift | 60 x 80 cm | Area outdoor |
+| Rambu perintah APD | 20 x 30 cm | Dipasang di banyak titik |
+| Rambu evakuasi | 40 x 60 cm | Lorong dan jalur evakuasi, harus terlihat dari kejauhan |
 
 ## Kesalahan Umum Kontraktor dan Cara Menghindarinya
 

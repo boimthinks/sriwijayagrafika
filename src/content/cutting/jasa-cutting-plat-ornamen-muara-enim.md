@@ -52,6 +52,12 @@ Plat pada ketebalan 2,0 milimeter ke atas menjamin panel tetap kaku, tegak lurus
 
 Ulasan mendalam mengenai rumus kekuatan plat besi pagar luar ruangan dapat Anda baca pada [panduan ketebalan plat besi pagar laser cutting](/cutting-plat/ketebalan-plat-besi-pagar-laser-cutting/).
 
+| Aplikasi | Ketebalan plat | Catatan |
+|---|---|---|
+| Partisi interior atau hiasan dinding lobi | 1,2 sampai 1,5 mm | Tidak memikul beban dinamis luar ruang |
+| Pintu gerbang dorong atau secondary skin fasad | 2,0 sampai 3,0 mm | Tetap kaku dan tidak melengkung saat dilas ke rangka hollow |
+| Rangka pengaku panel | Hollow galvanis 4x4 cm atau 4x6 cm, dinding minimal 1,6 mm | Beri sambungan ekspansi termal 3 sampai 5 mm antar-modul |
+
 ## Perlindungan Karat Ekstra Terhadap Debu dan Hujan Asam Industri
 
 Tingkat keasaman air hujan dan partikel debu halus di sekitar koridor industri pertambangan menuntut tahapan pelapisan cat anti karat yang jauh lebih ketat dibanding wilayah pemukiman umum:
@@ -61,6 +67,11 @@ Sambungan las dan sela-sela lekukan motif potong laser merupakan titik paling re
 Setelah lapisan dasar epoxy mengering padat, permukaan panel dilapisi cat duco polyurethane dengan ketebalan kering minimal delapan puluh mikron. Lapisan cat akhir ini dapat dipesan dengan berbagai pilihan warna, seperti warna hitam doff elegan, abu-abu metalik modern, warna tembaga antik, hingga warna emas mengkilap. Ketahanan sistem pelapisan ganda ini mampu melindungi logam dari ancaman karat hingga lima sampai tujuh tahun pemakaian di lingkungan luar ruangan.
 
 Untuk plang nama kantor instansi yang memadukan plat dekoratif dengan huruf menyala, Anda dapat meninjau referensi di layanan [plang toko dan papan nama kantor](/layanan/plang-toko-kantor/) serta pembuatan [huruf timbul akrilik dan stainless](/layanan/huruf-timbul/).
+
+| Lapisan | Spesifikasi | Fungsi dan pilihan |
+|---|---|---|
+| Primer epoxy dua komponen | Kedap air dan kedap udara | Melindungi bidang plat yang sudah digerinda dan dibersihkan dari minyak serta debu |
+| Cat duco polyurethane | Ketebalan kering minimal 80 mikron | Pilihan warna hitam doff, abu-abu metalik, tembaga antik, atau emas mengkilap; proteksi karat 5 sampai 7 tahun di luar ruang |
 
 ## Solusi Pengiriman Panel Plat dari Palembang ke Muara Enim
 

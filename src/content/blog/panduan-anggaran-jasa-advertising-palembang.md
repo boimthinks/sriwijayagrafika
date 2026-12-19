@@ -9,6 +9,17 @@ imgurl: "/img/blog/panduan-anggaran-jasa-advertising-palembang.webp"
 imgalt: "Grafik batang menunjukkan pertumbuhan anggaran advertising untuk bisnis baru di Palembang"
 pengantar: "Membuka bisnis baru di Palembang, Anda pasti bingung menentukan anggaran untuk jasa advertising. Berapa yang harus dikeluarkan? Apakah sebanding dengan hasilnya? Kami paham, memilih strategi promosi yang efektif sekaligus efisien adalah kunci keberlanjutan usaha Anda. Artikel ini akan memandu Anda memahami seluk-beluk anggaran advertising agar investasi promosi Anda tepat sasaran."
 kesimpulan: "Merencanakan anggaran jasa advertising memang memerlukan pertimbangan matang. Dengan panduan yang tepat dan mitra terpercaya, investasi Anda akan membawa hasil maksimal. Di Sriwijaya Grafika, kami menawarkan konsultasi gratis, mockup 3D, dan garansi 1 tahun penuh untuk semua instalasi, memastikan setiap Rupiah Anda bekerja optimal. Hubungi kami di WhatsApp 0852-1511-1125 untuk diskusi lebih lanjut."
+faq:
+  - question: "Berapa estimasi biaya huruf timbul dan neon box di Palembang?"
+    answer: "Di Sriwijaya Grafika, harga mulai dari Rp650.000 per m² untuk huruf timbul galvanil, Rp850.000 per m² untuk stainless, Rp900.000 per m² untuk akrilik, Rp1.500.000 per m² untuk neon box custom, dan Rp500.000 per m² untuk papan nama toko. Angka itu belum termasuk biaya instalasi dan pajak reklame Kota Palembang."
+  - question: "Faktor apa saja yang menentukan biaya jasa advertising?"
+    answer: "Jenis material (stainless grade 201 atau 304, akrilik, atau galvanil), ukuran dan kerumitan desain, teknologi pencahayaan LED, finishing cat atau laminasi, tingkat kesulitan instalasi, serta garansi dan layanan purna jual. Semakin rumit desain dan makin sulit akses lokasi, semakin tinggi biayanya."
+  - question: "Bagaimana cara menghindari jebakan harga advertising termurah?"
+    answer: "Harga terlalu rendah biasanya mengorbankan grade material dan mutu pengerjaan, misalnya huruf timbul cepat berkarat di iklim lembap Palembang atau lampu LED cepat mati. Minta rincian material, lihat portofolio, dan utamakan penyedia yang berani memberi garansi tertulis."
+  - question: "Layanan konsultasi apa yang diberikan sebelum produksi?"
+    answer: "Sriwijaya Grafika memberi konsultasi gratis untuk mencocokkan material dan desain dengan anggaran bisnis, serta mockup 3D gratis agar Anda bisa melihat gambaran realistis signage sebelum produksi dimulai."
+  - question: "Berapa lama pengalaman Sriwijaya Grafika dan garansinya?"
+    answer: "Sriwijaya Grafika sudah berpengalaman lebih dari 16 tahun melayani toko UMKM hingga korporat seperti Gedung Walikota Palembang dan Kejati Sumsel. Produksi dilakukan sendiri di workshop Talang Jambe, dan seluruh instalasi huruf timbul serta reklame mendapat garansi 1 tahun penuh."
 published: true
 ---
 

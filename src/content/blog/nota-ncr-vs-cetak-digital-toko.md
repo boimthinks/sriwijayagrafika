@@ -48,6 +48,16 @@ Cetak digital juga menang saat nota dipakai sebagai media brand. Misalnya nota k
 
 Jumlah pesanan ikut menentukan. Untuk pesanan kecil, cetak digital biasanya lebih masuk akal karena tidak perlu menyiapkan plat dan tidak ada minimum kertas. Sebaliknya, untuk pesanan besar yang bentuknya sama sepanjang tahun, NCR justru menekan biaya per buku.
 
+| Aspek | Nota NCR | Nota cetak digital |
+|---|---|---|
+| Cara menghasilkan salinan | Mikro kapsul pewarna di kertas, tekanan pena atau jarum printer menghasilkan salinan tanpa kertas karbon | Dicetak satu per satu di kertas biasa, salinan difotokopi atau dicetak ulang |
+| Susunan lembar | Rangkap dua memakai CB dan CF, rangkap tiga menambah CFB di tengah | Satu lembar per cetak, salinan terpisah |
+| Desain berwarna dan foto | Tidak menerima tinta secara merata | Bisa untuk desain berwarna, cerita singkat, peta, atau kode QR |
+| Pesanan kecil | Perlu minimum kertas berlapis, kurang ekonomis | Lebih efisien karena tanpa plat dan tanpa minimum kertas |
+| Pesanan besar dan bentuk tetap | Menekan biaya per buku sepanjang tahun | Kurang efisien untuk kebutuhan besar berulang |
+| Keunggulan utama | Transaksi cepat dengan rangkap dua sampai empat sekaligus | Fleksibel untuk nota satu lembar dan media branding |
+| Risiko | Salinan bawah memudar bila urutan lembar tertukar, kertas panas, atau tekanan pena terlalu ringan | Tidak ada salinan otomatis, perlu fotokopi atau cetak ulang |
+
 ## Hitungan yang adil, per buku bukan per lembar
 
 Perbandingan yang sering keliru adalah membandingkan harga per lembar. Nota NCR memang lebih mahal per lembar, tetapi satu lembar nota NCR sudah menghasilkan dua sampai empat salinan sekaligus. Kalau dibandingkan dengan mencetak salinan terpisah, selisihnya menyusut.

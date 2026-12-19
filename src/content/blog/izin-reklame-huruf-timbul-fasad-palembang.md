@@ -9,6 +9,17 @@ imgPrompt: "Photorealistic photo of Srifika reviewing architectural blueprint an
 imgalt: "Pemeriksaan dokumen teknis izin reklame huruf timbul fasad ruko di Palembang"
 pengantar: "Banyak pemilik toko dan kantor di Palembang terkejut saat papan nama huruf timbul mereka didatangi petugas penertiban, padahal plang baru dipasang beberapa pekan. Ketidaktahuan mengenai regulasi lokal sering membuat pengusaha harus membayar denda atau bahkan merelakan papan namanya dipotong paksa. Memasang huruf timbul di dinding fasad ruko terikat aturan ketat pemerintah kota. Memahami payung hukum dan syarat teknis perizinan sejak awal akan menjaga investasi visual bisnis Anda tetap aman dan beroperasi tenang."
 kesimpulan: "Mengurus legalitas plang nama toko di Palembang bukan hal rumit jika Anda memahami batasan luas sepuluh meter persegi dan menyiapkan gambar teknik yang presisi. Kepatuhan pada Perda Nomor 7 Tahun 2010 dan Perwali Nomor 13 Tahun 2019 melindungi tempat usaha Anda dari ancaman bongkar paksa petugas penertiban. Jika Anda membutuhkan pembuatan huruf timbul yang kuat, rapi, dan dilengkapi berkas gambar teknis siap izin, hubungi tim Sriwijaya Grafika melalui WhatsApp 0852-1511-1125."
+faq:
+  - question: "Dasar hukum izin reklame papan nama toko di Palembang?"
+    answer: "Peraturan Daerah Kota Palembang Nomor 7 Tahun 2010 tentang Izin Penyelenggaraan Reklame, dengan petunjuk pelaksanaan pada Peraturan Walikota Palembang Nomor 13 Tahun 2019. Pengawasan lapangan dilakukan Satpol PP bersama DPMPTSP dan Dinas PUPR."
+  - question: "Kapan papan nama toko bebas dari kewajiban IPR?"
+    answer: "Berdasarkan Pasal 41 ayat 3 huruf c Perwali 13 Tahun 2019, papan nama yang hanya memuat nama pengenal usaha atau identitas badan dan luas total bidangnya tidak lebih dari 10 meter persegi dibebaskan dari IPR. Contohnya huruf timbul 4 meter kali 1 meter di atas pintu ruko."
+  - question: "Kapan papan nama wajib mengurus IPR dan pajak reklame?"
+    answer: "Saat luas bidang melebihi 10 meter persegi, tulisan memuat sponsor atau merek produk pihak ketiga di luar nama toko, atau papan berdiri sendiri memakai konstruksi tiang di halaman dan sempadan jalan."
+  - question: "Apa ketentuan teknis di Kawasan Kendali Ketat seperti Jalan Sudirman?"
+    answer: "Papan harus diserasikan dengan dimensi fasad, tidak menutupi jendela, ventilasi, atau pintu darurat, memakai pencahayaan backlighting, seluruh rangka besi ditutup plat rapi, dan naskah memakai Bahasa Indonesia dengan istilah asing diletakkan di bawah dalam ukuran proporsional."
+  - question: "Apa saja berkas dan tahapan pengurusan IPR di DPMPTSP?"
+    answer: "Berkasnya KTP, NPWP Daerah dan NIB, bukti kepemilikan atau sewa bangunan, gambar denah dan sketsa letak, gambar konstruksi dan detail fasad berwarna, serta surat pernyataan pemeliharaan. Tahapannya pendaftaran berkas, kajian teknis dan survei lapangan, penerbitan Surat Ketetapan Pajak Daerah, pembayaran pajak, lalu penerbitan izin yang berlaku satu tahun."
 published: true
 ---
 

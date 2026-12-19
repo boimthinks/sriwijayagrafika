@@ -8,6 +8,17 @@ imgurl: "/img/portfolio/neon-box-super-indo.webp"
 imgalt: "Perhitungan kebutuhan LED strip untuk neon box ukuran 1x1 meter"
 pengantar: "Dari ratusan neon box yang kami produksi di Palembang sejak 2008, 6 dari 10 kasus ketidakpuasan klien bermula dari LED yang dipilih tanpa perhitungan matang. LED terlalu sedikit membuat cahaya tidak merata, huruf terlihat belang. LED terlalu banyak bikin listrik bengkak dan panas berlebih, umur LED lebih pendek. Artikel ini membahas cara menghitung kebutuhan LED yang benar untuk neon box Anda, lengkap dengan contoh kasus untuk ukuran standar 1x1 meter yang bisa Anda adopsi untuk ukuran lain."
 kesimpulan: "Menghitung kebutuhan LED untuk neon box sebenarnya tidak rumit kalau Anda tahu variabelnya: ukuran area, jenis LED, dan jarak antar-modul. Dengan rumus sederhana di atas, Anda bisa estimasi kebutuhan sebelum konsultasi vendor. Untuk hasil terbaik, produksi di workshop terpercaya dengan garansi jelas. Mau diskusi kebutuhan LED untuk neon box Anda? Tim kami via WhatsApp 0852-1511-1125, konsultasi gratis dan hitung kebutuhan LED untuk area Palembang."
+faq:
+  - question: "Berapa jumlah modul LED yang dibutuhkan untuk neon box 1x1 meter?"
+    answer: "Dengan densitas 4 sampai 5 modul per meter persegi untuk aplikasi normal, box 1x1 meter membutuhkan sekitar 5 modul. Modul 2835 berdaya 0,24 watt per modul membuat total dayanya hanya 1,2 watt, dan satu strip isi 20 modul sudah lebih dari cukup."
+  - question: "Apa beda modul LED 2835 dan 5630 untuk neon box?"
+    answer: "Modul 2835 memakai 3 LED dengan daya sekitar 0,24 watt per modul dan cukup untuk sebagian besar aplikasi. Modul 5630 memakai 3 LED high-power dengan daya sekitar 0,5 watt per modul, lebih terang untuk box besar atau area dengan ambient light tinggi. Strip 2835 umumnya berisi 20 modul, sedangkan 5630 berisi 15 modul."
+  - question: "Berapa jarak antar-modul LED yang ideal?"
+    answer: "Untuk akrilik susu 3 mm, jaraknya 7 sampai 10 cm. Untuk akrilik susu 5 sampai 8 mm bisa dilebarkan 10 sampai 15 cm karena difusi cahayanya lebih baik. Akrilik warna solid butuh jarak lebih rapat 5 sampai 7 cm karena cahaya lebih sulit menembus."
+  - question: "Bagaimana menghitung kebutuhan LED untuk ukuran box selain 1x1 meter?"
+    answer: "Tentukan densitas 4 sampai 6 modul per m² untuk kebutuhan normal atau 6 sampai 8 modul per m² untuk area terang, lalu kalikan dengan luas box. Contoh box 1,5 x 1 meter dengan densitas 5 modul per m² membutuhkan 7,5 modul dan dibulatkan menjadi 8 modul."
+  - question: "Berapa kapasitas driver dan biaya listrik neon box?"
+    answer: "Hitung total daya modul lalu beri margin 20 persen. Untuk box 1x1 meter dengan 5 modul 2835, total dayanya 1,2 watt sehingga driver 5 watt sudah cukup dan Meanwell 12V 15W masih berlebih. Dengan nyala 12 jam sehari, biaya listriknya di bawah Rp5.000 per bulan."
 published: true
 ---
 
@@ -42,6 +53,29 @@ Langkah kedua kalikan dengan area. Contoh, neon box 1,5 m x 1 m berarti luasnya 
 Langkah ketiga konversi ke jumlah strip. Modul LED dijual per strip, umumnya 20 modul per strip untuk tipe 2835 dan 15 modul per strip untuk 5630. Jadi 8 modul cukup dengan 1 strip, sisanya bisa dipotong sesuai kebutuhan.
 
 Langkah keempat hitung total watt. Dengan modul 2835 yang dayanya 0,24 watt per modul, 8 modul berarti 1,92 watt. Untuk box 2x2 meter yang butuh 20 modul, totalnya 4,8 watt. Tetap hemat. Yang biasanya memberatkan anggaran justru driver dan aksesoris instalasi, bukan LED-nya sendiri.
+
+| Aspek | Modul 2835 | Modul 5630 |
+|---|---|---|
+| LED per modul | 3 LED | 3 LED high-power |
+| Daya per modul | Sekitar 0,24 watt | Sekitar 0,5 watt |
+| Karakter cahaya | Cukup untuk sebagian besar aplikasi signage | Lebih terang, cocok untuk box besar atau area dengan ambient terang |
+| Isi per strip | Umumnya 20 modul | Umumnya 15 modul |
+
+| Jenis akrilik | Jarak antar-modul ideal |
+|---|---|
+| Akrilik susu 3 mm | 7 sampai 10 cm |
+| Akrilik susu 5 sampai 8 mm | 10 sampai 15 cm |
+| Akrilik warna solid | 5 sampai 7 cm karena cahaya lebih sulit menembus |
+
+| Item perhitungan | Rumus atau nilai | Hasil untuk box 1x1 meter |
+|---|---|---|
+| Luas area | 1 m x 1 m | 1 m² |
+| Densitas LED | 4 sampai 5 modul per m² untuk ambient normal, dipilih 5 | 5 modul |
+| Jumlah strip | 5 modul dari strip 2835 isi 20 | 1 strip cukup, sisanya dipotong |
+| Total daya | 5 x 0,24 watt | 1,2 watt |
+| Driver minimal | Total watt ditambah margin 20 persen | 5 watt ke atas, Meanwell 12V 15W sudah berlebih |
+| Jarak antar-modul | Akrilik susu 3 mm | 8 sampai 10 cm |
+| Estimasi biaya listrik | Nyala 12 jam sehari | Di bawah Rp5.000 per bulan |
 
 ## Pertimbangan Kapasitas Listrik Toko
 

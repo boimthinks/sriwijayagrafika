@@ -8,6 +8,17 @@ imgurl: "/img/blog/rawat-neon-box-agar-awet.webp"
 imgalt: "Ilustrasi perawatan neon box agar awet 5 tahun, tips dari produsen signage Palembang"
 pengantar: "Pernahkah Anda pasang neon box baru yang terang, lalu dalam 2 tahun cahayanya redup dan LED banyak yang mati? Mungkin Anda pikir ini soal kualitas produk. Padahal dari pengalaman kami sejak 2008, 7 dari 10 kasus neon box rusak bukan karena produksinya jelek. Penyebabnya adalah perawatan yang salah, atau neon box tidak dirawat sama sekali. Mari kita bahas cara merawat neon box yang benar, langkah-langkah rutin, dan tanda-tanda awal kerusakan yang harus diwaspadai."
 kesimpulan: "Neon box yang dirawat dengan baik bisa bertahan 5-8 tahun. Kuncinya sederhana: bersihkan rutin, pastikan ventilasi driver tidak tertutup, dan periksa komponen kelistrikan setahun sekali. Punya pertanyaan soal perawatan neon box atau butuh cek kondisi signage toko Anda? Tim siap membantu via WhatsApp 0852-1511-1125. Kami melayani survey dan perbaikan untuk area Palembang dan Sumatera Selatan."
+faq:
+  - question: "Seberapa sering neon box perlu dibersihkan di Palembang?"
+    answer: "Neon box outdoor yang terkena debu dan hujan sebaiknya dibersihkan setiap 2 sampai 3 bulan sekali, sedangkan neon box indoor di toko atau mall cukup 4 sampai 6 bulan sekali. Debu yang menumpuk bisa menurunkan kecerahan hingga 30 persen dalam 6 bulan dan memicu korsleting bila bercampur uap air."
+  - question: "Bagaimana cara membersihkan neon box tanpa merusak akrilik?"
+    answer: "Matikan neon box dan biarkan dingin minimal 30 menit, lalu lap dengan kain microfiber sedikit lembap. Hindari sabun keras, pemutih, atau alkohol karena bisa membuat akrilik keruh. Untuk bagian dalam, gunakan kuas lembut dan jangan menyentuh LED langsung dengan tangan."
+  - question: "Kenapa driver neon box cepat rusak?"
+    answer: "Driver menghasilkan panas saat mengubah AC 220 volt menjadi DC 12 volt. Kalau driver ditutup rapat, dilakban, atau tidak berventilasi, panas terperangkap dan komponen di dalamnya rusak bertahap sehingga LED redup atau berkedip. Driver butuh sirkulasi udara meski harus terlindung dari air."
+  - question: "Apa saja tanda neon box harus segera diperbaiki?"
+    answer: "Cahaya belang atau tidak merata, warna berubah kekuningan di tahun pertama atau kedua, suara dengung dari driver, nyala kedap-kedip, dan mati total. Dengung serta kedipan menandakan driver mulai rusak dan sebaiknya segera diganti sebelum merusak LED lain."
+  - question: "Berapa lama neon box bertahan dengan perawatan rutin?"
+    answer: "Dengan perawatan yang benar, neon box bisa bertahan 5 sampai 8 tahun. Faktor pendukungnya antara lain membersihkan debu rutin, ventilasi driver yang baik, LED berkualitas IP65 atau IP67, driver berproteksi seperti Meanwell dengan efisiensi di atas 85 persen, serta dokumentasi instalasi."
 published: true
 ---
 
@@ -68,6 +79,13 @@ Suara dengung dari driver. Driver yang berdengung menandakan komponen di dalamny
 Nyala kedap-kedip. LED yang berkedip biasanya karena driver tidak mampu mempertahankan arus yang stabil. Bisa juga karena sambungan kabel longgar. Perbaikannya biasanya mudah, tapi kalau dibiarkan komponen lain ikut rusak.
 
 Neon box mati total. Ini yang paling parah dan biasanya butuh penggantian driver atau perbaikan instalasi listrik. Kalau LED masih bagus, ganti driver saja sudah cukup. Tapi kalau LED ikut mati massal, kemungkinan besar perlu produksi ulang.
+
+| Lokasi atau komponen | Jadwal perawatan | Tanda yang perlu diwaspadai |
+|---|---|---|
+| Neon box outdoor | Bersihkan setiap 2 sampai 3 bulan | Debu tebal, seal karet mengelupas, cahaya berubah kuning |
+| Neon box indoor | Bersihkan setiap 4 sampai 6 bulan | Permukaan akrilik kusam, LED tidak merata |
+| Komponen kelistrikan | Periksa teknisi setahun sekali | Casing driver berubah warna, kapasitor mengembung, kabel panas atau digigit tikus |
+| Modul LED | Cek nyala merata saat membersihkan | Satu dua LED mati yang bisa bertambah dalam 3 sampai 6 bulan |
 
 ## Tips Langsung dari Workshop Talang Jambe
 

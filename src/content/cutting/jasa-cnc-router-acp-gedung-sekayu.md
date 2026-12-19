@@ -40,6 +40,14 @@ Kelemahan kedua menyangkut kelurusan garis potong dan kecepatan pengerjaan. Memo
 
 Mesin CNC router flatbed format besar bekerja dengan koordinat digital yang sangat teliti. Mata pisau router *V-Groove* 90 derajat bergerak melintasi lembaran ACP dengan kedalaman seragam di setiap titik, memungkinkan panel ditekuk membentuk kotak modul kaset fasad dengan sudut tepi yang tajam, kokoh, dan bebas cacat retak.
 
+| Aspek | Potong manual | CNC router flatbed |
+|---|---|---|
+| Kedalaman grooving | Tidak konsisten, bisa tembus merusak kulit aluminium atau kurang dalam | Seragam di setiap titik dengan V-Groove 90 derajat, menyisakan inti polietilena dan kulit aluminium sekitar 0,5 sampai 0,8 mm |
+| Kelurusan dan deviasi ukuran | Rawan deviasi beberapa milimeter dan nat antarmodul berkelok | Mengikuti koordinat digital dengan toleransi milimeter |
+| Kecepatan pengerjaan | Puluhan lembar 122 x 244 cm bisa berhari-hari | Volume 20 sampai 50 lembar panel fasad selesai 2 sampai 4 hari kerja di workshop |
+| Hasil tekukan | Rawan retak atau patah saat ditekuk di lokasi | Sudut tepi tajam, kokoh, dan bebas cacat retak |
+| Ornamen dan lubang custom | Sulit dibuat konsisten | Menerjemahkan motif atau lubang dari file CAD secara presisi |
+
 ## Kebutuhan Ornamen Fasad dan Karawang Motif Custom
 
 Selain difungsikan sebagai penutup dinding modul kotak standar, material ACP di Sekayu kerap diaplikasikan sebagai elemen dekoratif luar ruangan seperti kisi-kisi penahan panas (*secondary skin*), kanopi gedung, hingga ornamen orisinil khas daerah.
@@ -66,7 +74,9 @@ Setiap tumpukan panel dilapisi lembaran pelindung busa dan diikat kuat pada pale
 
 Agar proses pemotongan CNC router berjalan cepat tanpa hambatan teknis, tim teknisi kontraktor disarankan mempersiapkan berkas desain sesuai parameter berikut:
 
-- Format file gambar kerja disiapkan dalam bentuk vektor berbasis garis tertutup dua dimensi seperti DXF, DWG, EPS, atau CDR.
-- Pisahkan lapisan (*layer*) antara garis pemotongan tembus (*through-cut*) dan garis alur tekukan (*grooving fold*).
-- Berikan toleransi jarak nat antar-modul fasad sekitar 15 milimeter hingga 20 milimeter untuk ruang pengisian seal silikon penahan air.
-- Cantumkan orientasi arah lapisan pelindung plastik panel agar pantulan warna cat metallik ACP tampak seragam ketika terpasang di dinding gedung.
+| Parameter gambar kerja | Ketentuan |
+|---|---|
+| Format file | Vektor garis tertutup dua dimensi seperti DXF, DWG, EPS, atau CDR |
+| Layer | Pisahkan garis pemotongan tembus dan garis alur tekukan grooving |
+| Toleransi nat | 15 sampai 20 mm antar-modul fasad untuk ruang seal silikon penahan air |
+| Orientasi panel | Cantumkan arah lapisan pelindung plastik agar pantulan warna cat metallik ACP seragam saat terpasang |

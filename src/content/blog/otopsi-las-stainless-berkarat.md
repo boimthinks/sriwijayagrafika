@@ -8,6 +8,17 @@ imgurl: "/img/blog/otopsi-las-stainless-berkarat.webp"
 imgalt: "Perbandingan huruf timbul stainless 201 vs 304 setelah 2 tahun outdoor Palembang"
 pengantar: "Membangun signage toko itu gampang-gampang susah. Anda ingin tampil storefront yang elegan, tapi budget terbatas. Klaim vendor \"harga paling murah\" sering berujung kerusakan di tahun kedua, huruf berkarat, sambungan las menghitam, dan biaya perbaikan membengkak. Di artikel ini kami buka kasus nyata yang sering kami temui di workshop Talang Jambe: kenapa sambungan las stainless bisa gagal di outdoor Palembang, dan apa yang bisa Anda lakukan untuk mencegahnya sejak awal."
 kesimpulan: "Singkatnya, sambungan las adalah titik kritis yang menentukan apakah huruf timbul Anda bertahan 2 tahun atau 10 tahun. Stainless 304 dengan las TIG plus argon sudah teruji di iklim Palembang. Di Sriwijaya Grafika, kami produksi sendiri di workshop Talang Jambe, Anda bisa cek standar pengelasan kami langsung. Mau konsultasi material signage untuk toko Anda? Tim kami siap via WhatsApp 0852-1511-1125, respon cepat, konsultasi gratis, dan mockup 3D untuk material pilihan Anda."
+faq:
+  - question: "Kenapa sambungan las stainless bisa berkarat di Palembang?"
+    answer: "Karena pengelasan yang tidak terkontrol merusak lapisan kromium oksida pelindung. Tiga kerusakan las paling umum adalah pori-pori, retak rambut yang membuat air masuk, dan kontaminasi karbon akibat gas pelindung kurang. Ditambah empat faktor iklim Palembang: curah hujan sekitar 2.500 mm per tahun, kelembapan di atas 80 persen, sinar UV intens, dan polusi sulfur serta karbon."
+  - question: "Apa beda stainless 201 dan 304 untuk huruf timbul outdoor?"
+    answer: "Stainless 201 mengandung kromium 16 sampai 18 persen dan nikel 3,5 sampai 5,5 persen, lebih murah 25 sampai 35 persen, tetapi umur pakai outdoor Palembang hanya 2 sampai 4 tahun. Stainless 304 mengandung kromium 18 sampai 20 persen dan nikel 8 sampai 10 persen, dengan umur pakai 8 sampai 12 tahun di outdoor penuh."
+  - question: "Teknik pengelasan seperti apa yang mencegah karat?"
+    answer: "Las TIG dengan gas argon, backing gas argon untuk sambungan dua sisi, lalu pickling dan passivation setelah pengelasan untuk membentuk ulang lapisan kromium oksida. Setiap sambungan juga didokumentasikan foto close-up sebagai bukti quality control."
+  - question: "Bagaimana cara memeriksa kualitas las huruf timbul sebelum bayar?"
+    answer: "Amati permukaan las: seharusnya halus dan silver keemasan, bukan hitam atau kebiruan, tanpa pori dan tanpa tambalan menonjol. Minta sertifikat mill test untuk memastikan grade 304, lakukan uji magnet karena 304 non-magnetik atau hanya tertarik lemah, dan minta garansi tertulis minimal 1 tahun."
+  - question: "Berapa biaya huruf timbul stainless 304 dengan standar las lengkap?"
+    answer: "Di Sriwijaya Grafika, huruf timbul stainless 304 tanpa LED mulai Rp12.000 per cm tinggi huruf dengan finishing mirror atau hairline, sudah termasuk pengelasan TIG argon, pickling, passivation, dan garansi instalasi 1 tahun. Tambahan LED internal frontlit sekitar Rp3.500 sampai Rp5.000 per cm."
 published: true
 ---
 

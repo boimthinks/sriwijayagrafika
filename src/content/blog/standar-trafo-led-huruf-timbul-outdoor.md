@@ -9,6 +9,17 @@ imgPrompt: "Photorealistic photo of Srifika measuring voltage on a waterproof IP
 imgalt: "Pemeriksaan trafo LED waterproof IP67 untuk huruf timbul outdoor di Palembang"
 pengantar: "Banyak pemilik ruko di Palembang mendapati huruf timbul mereka mati total setelah beberapa bulan terpasang, terutama sehabis hujan lebat. Masalahnya hampir selalu bukan pada lampu LED yang putus, melainkan pemilihan trafo atau power supply yang salah spesifikasi. Di workshop Talang Jambe, kami kerap membongkar plang rusak akibat air merembes ke komponen listrik. Memahami standar trafo luar ruang akan melindungi investasi fasad toko Anda dari bahaya korsleting dan biaya servis berulang."
 kesimpulan: "Memilih trafo untuk huruf timbul luar ruang tidak boleh disamakan dengan lampu interior. Pastikan Anda memakai power supply berspesifikasi waterproof IP67, menyisakan cadangan daya minimal 20 persen, dan membatasi jarak bentangan kabel DC. Bila Anda ingin memastikan plang nama ruko dibuat dengan instalasi listrik yang rapi dan bergaransi satu tahun penuh, tim Sriwijaya Grafika siap membantu. Hubungi WhatsApp 0852-1511-1125 untuk konsultasi teknis gratis dan survei lokasi di Palembang."
+faq:
+  - question: "Kenapa huruf timbul outdoor mati padahal LED masih awet?"
+    answer: "Modul LED modern rata-rata tahan 30.000 sampai 50.000 jam, sehingga komponen paling rentan adalah trafo switching 12V. Kelembapan Palembang yang di atas 80 persen dan perubahan suhu ekstrem membuat uap air masuk ke sirkuit trafo tanpa proteksi air memadai dan memicu korsleting."
+  - question: "Apa beda trafo jaring, rainproof, dan waterproof IP67?"
+    answer: "Trafo jaring berrating IP20 hanya untuk indoor atau ruang berpendingin udara. Trafo rainproof setara IP53 sampai IP55 untuk area semi outdoor, masih bisa kemasukan cipratan angin dan uap air. Trafo waterproof IP67 memakai papan sirkuit dicor resin silikon dalam casing aluminium, wajib untuk outdoor yang terkena hujan dan matahari langsung."
+  - question: "Bagaimana rumus menghitung kapasitas trafo huruf timbul?"
+    answer: "Kalikan jumlah modul LED dengan daya per modul, lalu kalikan 1,25 untuk cadangan daya 20 sampai 25 persen. Contohnya 90 modul 1,2 watt menjadi 108 watt dan butuh trafo 150 watt 12,5 ampere; 180 modul menjadi 216 watt dan butuh 300 watt; 300 modul menjadi 360 watt dan sebaiknya memakai dua trafo 12V terpisah."
+  - question: "Bagaimana mengatasi huruf di ujung rangkaian terlihat redup?"
+    answer: "Turunkan voltage drop dengan menempatkan trafo di titik tengah rangkaian, membatasi bentangan kabel DC dari trafo ke huruf pertama maksimal 4 sampai 5 meter, membagi instalasi menjadi sirkuit paralel, dan memakai kabel tembaga serabut NYAF atau NYYHY minimal 2x1,5 mm persegi."
+  - question: "Apa standar instalasi listrik huruf timbul outdoor yang rapi?"
+    answer: "Sambungan kabel disolder matang lalu dibungkus heat shrink tube kedap air, kabel jalur utama dimasukkan ke pipa pelindung fleksibel, memakai modul LED original bersertifikat dan trafo waterproof berproteksi kelebihan beban serta arus pendek. Sriwijaya Grafika memberi garansi satu tahun penuh untuk kelistrikan dan fisik pemasangan."
 published: true
 ---
 

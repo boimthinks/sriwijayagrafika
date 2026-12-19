@@ -9,6 +9,17 @@ imgurl: "/img/blog/rincian-harga-huruf-timbul-per-meter.webp"
 imgalt: "Tabel rincian harga huruf timbul per cm dan per meter untuk toko dan kantor di Palembang"
 pengantar: "Menghitung harga huruf timbul itu tidak ribet kalau Anda tahu satu rumus dasarnya. Tinggi huruf dikali harga per cm dikali jumlah karakter. Artikel ini merinci patokan harga per cm dan per meter untuk empat material yang paling sering dipesan di workshop kami di Talang Jambe, berikut contoh kalkulasi biaya yang bisa Anda pakai sebagai patokan."
 kesimpulan: "Rincian harga di atas adalah patokan estimasi, bukan harga final. Biaya bisa berubah tergantung kerumitan desain, ketebalan plat, jenis LED, dan lokasi instalasi. Untuk angka yang akurat, kirim ukuran dan material yang Anda inginkan ke WhatsApp 0852-1511-1125. Konsultasi dan mockup 3D gratis, tanpa komitmen."
+faq:
+  - question: "Bagaimana rumus menghitung harga huruf timbul?"
+    answer: "Rumusnya tinggi huruf dalam cm dikali harga per cm dikali jumlah karakter. Spasi tidak dihitung, sedangkan logo atau bentuk custom dihitung per luas bidang. Contoh huruf akrilik LED tinggi 40 cm sebanyak 6 karakter adalah 40 x Rp12.000 x 6 sama dengan Rp2.880.000 sebelum biaya pemasangan."
+  - question: "Berapa harga huruf timbul per cm untuk tiap material?"
+    answer: "Galvanil mulai Rp7.500 per cm, akrilik non-LED Rp8.500 per cm, akrilik LED Rp12.000 per cm, stainless 304 Rp15.000 per cm, dan kuningan harga menyesuaikan konsultasi."
+  - question: "Berapa harga huruf timbul per meter tinggi?"
+    answer: "Kalikan harga per cm dengan seratus: galvanil Rp750.000 per meter, akrilik non-LED Rp850.000 per meter, akrilik LED Rp1.200.000 per meter, dan stainless 304 Rp1.500.000 per meter tinggi huruf. Ini bukan harga per meter persegi bidang."
+  - question: "Berapa total biaya untuk tulisan 7 karakter setinggi 40 cm?"
+    answer: "Estimasi totalnya Rp2.100.000 untuk galvanil, Rp2.380.000 untuk akrilik non-LED, Rp3.360.000 untuk akrilik LED, dan Rp4.200.000 untuk stainless 304, semuanya belum termasuk biaya instalasi."
+  - question: "Faktor apa yang membuat harga huruf timbul lebih mahal?"
+    answer: "Kerumitan desain seperti logo kompleks atau font custom, ketebalan plat untuk huruf besar di atas 1 meter, jenis pencahayaan seperti backlit atau frontlit, serta biaya instalasi yang tergantung ketinggian dan akses lokasi seperti kebutuhan crane atau scaffolding."
 published: true
 ---
 

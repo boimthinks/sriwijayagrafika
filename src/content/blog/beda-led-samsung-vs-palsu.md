@@ -8,6 +8,17 @@ imgurl: "/img/blog/beda-led-samsung-vs-palsu.webp"
 imgalt: "Perbandingan LED Samsung asli vs palsu untuk neon box, cara cek chip dan driver"
 pengantar: "Anda sering dengar klaim 'LED Samsung' dari vendor signage. Tapi apakah yang dipasang di neon box Anda benar-benar asli? Di Palembang, LED Samsung palsu sudah beredar luas. Harganya 30-40 persen lebih murah, tapi umurnya tidak sampai setengah dari yang asli. Dari pengalaman kami menangani puluhan perbaikan neon box di workshop Talang Jambe, LED palsu adalah penyebab utama neon box redup dalam 2 tahun. Berikut cara membedakannya sebelum Anda membayar."
 kesimpulan: "LED Samsung asli lebih mahal 30-40 persen di awal. Tapi dengan umur 30.000-50.000 jam dan cahaya stabil, investasi terbayar dalam 3-5 tahun karena Anda tidak perlu ganti LED tiap 1-2 tahun. Ditambah biaya bongkar pasang dan waktu toko tutup. Mau konsultasi spesifikasi LED untuk neon box Anda? Tim Sriwijaya Grafika siap via WhatsApp 0852-1511-1125. Kami terbuka untuk calon klien yang ingin lihat langsung perbedaan LED di workshop Talang Jambe."
+faq:
+  - question: "Bagaimana cara membedakan LED Samsung asli dan palsu?"
+    answer: "Cek chip dengan foto close-up: chip asli rata dan warna fosfor seragam, sedangkan palsu berbintik atau kecokelatan. Ukur voltase forward 5 sampai 10 chip dengan multimeter mode dioda; LED asli bervariasi maksimal 0,05 volt, sedangkan palsu bisa 0,2 volt atau lebih."
+  - question: "Apa tanda lain LED Samsung palsu dari fisiknya?"
+    answer: "Kode produksi LED asli dicetak langsung di PCB dan tidak mudah terkelupas, sementara palsu tidak berkode atau hanya menempelkan stiker. Tembaga PCB asli sekitar 2 oz per kaki persegi dengan berat 35 sampai 40 gram per meter untuk 120 LED, sedangkan palsu 0,5 oz dan hanya 20 sampai 25 gram per meter."
+  - question: "Berapa selisih umur LED Samsung asli dan palsu?"
+    answer: "LED Samsung asli berating 30.000 sampai 50.000 jam, setara 7 sampai 10 tahun bila menyala 12 jam sehari, dan di outdoor Palembang bisa bertahan 4 sampai 6 tahun. LED palsu hanya 10.000 sampai 15.000 jam dan di outdoor Palembang mulai redup atau mati dalam 1 sampai 2 tahun."
+  - question: "Apakah LED palsu justru lebih mahal dari LED asli?"
+    answer: "Ya, jika dihitung total biaya kepemilikan. Untuk neon box 1x1 meter, LED asli sekitar Rp57.000 per tahun, sedangkan LED palsu sekitar Rp100.000 per tahun ditambah jasa ganti Rp150.000 sampai Rp300.000 sehingga totalnya Rp175.000 sampai Rp200.000 per tahun, belum termasuk kerugian toko tutup saat perbaikan."
+  - question: "Kenapa masih banyak vendor memakai LED palsu?"
+    answer: "Karena selisih harga 30 sampai 40 persen langsung menjadi margin, dan saat baru dipasang LED palsu masih terlihat terang sehingga sulit dibedakan. Kerusakan baru muncul setelah 1 sampai 2 tahun ketika garansi sudah habis. Di Sriwijaya Grafika, semua neon box memakai LED Samsung terverifikasi dengan kode produksi di PCB dan garansi 1 tahun penuh."
 published: true
 ---
 
@@ -65,6 +76,17 @@ Biaya per meter: Samsung asli Rp 200.000, palsu Rp 100.000. Untuk 2 meter: asli 
 - Palsu (2 tahun): Rp 200.000 : 2 = Rp 100.000 per tahun, ditambah biaya jasa ganti Rp 150.000-300.000, total Rp 175.000-200.000 per tahun
 
 LED palsu justru lebih mahal 3-4 kali lipat per tahun jika dihitung total biaya kepemilikan. Belum lagi biaya operasionalnya: toko tutup selama perbaikan, neon box yang redup kehilangan daya tarik visual, dan potensi penjualan ikut menurun.
+
+| Aspek | LED Samsung asli | LED palsu |
+|---|---|---|
+| Harga per meter | Sekitar Rp150.000 sampai Rp250.000 | Sekitar Rp70.000 sampai Rp120.000 atau 30 sampai 40 persen lebih murah |
+| Rating umur | 30.000 sampai 50.000 jam, sekitar 7 sampai 10 tahun bila menyala 12 jam sehari | 10.000 sampai 15.000 jam, sekitar 2 sampai 3 tahun, di outdoor Palembang mulai redup dalam 1 sampai 2 tahun |
+| Chip dan fosfor | Chip Samsung dengan permukaan rata dan warna fosfor seragam | Chip generik, fosfor tidak merata, bahkan bisa bekas yang sudah kecokelatan |
+| Toleransi voltase forward | Variasi antar chip maksimal 0,05 volt | Variasi bisa 0,2 volt atau lebih |
+| Kode produksi | Dicetak langsung di PCB dan dapat dilacak | Tidak ada, atau hanya stiker yang mudah dikelupas |
+| Ketebalan tembaga PCB | Sekitar 2 oz per kaki persegi | Sekitar 0,5 oz per kaki persegi atau kurang |
+| Berat strip 120 LED per meter | Sekitar 35 sampai 40 gram | Sekitar 20 sampai 25 gram |
+| Biaya per tahun untuk box 1x1 m | Sekitar Rp57.000 per tahun dengan umur 7 tahun | Sekitar Rp100.000 per tahun ditambah jasa ganti Rp150.000 sampai Rp300.000, total Rp175.000 sampai Rp200.000 per tahun |
 
 ## Kenapa Banyak Vendor Masih Pakai LED Palsu
 
