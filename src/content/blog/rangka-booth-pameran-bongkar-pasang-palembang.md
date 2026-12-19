@@ -40,6 +40,12 @@ Yang ketiga adalah sistem knock down dengan pin dan soket. Panel dimasukkan ke s
 
 Untuk pameran yang dipasang dan dibongkar dalam hitungan jam, sistem tanpa alat lebih praktis. Untuk booth yang dipakai berulang dengan panel besar, sistem beralur lebih kuat.
 
+| Sistem sambungan | Cara kerja | Kelebihan | Keterbatasan |
+|---|---|---|---|
+| Baut dengan profil aluminium beralur | Panel dikaitkan dengan baut khusus yang masuk ke alur tanpa mengebor | Rapi dan kuat untuk booth yang dipakai berulang dengan panel besar | Membutuhkan alat khusus untuk mengencangkan |
+| Pengait dengan kunci putar | Panel dikaitkan lalu dikunci dengan tuas kecil | Tidak membutuhkan alat | Setiap titik kunci harus dipasang dengan urutan yang benar |
+| Knock down dengan pin dan soket | Panel dimasukkan ke soket lalu dikunci dengan pin | Paling cepat dipasang | Kurang cocok untuk panel berat karena pin bisa melentur |
+
 ## Penomoran komponen
 
 Kesalahan paling sering pada booth bongkar pasang bukan pada sistemnya, melainkan pada penomoran. Tanpa nomor, dua orang yang memasang booth akan mencoba panel satu per satu sampai pas.
