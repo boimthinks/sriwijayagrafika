@@ -3,14 +3,14 @@ title: "Kisi Dekoratif Secondary Skin"
 titleSeo: "Jasa Kisi Dekoratif Secondary Skin Fasad Presisi Laser"
 tipe: "artikel"
 excerpt: "Kisi dekoratif fasad sering dinilai dari motifnya saja. Jarak antar bilah, penopang, dan sambungan modul yang menentukan apakah tampilannya bertahan."
-date: "2026-12-17"
+date: "2026-12-20"
 kategori: "plat-motif"
 imgurl: "/img/cutting-plat/kisi-dekoratif-secondary-skin-fasad.webp"
 imgPrompt: "Photorealistic photo of ##srifika## inspecting a long decorative metal screen panel with a repeating vertical slat pattern standing upright in ##workshop##, checking the gap between two modules with a feeler gauge, Palembang, late afternoon sunlight casting striped shadows through the screen onto the workshop floor, realistic documentary photography, 4:3"
 imgalt: "Panel kisi dekoratif secondary skin fasad dengan pola bilah vertikal di Palembang"
 pengantar: "Kisi dekoratif di fasad bangunan paling sering dinilai dari foto motifnya. Padahal yang membuat kisi tampak rapi bukan motifnya, melainkan jarak antar bilah yang konsisten, sambungan modul yang tidak terlihat, dan penopang yang menahan panel tetap rata setelah bertahun tahun terkena matahari."
 kesimpulan: "Kisi dekoratif yang bagus adalah hasil dari tiga keputusan yang dibuat sebelum pemotongan, yaitu pola jarak, ukuran modul, dan sistem penopang. Tanpa ketiganya, motif sebagus apa pun akan pincang saat disambung. Untuk fasad ruko, kantor, atau pagar bangunan di Sumatera Selatan, kirim gambar kerja Anda ke Sriwijaya Grafika di WhatsApp 0852-1511-1125 untuk dihitung dan dibuatkan pola potongnya."
-published: false
+published: true
 faq:
   - question: "Apa beda kisi dekoratif dengan plat perforasi?"
     answer: "Kisi dekoratif dibentuk dari bilah atau pola yang memisahkan bidang menjadi garis garis, sehingga bukaan berupa celah panjang. Plat perforasi memakai lubang lubang terpisah dengan bentuk tertentu seperti bulat atau slot. Kisi cenderung menyaring pandangan dari samping, sementara perforasi menyaring dari arah depan."
