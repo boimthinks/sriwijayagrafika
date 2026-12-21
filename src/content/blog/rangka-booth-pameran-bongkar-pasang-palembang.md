@@ -2,14 +2,14 @@
 title: "Booth Pameran Bongkar Pasang"
 titleSeo: "Rangka Booth Pameran Bongkar Pasang Hemat Biaya Angkut"
 excerpt: "Booth pameran bongkar pasang menghemat biaya angkut dan waktu pasang. Ini sistem sambungan, batas pemakaian, dan kesalahan yang membuat booth cepat rusak."
-date: "19 Desember 2026"
+date: "21 Desember 2026"
 topik: "panduan"
 imgurl: "/img/blog/rangka-booth-pameran-bongkar-pasang-palembang_poco.webp"
 imgPrompt: "Photorealistic photo of ##srifika## assembling a knock down exhibition booth frame with modular aluminium profiles inside ##workshop## in Palembang, panels stacked neatly beside, hex key in hand, workshop lighting, realistic documentary photography, 4:3"
 imgalt: "Perakitan rangka booth pameran bongkar pasang modular di workshop Palembang"
 pengantar: "Pameran di Palembang dan kota lain dalam jaringan Sumsel sering diikuti peserta yang sama setiap tahun. Booth yang dibuat permanen menyulitkan karena biaya angkut dan penyimpanan. Booth bongkar pasang menjawab masalah itu, tetapi hanya kalau sistem sambungan dan materialnya dipilih dengan benar. Booth modular yang murah bisa menghabiskan waktu dua kali lipat saat dipasang di lokasi pameran."
 kesimpulan: "Booth bongkar pasang yang efisien memakai sambungan tanpa alat khusus, panel ringan dengan tepi terlindung, dan kode penomoran pada setiap komponen. Batas pemakaian biasanya sepuluh sampai lima belas kali bongkar pasang sebelum sambungan mulai longgar. Kalau Anda mengikuti pameran berkala dan ingin booth yang bisa dipakai ulang, kirim denah area dan kebutuhan panel ke WhatsApp 0852-1511-1125 untuk dibuat gambar kerja modularnya."
-draft: true
+draft: false
 published: true
 faq:
   - question: "Berapa lama waktu pasang booth bongkar pasang dibanding booth permanen?"
