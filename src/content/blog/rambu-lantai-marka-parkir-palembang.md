@@ -2,14 +2,14 @@
 title: "Rambu Lantai dan Marka Parkir"
 titleSeo: "Rambu Lantai dan Marka Parkir Kawasan Industri Palembang"
 excerpt: "Rambu lantai dan marka parkir bukan sekadar cat. Bahan, perekat, dan persiapan permukaan menentukan berapa lama marka bertahan dilewati forklift."
-date: "20 Desember 2026"
+date: "23 Desember 2026"
 topik: "tips"
 imgurl: "/img/blog/rambu-lantai-marka-parkir-palembang_poco.webp"
 imgPrompt: "Photorealistic photo of ##srifika## checking a freshly applied vinyl floor marking in a warehouse parking area in Palembang, yellow and white lines visible on concrete floor, finish reference compared against ##workshop##, forklift parked in background, industrial light, realistic documentary photography"
 imgalt: "Rambu lantai dan marka parkir vinyl di area gudang Palembang"
 pengantar: "Marka parkir di kawasan industri sering dibuat dengan cat jalan biasa, lalu rusak dalam hitungan bulan karena dilewati forklift dan truk. Yang jarang dibahas adalah bahwa marka lantai punya dua keluarga bahan yang berbeda, yaitu cat dan vinyl, dan keduanya menuntut persiapan permukaan yang tidak sama. Salah memilih bahan membuat marka mengelupas lebih cepat daripada yang wajar."
 kesimpulan: "Marka yang bertahan lama dimulai dari permukaan yang bersih, kering, dan bebas oli, bukan dari bahan yang paling mahal. Cat thermoplastic cocok untuk area dengan lalu lintas padat, vinyl cocok untuk marka yang perlu diganti cepat saat tata letak berubah. Kirim foto permukaan lantai dan rencana tata letak parkir ke WhatsApp 0852-1511-1125 untuk menentukan bahan dan pola marka yang sesuai."
-draft: true
+draft: false
 published: true
 faq:
   - question: "Mana yang lebih tahan lama, cat marka atau vinyl?"
