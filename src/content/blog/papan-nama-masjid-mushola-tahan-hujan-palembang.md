@@ -2,14 +2,14 @@
 title: "Papan Nama Masjid Tahan Hujan"
 titleSeo: "Papan Nama Masjid dan Mushola yang Tahan Hujan Palembang"
 excerpt: "Papan nama masjid sering dipasang di posisi terbuka terhadap hujan dan matahari. Ini material dan pemasangan yang membuatnya tetap terbaca bertahun-tahun."
-date: "23 Desember 2026"
+date: "21 Desember 2026"
 topik: "panduan"
 imgurl: "/img/blog/papan-nama-masjid-mushola-tahan-hujan-palembang_poco.webp"
 imgPrompt: "Photorealistic photo of ##srifika## inspecting the stainless steel signage on the facade of a mosque in Palembang, mounted above the entrance arch, rain water dripping from the roof edge, finished letters compared against ##workshop## reference, late afternoon light, realistic documentary photography, 4:3"
 imgalt: "Papan nama masjid stainless di fasad masjid Palembang saat hujan"
 pengantar: "Papan nama masjid biasanya dipasang di tempat paling terbuka, yaitu di atas gerbang atau di fasad yang menghadap jalan tanpa pelindung. Di posisi itu, papan menerima hujan deras, panas siang, dan debu jalan sekaligus. Banyak papan nama masjid yang baru dipasang setahun sudah kusam atau hurufnya lepas, bukan karena bahannya murah, tetapi karena material dan cara pasangnya tidak sesuai posisi terbuka itu."
 kesimpulan: "Untuk posisi terbuka, pilih stainless 304 atau galvanil dengan finishing cat luar ruang, hindari akrilik bening yang cepat keruh, dan pasang dengan rangka yang memberi jarak dari dinding agar air tidak menggenang di belakang huruf. Sediakan talang di atas papan bila atap di atasnya tidak bertalang. Kirim foto fasad dan ukuran bidang yang tersedia ke WhatsApp 0852-1511-1125 untuk menghitung kebutuhan rangka dan materialnya."
-draft: false
+draft: true
 published: true
 faq:
   - question: "Material apa yang paling tepat untuk papan nama masjid di luar ruangan?"
