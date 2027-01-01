@@ -9,8 +9,7 @@ imgalt: "Srifika memeriksa kesesuaian warna modul LED huruf timbul di workshop P
 imgPrompt: "Photorealistic photo of ##srifika## inspecting LED module color consistency in ##workshop## Palembang, holding a color sample card under workshop lighting, realistic documentary photography"
 pengantar: "Klien kadang terkejut saat huruf LED yang terpasang warnanya tidak persis seperti mockup di layar. Selisih ini umum terjadi dan jarang disebabkan satu hal saja. Artikel ini membedah penyebab warna bergeser dan cara kami menjaga hasilnya tetap dekat dengan rencana awal."
 kesimpulan: "Warna huruf LED tidak bisa dinilai hanya dari tampilan layar. Pilih modul LED yang konsisten, beri driver yang stabil, dan lakukan pengecekan sebelum pemasangan. Butuh konsultasi soal warna dan pencahayaan signage Anda? Hubungi WhatsApp 0852-1511-1125 untuk diskusi dan mockup 3D gratis."
-published: true
-draft: true
+draft: false
 faq:
   - question: "Mengapa warna huruf LED terlihat berbeda dari mockup di layar?"
     answer: "Layar memakai cahaya sendiri dengan pengaturan berbeda dari LED fisik. Warna di layar juga bisa berubah tergantung tingkat kecerahan dan sudut pandang, sehingga hasil cetak atau modul LED tidak bisa sama persis dengan tampilan monitor."
